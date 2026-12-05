@@ -93,15 +93,21 @@ export default function Hero() {
         transition={{ duration: 0.6, ease: 'easeOut', delay: 0.38 }}
         style={{ marginTop: '16px', position: 'relative', zIndex: 2 }}
       >
-        <span style={{
+        <p style={{
           fontFamily: 'var(--font-display)',
-          fontWeight: 600,
-          fontSize: 'clamp(18px, 2.5vw, 28px)',
+          fontWeight: 500,
+          fontSize: 'clamp(18px, 2.2vw, 24px)',
+          lineHeight: 1.4,
           color: 'var(--color-muted)',
           letterSpacing: '-0.02em',
+          margin: 0,
+          maxWidth: '720px',
+          textWrap: 'balance',
         }}>
-          Push a button, run your business.
-        </span>
+          Our AI teams already help run an{' '}
+          <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure business across 30+&nbsp;websites</strong>.
+          Now we build yours.
+        </p>
       </motion.div>
 
       {/* CTA row */}
