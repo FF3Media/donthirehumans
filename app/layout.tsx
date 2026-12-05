@@ -36,6 +36,11 @@ export const metadata: Metadata = {
       'AI marketing agents that replace your entire marketing department. Email and SEO agents for DTC brands.',
   },
   metadataBase: new URL('https://frankmedia.co'),
+  // Frank Media logo set (Gia, Dec 5, 2026). The share image is app/opengraph-image.png.
+  icons: {
+    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }], // favicon.ico comes from app/favicon.ico
+    apple: '/apple-touch-icon-180.png',
+  },
 }
 
 export default function RootLayout({

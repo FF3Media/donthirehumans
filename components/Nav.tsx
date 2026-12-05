@@ -78,19 +78,10 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
           justifyContent: 'space-between',
         }}>
           {/* Logo */}
-          <a
-            href="/"
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontSize: '20px',
-              color: textColor,
-              letterSpacing: '-0.02em',
-              fontWeight: 700,
-              textDecoration: 'none',
-              transition: 'color 200ms ease',
-            }}
-          >
-            Frank Media
+          {/* Logo: Power F with "Frank Media" in Inter Bold (Frank's pick, Dec 5, 2026; Gia's final files) */}
+          <a href="/" aria-label="Frank Media home" style={{ display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/logo-on-navy.svg" alt="Frank Media" width={148} height={36} style={{ display: 'block', height: '36px', width: 'auto' }} />
           </a>
 
           {/* Desktop links */}
