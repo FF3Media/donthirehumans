@@ -4,92 +4,73 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
 
+// E-commerce store types only (Frank, Dec 5, 2026). Three agents per store type
+// and one plain line on why; no numbers we cannot back.
 const industries = [
   {
-    id: 'real-estate',
-    label: 'Real Estate',
-    heading: 'Close more deals.',
-    headingAccent: 'Zero overhead.',
-    subtext: 'AI employees that handle your leads, listings, and client communication around the clock.',
+    id: 'fashion',
+    label: 'Fashion & apparel',
+    heading: 'Your AI team for',
+    headingAccent: 'fashion & apparel.',
+    subtext: 'Fashion moves on new drops, so you need content and ads that keep pace, and a store that turns browsers into buyers.',
     agents: [
-      {
-        name: 'John',
-        role: 'Lead Nurture Agent',
-        description: 'John follows up with every inbound lead instantly. He qualifies, nurtures, and books viewings while you focus on closing.',
-        avatar: '/John.png',
-      },
-      {
-        name: 'Michelle',
-        role: 'Listing Agent',
-        description: 'Michelle writes compelling listing descriptions, optimizes for search, and keeps your property pages performing 24/7.',
-        avatar: '/Michelle.png',
-      },
-      {
-        name: 'Nina',
-        role: 'Client Comms Agent',
-        description: 'Nina handles every buyer and seller inquiry, sends updates, and keeps clients informed at every stage of the process.',
-        avatar: '/Nina.png',
-      },
+      { name: 'Barry', role: 'Social Media Agent', description: 'Turns every new drop into daily posts for Instagram and TikTok.', avatar: '/Barry.png' },
+      { name: 'Musa', role: 'Paid Search Agent', description: 'Runs your Google and Meta ads, pausing what loses money and backing your best sellers.', avatar: '/Musa.png' },
+      { name: 'Eve', role: 'Conversion Agent', description: 'Tests product pages and checkout so more browsers become buyers.', avatar: '/Evie.png' },
     ],
   },
   {
-    id: 'skilled-trades',
-    label: 'Skilled Trades',
-    heading: 'More jobs booked.',
-    headingAccent: 'Zero missed calls.',
-    subtext: 'AI employees built for plumbers, electricians, HVAC, and contractors. Never lose a job to a missed inquiry again.',
+    id: 'beauty',
+    label: 'Beauty & skincare',
+    heading: 'Your AI team for',
+    headingAccent: 'beauty & skincare.',
+    subtext: 'Beauty buyers trust reviews and come back to reorder, so reviews and repeat-purchase emails matter most.',
     agents: [
-      {
-        name: 'Richard',
-        role: 'Receptionist & Booking Agent',
-        description: 'Richard answers every call, text, and form submission instantly. He qualifies the job, gives an estimate range, and books it straight into your calendar. No missed leads. Ever.',
-        avatar: '/Richard.png',
-      },
-      {
-        name: 'Vera',
-        role: 'Reputation Management Agent',
-        description: 'Vera monitors your reviews across Google, Yelp, and Facebook. She follows up after every job, drives 5-star reviews, and responds to negative ones professionally before they cost you work.',
-        avatar: '/Vera.png',
-      },
-      {
-        name: 'Chris',
-        role: 'Follow-up & Retention Agent',
-        description: 'Chris keeps past customers warm with seasonal reminders, service check-ins, and upsell offers. More repeat jobs, more referrals, more revenue from the customers you already have.',
-        avatar: '/Chris.png',
-      },
+      { name: 'Emmy', role: 'Email Marketing Agent', description: 'Sends reorder reminders and routine tips so customers come back.', avatar: '/Emmy.png' },
+      { name: 'Vera', role: 'Reviews Agent', description: 'Asks every buyer for a review and replies to each one.', avatar: '/Vera.png' },
+      { name: 'Barry', role: 'Social Media Agent', description: 'Posts tutorials and product videos on Instagram and TikTok.', avatar: '/Barry.png' },
     ],
   },
   {
-    id: 'dtc',
-    label: 'DTC Brands',
-    heading: 'Scale your brand.',
-    headingAccent: 'Not your payroll.',
-    subtext: 'A full-stack AI team for direct-to-consumer brands. Email, SEO, paid, social, SMS, and customer service — all covered.',
+    id: 'health',
+    label: 'Health & supplements',
+    heading: 'Your AI team for',
+    headingAccent: 'health & supplements.',
+    subtext: 'Supplement buyers research before they buy and reorder on a schedule, so search, fast answers and reorder emails carry the business.',
     agents: [
-      {
-        name: 'Emmy',
-        role: 'Email Marketing Agent',
-        description: 'Emmy builds, sends, and optimizes your entire email program. From welcome flows to win-back campaigns. Revenue while you sleep.',
-        avatar: '/Emmy.png',
-      },
-      {
-        name: 'Michael',
-        role: 'SEO & GEO Agent',
-        description: 'Michael dominates traditional search and AI search. Ranking on Google while getting your brand cited in ChatGPT and Perplexity.',
-        avatar: '/Frank.png',
-      },
-      {
-        name: 'Musa',
-        role: 'Paid Search Agent',
-        description: 'Musa runs your paid search across Google and Meta. Builds campaigns, writes ads, manages bids, and scales what works.',
-        avatar: '/Musa.png',
-      },
+      { name: 'Michael', role: 'SEO & GEO Agent', description: 'Gets your products found when people research ingredients and benefits.', avatar: '/Frank.png' },
+      { name: 'Emmy', role: 'Email Marketing Agent', description: 'Runs subscription and reorder emails so customers never run out.', avatar: '/Emmy.png' },
+      { name: 'Clark', role: 'Customer Service Agent', description: 'Answers questions about ingredients, shipping and orders, day and night.', avatar: '/Clark.png' },
+    ],
+  },
+  {
+    id: 'home',
+    label: 'Home & furniture',
+    heading: 'Your AI team for',
+    headingAccent: 'home & furniture.',
+    subtext: 'Big purchases take weeks of research, so you need to show up in search and answer every question before buyers commit.',
+    agents: [
+      { name: 'Michael', role: 'SEO & GEO Agent', description: 'Gets your products found in Google and AI search while buyers research.', avatar: '/Frank.png' },
+      { name: 'Musa', role: 'Paid Search Agent', description: 'Runs Google Shopping and Meta ads and moves budget to what sells.', avatar: '/Musa.png' },
+      { name: 'Clark', role: 'Customer Service Agent', description: 'Answers questions on sizes, materials and delivery before buyers commit.', avatar: '/Clark.png' },
+    ],
+  },
+  {
+    id: 'food',
+    label: 'Food & beverage',
+    heading: 'Your AI team for',
+    headingAccent: 'food & beverage.',
+    subtext: 'Food and drink are repeat buys, so the texts, emails and reviews that bring people back are where the money is.',
+    agents: [
+      { name: 'Bruce', role: 'SMS & Push Agent', description: 'Texts restock alerts and offers to people who already buy from you.', avatar: '/Bruce.png' },
+      { name: 'Emmy', role: 'Email Marketing Agent', description: 'Sends welcome, reorder and win-back emails automatically.', avatar: '/Emmy.png' },
+      { name: 'Vera', role: 'Reviews Agent', description: 'Collects a review after every order and replies to each one.', avatar: '/Vera.png' },
     ],
   },
 ]
 
 export default function IndustriesSection() {
-  const [active, setActive] = useState('real-estate')
+  const [active, setActive] = useState('fashion')
   const current = industries.find(i => i.id === active)!
 
   return (
@@ -137,11 +118,11 @@ export default function IndustriesSection() {
           </p>
           <p style={{
             fontFamily: 'var(--font-display)',
-            fontSize: '13px',
-            color: 'rgba(255,255,255,0.35)',
+            fontSize: '14px',
+            color: 'rgba(255,255,255,0.65)',
             letterSpacing: '-0.01em',
           }}>
-            Select your industry ↓
+            Pick your type of store
           </p>
         </motion.div>
 

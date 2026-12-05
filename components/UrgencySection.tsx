@@ -3,9 +3,9 @@
 import { motion } from 'framer-motion'
 import CallPromise from '@/components/CallPromise'
 
-// Real, citable stats. Every number links to a primary source so a skeptical
-// CMO can verify it. Bias toward 2024–2026 figures from outlets a buyer
-// actually trusts (HubSpot, Meta, Leonis Capital, DTC industry survey).
+// Real, citable stats from primary sources only (Frank, Dec 5, 2026: McKinsey,
+// Salesforce, Shopify, Google/Meta official research, Gartner, HubSpot).
+// Each label restates the source's own sentence; no blogs or resellers.
 
 type Stat = {
   value: string
@@ -16,25 +16,26 @@ type Stat = {
 
 const stats: Stat[] = [
   {
-    value: '93%',
-    label: 'of DTC brands are already using AI in their marketing stack',
-    sourceLabel: 'DirectToConsumer.co, 2025',
-    sourceHref:
-      'https://www.directtoconsumer.co/partnerships/ai-in-dtc-marketing',
+    // "88 percent report regular AI use in at least one business function, compared with 78 percent a year ago."
+    value: '88%',
+    label: 'of organizations now use AI regularly in at least one part of the business, up from 78% a year earlier',
+    sourceLabel: 'McKinsey, The State of AI, Nov 2025',
+    sourceHref: 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025',
   },
   {
-    value: '5.7×',
-    label:
-      'higher revenue per employee at top AI-native companies vs leading SaaS firms ($3.48M vs $610K)',
-    sourceLabel: 'Leonis Capital AI 100, 2025',
-    sourceHref: 'https://www.leoniscap.com/research/the-leonis-ai-100',
+    // "About one-third say AI saves their team 10 to 14 hours per week, and another third say it saves them over 15 hours."
+    value: '2 in 3',
+    label: 'marketing teams say AI saves them 10 or more hours a week',
+    sourceLabel: 'HubSpot, 2026 State of Marketing',
+    sourceHref: 'https://blog.hubspot.com/marketing/hubspot-blog-marketing-industry-trends-report',
   },
   {
-    value: '22%',
-    label:
-      'higher ROAS on AI-optimized Meta campaigns vs standard setup — and that gap is widening',
-    sourceLabel: 'Meta Advantage+, 2025',
-    sourceHref: 'https://coinis.com/blog/meta-advantage-plus-ai-ads-updates-2025',
+    // "...for every dollar spent with our AI-enabled Advantage+ products, advertisers generate on average $4.52 in revenue
+    // for their businesses, an increase of 22% compared to business as usual campaigns."
+    value: '$4.52',
+    label: 'in revenue for every $1 spent on Meta\u2019s AI-run Advantage+ ads, 22% more than standard campaigns (Meta\u2019s own studies)',
+    sourceLabel: 'Meta, Apr 2025',
+    sourceHref: 'https://business.meta.com/news/meta-advantage-explained-in-two-minutes/',
   },
 ]
 
@@ -162,9 +163,9 @@ export default function UrgencySection() {
                 rel="noopener noreferrer"
                 style={{
                   fontFamily: 'var(--font-display)',
-                  fontSize: '11px',
-                  color: 'rgba(255,255,255,0.35)',
-                  letterSpacing: '0.02em',
+                  fontSize: '13px',
+                  color: 'rgba(255,255,255,0.6)',
+                  letterSpacing: '0.01em',
                   textDecoration: 'none',
                   borderTop: '1px solid rgba(255,255,255,0.06)',
                   paddingTop: '12px',

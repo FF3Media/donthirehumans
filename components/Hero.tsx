@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import Image from 'next/image'
-import Link from 'next/link'
 import CallPromise from '@/components/CallPromise'
 
 // Example activity only: shows what each agent does, not a client result.
@@ -77,7 +76,7 @@ export default function Hero() {
               display: 'block',
               fontFamily: 'var(--font-display)',
               fontWeight: 800,
-              fontSize: 'clamp(52px, 8.5vw, 120px)',
+              fontSize: 'clamp(48px, 7vw, 100px)',
               lineHeight: 1.0,
               letterSpacing: '-0.04em',
               color: i === 1 ? 'var(--color-accent)' : 'var(--color-text)',
@@ -93,7 +92,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: 'easeOut', delay: 0.38 }}
-        style={{ marginTop: '16px', position: 'relative', zIndex: 2 }}
+        style={{ marginTop: 'clamp(20px, 2.2vw, 28px)', position: 'relative', zIndex: 2 }}
       >
         <p style={{
           fontFamily: 'var(--font-display)',
@@ -110,21 +109,6 @@ export default function Hero() {
           <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure business across 30+&nbsp;websites</strong>.
           Now we build yours.
         </p>
-        <p style={{
-          fontFamily: 'var(--font-display)',
-          fontSize: '15px',
-          lineHeight: 1.5,
-          color: 'var(--color-muted)',
-          letterSpacing: '-0.01em',
-          margin: '14px auto 0',
-          maxWidth: '560px',
-          textWrap: 'balance',
-        }}>
-          Built by Frank Fitzgerald, an operator who runs marketing and sales teams.{' '}
-          <Link href="/about" style={{ color: 'var(--color-accent)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
-            Meet Frank
-          </Link>
-        </p>
       </motion.div>
 
       {/* CTA row */}
@@ -133,7 +117,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: 'easeOut', delay: 0.5 }}
         style={{
-          marginTop: 'clamp(28px, 4vw, 44px)',
+          marginTop: 'clamp(36px, 4.5vw, 56px)',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -172,7 +156,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.65 }}
         style={{
-          marginTop: 'clamp(32px, 5vw, 52px)',
+          marginTop: 'clamp(44px, 5.5vw, 68px)',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',

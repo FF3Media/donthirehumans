@@ -2,7 +2,6 @@
 
 import Nav from '@/components/Nav'
 import Hero from '@/components/Hero'
-import BrandsSection from '@/components/BrandsSection'
 import AgentsSection from '@/components/AgentsSection'
 import IndustriesSection from '@/components/IndustriesSection'
 import UrgencySection from '@/components/UrgencySection'
@@ -18,7 +17,6 @@ export default function Home() {
       <UrgencySection />
       <IndustriesSection />
       <AgentsSection />
-      <BrandsSection />
       <IntegrationsSection />
       <FinalCTA />
       <Footer />

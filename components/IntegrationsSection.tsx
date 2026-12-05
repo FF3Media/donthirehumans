@@ -43,6 +43,86 @@ const integrations = [
 
 const vp = { once: true, margin: '-80px' as const }
 
+// Official logos, shown in one color at one height (Frank, Dec 5, 2026).
+// mark: icon-only logo, shown with the product name; wordmark: logo already spells the name.
+type Logo = { name: string; file: string; kind: 'mark' | 'wordmark'; suffix?: string; alt?: string; h?: number }
+const storePlatforms: Logo[] = [
+  { name: 'Shopify', file: 'shopify', kind: 'mark' },
+  { name: 'WooCommerce', file: 'woocommerce', kind: 'wordmark', h: 26 },
+  { name: 'Adobe Commerce (Magento)', file: 'adobe', kind: 'wordmark', suffix: 'Commerce (Magento)', alt: 'Adobe', h: 21 },
+  { name: 'BigCommerce', file: 'bigcommerce', kind: 'mark' },
+]
+const tools: Logo[] = [
+  { name: 'Klaviyo', file: 'klaviyo', kind: 'wordmark', h: 22 },
+  { name: 'Google Analytics', file: 'googleanalytics', kind: 'mark' },
+  { name: 'Google Ads', file: 'googleads', kind: 'mark' },
+  { name: 'Meta Ads', file: 'meta', kind: 'mark' },
+  { name: 'Search Console', file: 'googlesearchconsole', kind: 'mark' },
+  { name: 'TikTok Ads', file: 'tiktok', kind: 'mark' },
+  { name: 'Gorgias', file: 'gorgias', kind: 'wordmark', h: 30 },
+  { name: 'Yotpo', file: 'yotpo', kind: 'wordmark' },
+]
+
+function LogoItem({ logo }: { logo: Logo }) {
+  return (
+    <li style={{ display: 'flex', alignItems: 'center', gap: '10px', height: '36px', listStyle: 'none' }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={`/logos/${logo.file}.svg`}
+        alt={logo.kind === 'mark' ? '' : logo.alt ?? logo.name}
+        style={{
+          height: `${logo.h ?? (logo.kind === 'mark' ? 26 : 24)}px`,
+          width: 'auto',
+          filter: 'brightness(0) invert(1)',
+          opacity: 0.85,
+        }}
+      />
+      {(logo.kind === 'mark' || logo.suffix) && (
+        <span style={{
+          fontFamily: 'var(--font-display)',
+          fontWeight: 600,
+          fontSize: '18px',
+          letterSpacing: '-0.02em',
+          color: 'rgba(255,255,255,0.85)',
+          whiteSpace: 'nowrap',
+        }}>
+          {logo.kind === 'mark' ? logo.name : logo.suffix}
+        </span>
+      )}
+    </li>
+  )
+}
+
+function LogoRow({ label, logos }: { label: string; logos: Logo[] }) {
+  return (
+    <div style={{ textAlign: 'center' }}>
+      <p style={{
+        fontFamily: 'var(--font-display)',
+        fontSize: '13px',
+        fontWeight: 500,
+        color: 'rgba(255,255,255,0.6)',
+        letterSpacing: '0.08em',
+        textTransform: 'uppercase',
+        margin: '0 0 18px',
+      }}>
+        {label}
+      </p>
+      <ul style={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'center',
+        alignItems: 'center',
+        gap: 'clamp(20px, 3.2vw, 44px)',
+        rowGap: '18px',
+        padding: 0,
+        margin: 0,
+      }}>
+        {logos.map((l) => <LogoItem key={l.file} logo={l} />)}
+      </ul>
+    </div>
+  )
+}
+
 export default function IntegrationsSection() {
   const [active, setActive] = useState('shopify')
   const current = integrations.find(i => i.id === active)!
@@ -89,7 +169,7 @@ export default function IntegrationsSection() {
             textTransform: 'uppercase',
             marginBottom: '20px',
           }}>
-            Live Data. Real Actions.
+            Integrations
           </p>
           <h2 style={{
             fontFamily: 'var(--font-display)',
@@ -100,9 +180,9 @@ export default function IntegrationsSection() {
             color: '#fff',
             marginBottom: '20px',
           }}>
-            Your agents connect directly
+            Works with the tools
             <br />
-            <span style={{ color: 'var(--color-accent-on-dark)' }}>to your data.</span>
+            <span style={{ color: 'var(--color-accent-on-dark)' }}>you already run on.</span>
           </h2>
           <p style={{
             fontFamily: 'var(--font-display)',
@@ -112,9 +192,36 @@ export default function IntegrationsSection() {
             maxWidth: '560px',
             margin: '0 auto',
           }}>
-            Connect once. Your agents read live data from your existing tools, spot what&apos;s working and what isn&apos;t, and make changes — without you lifting a finger.
+            Connect once. Your agents read live data from your store and tools, spot what&apos;s working and what isn&apos;t, and make the changes.
           </p>
         </motion.div>
+
+        {/* Logos: store platforms, then tools */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={vp}
+          transition={{ duration: 0.5 }}
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 'clamp(32px, 4vw, 44px)',
+            marginBottom: 'clamp(56px, 7vw, 88px)',
+          }}
+        >
+          <LogoRow label="Store platforms" logos={storePlatforms} />
+          <LogoRow label="Marketing and service tools" logos={tools} />
+        </motion.div>
+
+        <p style={{
+          fontFamily: 'var(--font-display)',
+          fontSize: '15px',
+          color: 'rgba(255,255,255,0.65)',
+          textAlign: 'center',
+          margin: '0 0 20px',
+        }}>
+          See what an agent does with each one:
+        </p>
 
         {/* Platform selector */}
         <motion.div
