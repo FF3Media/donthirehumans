@@ -942,7 +942,7 @@ When a negative review does arrive, Vera responds publicly and professionally. S
 
 Then she identifies the specific points where customers are leaving and why. Not hunches. Data. A product page with high traffic but a 0.8 percent add-to-cart rate has a specific problem. Unclear value prop, missing social proof, wrong price anchoring, or confusing UX. Eve diagnoses it, proposes a test, and runs it.
 
-She runs structured A/B tests simultaneously, tracks statistical significance, and implements winning variants. The improvements compound. A 0.5 percent lift in checkout conversion, a 0.3 percent lift on the product page, a 0.2 percent lift from a stronger CTA. Each one small, together they move your revenue materially without spending another pound on acquisition.`,
+She runs structured A/B tests simultaneously, tracks statistical significance, and implements winning variants. The improvements compound. A 0.5 percent lift in checkout conversion, a 0.3 percent lift on the product page, a 0.2 percent lift from a stronger CTA. Each one small, together they move your revenue materially without spending another dollar on acquisition.`,
     sections: [
       {
         heading: 'How does an AI conversion rate optimization agent work?',
