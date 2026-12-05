@@ -6,7 +6,7 @@ import CallPromise from '@/components/CallPromise'
 
 const auditItems = [
   'We review your current email flows and identify revenue gaps',
-  'We audit your SEO and AI search (GEO) visibility vs. competitors',
+  'We check your SEO and AI search (GEO) visibility vs. competitors',
   'We show you exactly what an agent would do, with specifics, not slides',
   'You decide if you want to move forward. No pressure. No follow-up spam.',
 ]
@@ -67,7 +67,7 @@ export default function FinalCTA() {
           Pick a time for a free 15-minute call. Here&apos;s exactly what happens on it:
         </p>
 
-        {/* Audit breakdown */}
+        {/* What happens on the call */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%', maxWidth: '520px', textAlign: 'left' }}>
           {auditItems.map((item, i) => (
             <motion.div
@@ -86,7 +86,6 @@ export default function FinalCTA() {
 
         <a
           href="/contact"
-          aria-label="Book your free 15-minute audit"
           style={{
             fontFamily: 'var(--font-display)',
             fontWeight: 500,
@@ -107,7 +106,7 @@ export default function FinalCTA() {
           onMouseEnter={() => setHovered(true)}
           onMouseLeave={() => setHovered(false)}
         >
-          Book Free Audit
+          Get my free AI plan
         </a>
 
         <div style={{ marginTop: '-8px' }}>

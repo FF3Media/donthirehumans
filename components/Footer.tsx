@@ -92,7 +92,7 @@ export default function Footer() {
             </div>
             {[
               { label: 'Blog', href: '/blog' },
-              { label: 'Book an Audit', href: '/contact' },
+              { label: 'Get my free AI plan', href: '/contact' },
             ].map((item) => (
               <a
                 key={item.label}

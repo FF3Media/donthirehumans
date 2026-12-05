@@ -815,7 +815,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
               maxWidth: '440px',
               margin: '0 auto 32px',
             }}>
-              Book a free audit and we&apos;ll show you exactly what {agent.name} can do for your business before you commit to anything.
+              Get your free AI plan and we&apos;ll show you exactly what {agent.name} can do for your business before you commit to anything.
             </p>
             <Link
               href="#chat"

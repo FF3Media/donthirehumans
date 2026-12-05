@@ -179,7 +179,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
               letterSpacing: '-0.01em', padding: '14px 28px', borderRadius: '980px',
               backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
             }}>
-              Book free audit →
+              Get my free AI plan
             </Link>
             <Link href="/agents" style={{
               fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '15px',
@@ -487,7 +487,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
             color: 'rgba(255,255,255,0.45)', lineHeight: 1.6,
             maxWidth: '480px', margin: '0 auto 32px',
           }}>
-            Book a free audit and we&apos;ll tell you exactly which agents will move the needle for your business.
+            Get your free AI plan and we&apos;ll tell you exactly which agents will move the needle for your business.
           </p>
           <Link href="/contact" style={{
             display: 'inline-block',
@@ -496,7 +496,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
             padding: '14px 32px', borderRadius: '980px',
             backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
           }}>
-            Book free audit
+            Get my free AI plan
           </Link>
         </section>
 

@@ -261,7 +261,7 @@ export default function AgentsSection() {
             onMouseEnter={(e) => { e.currentTarget.style.opacity = '0.85' }}
             onMouseLeave={(e) => { e.currentTarget.style.opacity = '1' }}
           >
-            Book Free Audit
+            Get my free AI plan
           </a>
           <CallPromise />
         </motion.div>

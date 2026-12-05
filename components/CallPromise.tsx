@@ -1,5 +1,5 @@
-// The one promise under every "Book Free Audit" button (Frank, Dec 5, 2026).
-export const CALL_PROMISE = '15-minute call. We show you where AI would save you time and money.'
+// The one promise under every "Get my free AI plan" button (Frank, Dec 5, 2026).
+export const CALL_PROMISE = '15-minute call. You leave with 3 places AI would save you time and money.'
 
 export default function CallPromise({ dark = false, align = 'center' }: { dark?: boolean; align?: 'center' | 'left' }) {
   return (

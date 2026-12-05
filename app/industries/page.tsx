@@ -160,7 +160,7 @@ export default function IndustriesPage() {
             color: 'rgba(255,255,255,0.45)', lineHeight: 1.6,
             maxWidth: '480px', margin: '0 auto 32px',
           }}>
-            Our agents work across most industries. Book a free audit and we&apos;ll map the right stack for your business.
+            Our agents work across most industries. Get your free AI plan and we&apos;ll map the right stack for your business.
           </p>
           <Link href="/contact" style={{
             display: 'inline-block',
@@ -169,7 +169,7 @@ export default function IndustriesPage() {
             padding: '14px 32px', borderRadius: '980px',
             backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
           }}>
-            Book free audit
+            Get my free AI plan
           </Link>
         </section>
 

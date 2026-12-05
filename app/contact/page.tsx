@@ -100,17 +100,6 @@ export default function ContactPage() {
                 </div>
               )}
               <div style={{ marginBottom: 'clamp(32px, 4vw, 48px)' }}>
-                <p style={{
-                  fontFamily: 'var(--font-display)',
-                  fontWeight: 500,
-                  fontSize: '12px',
-                  color: 'var(--color-muted)',
-                  letterSpacing: '0.1em',
-                  textTransform: 'uppercase',
-                  marginBottom: '16px',
-                }}>
-                  Free 15-minute call
-                </p>
                 <h1 style={{
                   fontFamily: 'var(--font-display)',
                   fontWeight: 800,
@@ -120,7 +109,7 @@ export default function ContactPage() {
                   color: 'var(--color-text)',
                   marginBottom: '16px',
                 }}>
-                  Let&apos;s see what your brand is leaving on the table.
+                  Get your free AI plan.
                 </h1>
                 <p style={{
                   fontFamily: 'var(--font-display)',
@@ -130,7 +119,7 @@ export default function ContactPage() {
                   lineHeight: 1.6,
                   letterSpacing: '-0.01em',
                 }}>
-                  Pick a time below. We show you where AI would save you time and money.
+                  Pick a time for a 15-minute call. You leave with 3 places AI would save you time and money.
                 </p>
               </div>
 
@@ -139,7 +128,7 @@ export default function ContactPage() {
                 {BOOKING_URL ? (
                   <iframe
                     src={BOOKING_URL}
-                    title="Book your free 15-minute call"
+                    title="Book your 15-minute call for your free AI plan"
                     style={{ border: 0, width: '100%', height: '640px', borderRadius: '16px', backgroundColor: 'var(--color-surface)' }}
                   />
                 ) : (
@@ -359,7 +348,7 @@ export default function ContactPage() {
                 lineHeight: 1.6,
                 letterSpacing: '-0.01em',
               }}>
-                We&apos;ll email you a link to book your free 15-minute call, where we show you where AI would save you time and money.
+                We&apos;ll email you a link to book your 15-minute call. You leave with 3 places AI would save you time and money.
               </p>
             </div>
           )}

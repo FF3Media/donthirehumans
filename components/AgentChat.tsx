@@ -212,7 +212,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
       }
     } catch (err) {
       console.error(err)
-      setError('Something went wrong. Try again or book a free audit.')
+      setError('Something went wrong. Try again or get your free AI plan.')
       setMessages(next) // remove the placeholder
     } finally {
       setStreaming(false)
@@ -591,7 +591,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                   textAlign: 'center',
                   letterSpacing: '0.02em',
                 }}>
-                  AI employee. May produce errors. Book a free audit for specifics.
+                  AI employee. May produce errors. Get your free AI plan for specifics.
                 </div>
               </div>
             </motion.div>

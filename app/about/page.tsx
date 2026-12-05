@@ -306,7 +306,7 @@ export default function AboutPage() {
                 letterSpacing: '-0.01em', padding: '14px 28px', borderRadius: '980px',
                 backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
               }}>
-                Book Free Audit
+                Get my free AI plan
               </Link>
               <Link href="/agents" style={{
                 fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '15px',
@@ -585,7 +585,7 @@ export default function AboutPage() {
             padding: '14px 32px', borderRadius: '980px',
             backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
           }}>
-            Book Free Audit
+            Get my free AI plan
           </Link>
           <CallPromise dark />
         </section>

@@ -100,7 +100,7 @@ export default function AgentsPage() {
                 transition: 'opacity 200ms ease',
               }}
             >
-              Book a free audit →
+              Get my free AI plan
             </Link>
           </div>
         </section>
@@ -231,7 +231,7 @@ export default function AgentsPage() {
             maxWidth: '480px',
             margin: '0 auto 32px',
           }}>
-            Book a free audit and we&apos;ll tell you exactly which agents will move the needle for your business.
+            Get your free AI plan and we&apos;ll tell you exactly which agents will move the needle for your business.
           </p>
           <Link
             href="/contact"
@@ -248,7 +248,7 @@ export default function AgentsPage() {
               textDecoration: 'none',
             }}
           >
-            Book free audit
+            Get my free AI plan
           </Link>
         </section>
 

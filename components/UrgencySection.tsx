@@ -228,7 +228,7 @@ export default function UrgencySection() {
               textDecoration: 'none',
             }}
           >
-            Book Free Audit
+            Get my free AI plan
           </a>
           <CallPromise dark />
         </motion.div>

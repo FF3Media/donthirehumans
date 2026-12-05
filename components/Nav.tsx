@@ -300,8 +300,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
             ))}
             <a
               href="/contact"
-              aria-label="Book a free audit"
-              style={{
+                            style={{
                 fontFamily: 'var(--font-display)',
                 fontWeight: 500,
                 fontSize: '14px',
@@ -319,7 +318,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
               onMouseEnter={(e) => { e.currentTarget.style.opacity = '0.85' }}
               onMouseLeave={(e) => { e.currentTarget.style.opacity = '1' }}
             >
-              Book Free Audit
+              Get my free AI plan
             </a>
           </div>
 
@@ -460,7 +459,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                 textAlign: 'center',
               }}
             >
-              Book Free Audit →
+              Get my free AI plan
             </motion.a>
           </motion.div>
         )}
