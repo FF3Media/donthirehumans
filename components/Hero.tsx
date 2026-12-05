@@ -1,21 +1,40 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { useEffect, useState } from 'react'
+import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import Image from 'next/image'
 
+// Example activity only: shows what each agent does, not a client result.
 const agents = [
-  { label: 'Frank',  avatar: '/Frank.png'  },
-  { label: 'Emmy',   avatar: '/Emmy.png'   },
-  { label: 'Musa',   avatar: '/Musa.png'   },
-  { label: 'Barry',  avatar: '/Barry.png'  },
-  { label: 'Clark',  avatar: '/Clark.png'  },
-  { label: 'Hannah', avatar: '/Hannah.png' },
-  { label: 'Bruce',  avatar: '/Bruce.png'  },
-  { label: 'Vera',   avatar: '/Vera.png'   },
-  { label: 'Eve',    avatar: '/Evie.png'   },
+  { label: 'Frank',  avatar: '/Frank.png',  role: 'Founder',          task: 'Reviewed this week\u2019s numbers with your team' },
+  { label: 'Emmy',   avatar: '/Emmy.png',   role: 'Email agent',      task: 'Sent the abandoned-cart flow to 1,240 shoppers' },
+  { label: 'Musa',   avatar: '/Musa.png',   role: 'Paid search agent', task: 'Paused 3 ads losing money, moved budget to the winner' },
+  { label: 'Barry',  avatar: '/Barry.png',  role: 'Social agent',     task: 'Posted today\u2019s product video to Instagram and TikTok' },
+  { label: 'Clark',  avatar: '/Clark.png',  role: 'Customer service', task: 'Answered 38 order questions overnight' },
+  { label: 'Hannah', avatar: '/Hannah.png', role: 'Content agent',    task: 'Wrote 4 product descriptions in your brand voice' },
+  { label: 'Bruce',  avatar: '/Bruce.png',  role: 'SMS agent',        task: 'Sent the weekend offer to your VIP customers' },
+  { label: 'Vera',   avatar: '/Vera.png',   role: 'Reviews agent',    task: 'Replied to 12 new reviews, flagged 1 for you' },
+  { label: 'Eve',    avatar: '/Evie.png',   role: 'Conversion agent', task: 'Started an A/B test on the checkout button' },
 ]
 
+const STEP_MS = 2600
+
 export default function Hero() {
+  const reduce = useReducedMotion()
+  const [active, setActive] = useState(1)
+  const [paused, setPaused] = useState(false)
+
+  useEffect(() => {
+    if (reduce || paused) return
+    const id = setInterval(() => {
+      if (document.hidden) return
+      setActive((a) => (a + 1) % agents.length)
+    }, STEP_MS)
+    return () => clearInterval(id)
+  }, [reduce, paused])
+
+  const current = agents[active]
+
   return (
     <section
       aria-label="Hero"
@@ -46,7 +65,7 @@ export default function Hero() {
 
       {/* Headline */}
       <h1 style={{ margin: 0, maxWidth: '960px', position: 'relative', zIndex: 2 }}>
-        {['AI Employees that power', 'your business.'].map((line, i) => (
+        {['We build AI teams', 'that grow your business.'].map((line, i) => (
           <motion.div
             key={line}
             initial={{ opacity: 0, y: 40 }}
@@ -141,41 +160,106 @@ export default function Hero() {
         }}
       >
         {/* Avatars */}
-        <div style={{ display: 'flex', alignItems: 'center' }}>
-          {agents.map((agent, i) => (
-            <div
-              key={agent.label}
-              title={agent.label}
+        <div
+          style={{ display: 'flex', alignItems: 'center', height: '60px' }}
+          onMouseLeave={() => setPaused(false)}
+        >
+          {agents.map((agent, i) => {
+            const on = i === active
+            return (
+              <button
+                key={agent.label}
+                type="button"
+                aria-label={`${agent.label}, ${agent.role}`}
+                aria-pressed={on}
+                onMouseEnter={() => { setPaused(true); setActive(i) }}
+                onFocus={() => { setPaused(true); setActive(i) }}
+                onBlur={() => setPaused(false)}
+                style={{
+                  width: '44px',
+                  height: '44px',
+                  padding: 0,
+                  borderRadius: '50%',
+                  overflow: 'hidden',
+                  border: '2.5px solid var(--color-bg)',
+                  boxShadow: on ? '0 0 0 2.5px var(--color-accent)' : 'none',
+                  backgroundColor: '#E8E8ED',
+                  marginLeft: i === 0 ? 0 : '-12px',
+                  position: 'relative',
+                  zIndex: on ? 99 : agents.length - i,
+                  transform: on ? 'translateY(-6px) scale(1.18)' : 'translateY(0) scale(1)',
+                  filter: on ? 'none' : 'saturate(0.85)',
+                  transition: 'transform 420ms cubic-bezier(.22,1,.36,1), box-shadow 220ms, filter 220ms',
+                  cursor: 'pointer',
+                }}
+              >
+                <Image
+                  src={agent.avatar}
+                  alt=""
+                  width={44}
+                  height={44}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }}
+                />
+              </button>
+            )
+          })}
+        </div>
+
+        {/* What the selected agent just did (example) */}
+        <div
+          aria-live="polite"
+          style={{
+            minHeight: '58px',
+            width: 'min(440px, 90vw)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={current.label}
+              initial={reduce ? false : { opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={reduce ? { opacity: 0 } : { opacity: 0, y: -6 }}
+              transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
               style={{
-                width: '44px',
-                height: '44px',
-                borderRadius: '50%',
-                overflow: 'hidden',
-                border: '2.5px solid var(--color-bg)',
-                backgroundColor: '#E8E8ED',
-                marginLeft: i === 0 ? 0 : '-12px',
-                position: 'relative',
-                zIndex: agents.length - i,
-                transition: 'transform 200ms, z-index 0ms',
-              }}
-              onMouseEnter={(e) => {
-                (e.currentTarget as HTMLElement).style.transform = 'translateY(-4px) scale(1.1)'
-                ;(e.currentTarget as HTMLElement).style.zIndex = '99'
-              }}
-              onMouseLeave={(e) => {
-                (e.currentTarget as HTMLElement).style.transform = 'translateY(0) scale(1)'
-                ;(e.currentTarget as HTMLElement).style.zIndex = String(agents.length - i)
+                display: 'flex',
+                alignItems: 'center',
+                gap: '10px',
+                padding: '10px 16px',
+                borderRadius: '14px',
+                backgroundColor: '#FFFFFF',
+                border: '1px solid rgba(0,0,0,0.08)',
+                boxShadow: '0 6px 20px rgba(0,0,0,0.06)',
+                textAlign: 'left',
               }}
             >
-              <Image
-                src={agent.avatar}
-                alt={agent.label}
-                width={44}
-                height={44}
-                style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }}
-              />
-            </div>
-          ))}
+              <span
+                aria-hidden
+                style={{
+                  flexShrink: 0,
+                  width: '22px',
+                  height: '22px',
+                  borderRadius: '50%',
+                  backgroundColor: 'var(--color-accent)',
+                  color: '#fff',
+                  fontSize: '13px',
+                  lineHeight: '22px',
+                  textAlign: 'center',
+                  fontWeight: 700,
+                }}
+              >
+                ✓
+              </span>
+              <span style={{ fontFamily: 'var(--font-display)', fontSize: '14px', lineHeight: 1.35, color: 'var(--color-text)' }}>
+                <strong style={{ fontWeight: 600 }}>{current.label}</strong>
+                <span style={{ color: 'var(--color-muted)' }}> · {current.role}</span>
+                <br />
+                {current.task}
+              </span>
+            </motion.div>
+          </AnimatePresence>
         </div>
 
         {/* Label */}
@@ -186,7 +270,7 @@ export default function Hero() {
           letterSpacing: '-0.01em',
           margin: 0,
         }}>
-          Fully managed agents.
+          Fully managed agents. Example activity.
         </p>
       </motion.div>
     </section>
