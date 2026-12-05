@@ -351,7 +351,7 @@ export default function AboutPage() {
               Then comes the rest of it. Sick days. Parental leave. Two weeks off in August. The Slack going dark on a Friday at 4pm. The Monday morning where someone you trained for a year tells you they&apos;re leaving for a 15% raise. The awkward fire when a hire isn&apos;t working out. The recruiter call to start it all again.
             </p>
             <p style={{ margin: 0 }}>
-              And the math gets worse every year. Every hire brings a salary, benefits, tools and a manager to manage them. By the time you&apos;ve covered head of marketing, paid media, SEO, email, and content, you&apos;re carrying a full payroll before a single ad has run.
+              And it gets more expensive every year. Every hire brings a salary, benefits, tools and a manager to manage them. By the time you&apos;ve covered head of marketing, paid media, SEO, email, and content, you&apos;re carrying a full payroll before a single ad has run.
             </p>
             <p style={{ margin: 0 }}>
               I kept asking the same question: what if the team didn&apos;t need to be human? What if the work — the actual execution — could be done by software that doesn&apos;t quit, doesn&apos;t need health insurance, and doesn&apos;t take a vacation?
