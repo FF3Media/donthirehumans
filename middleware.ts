@@ -7,6 +7,9 @@ const PASSWORD = process.env.SITE_PASSWORD
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl
 
+  // Local preview only (next dev): no password. The live site stays gated.
+  if (process.env.NODE_ENV === 'development') return NextResponse.next()
+
   // Allow the password page, any API route, Next assets, and public files.
   // API routes are open so they can stream and return their own JSON errors
   // rather than being 302'd to an HTML password screen.
