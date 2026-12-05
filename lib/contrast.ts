@@ -16,12 +16,21 @@ const mix = (hex: string, t: number) => {
 }
 
 /** A brand color made light enough to read as text on the Core navy (at least 5.2:1 on the card color #0B1220, which leaves room for the tinted cards). */
-export function onDark(hex: string): string {
+export function onDark(hex: string, bg = '#0B1220', target = 5.2): string {
   if (!/^#[0-9a-fA-F]{6}$/.test(hex)) return hex
   let t = 0
   let c = hex
-  while (ratio(c, '#0B1220') < 5.2 && t < 1) { t += 0.04; c = mix(hex, t) }
+  while (ratio(c, bg) < target && t < 1) { t += 0.04; c = mix(hex, t) }
   return c
+}
+
+/** A brand color as text on a badge tinted with that same color (`${color}18` over the card): measured against the tint. */
+export function onTint(hex: string, alphaHex = '18', base = '#0B1220'): string {
+  if (!/^#[0-9a-fA-F]{6}$/.test(hex)) return hex
+  const a = parseInt(alphaHex, 16) / 255
+  const ch = (h: string, i: number) => parseInt(h.slice(1 + i, 3 + i), 16)
+  const bg = '#' + [0, 2, 4].map((i) => Math.round(ch(base, i) * (1 - a) + ch(hex, i) * a).toString(16).padStart(2, '0')).join('')
+  return onDark(hex, bg, 4.9)
 }
 
 /** Text color for a button filled with a brand color: dark ink on light colors, white on dark ones. */

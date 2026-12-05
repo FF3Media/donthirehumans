@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { onDark } from '@/lib/contrast'
+import { onDark, onTint } from '@/lib/contrast'
 import CallPromise from '@/components/CallPromise'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
@@ -172,7 +172,7 @@ export default function AgentsPage() {
                       <span style={{
                         fontFamily: 'var(--font-display)',
                         fontSize: '11px',
-                        color: onDark(agent.color),
+                        color: onTint(agent.color, '18'),
                         letterSpacing: '0.05em',
                         textTransform: 'uppercase',
                       }}>
