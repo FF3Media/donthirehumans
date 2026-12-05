@@ -2,12 +2,12 @@
 
 // Footer: current pages only, body-size text (Frank, Dec 5, 2026 design review).
 // No city or country: Frank doesn't want the brand to read as local (Dec 5, 2026).
+// No "Get my free AI plan" link: the closing section right above already has the button (Frank, Dec 5, 2026).
 const links = [
   { label: 'Agents', href: '/agents' },
   { label: 'Industries', href: '/industries' },
   { label: 'About', href: '/about' },
   { label: 'Blog', href: '/blog' },
-  { label: 'Get my free AI plan', href: '/contact' },
 ]
 
 const text = {

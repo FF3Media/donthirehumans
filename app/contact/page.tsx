@@ -242,10 +242,8 @@ export default function ContactPage() {
                 <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
                   No call needed.
                 </p>
-                {/* POSTAL ADDRESS PLACEHOLDER: Frank to choose a mailing address (PO box or virtual mailbox).
-                    Canada's anti-spam law wants it with the consent request and in every marketing email footer. */}
+                {/* No postal address or email here (Frank, Dec 5, 2026: "remove the postal address and email from the contact page"). */}
                 <p style={{ ...lead, fontSize: '13px', lineHeight: 1.5, textAlign: 'center', margin: 0 }}>
-                  Frank Media · [postal address to come] · ff@frankmedia.co ·{' '}
                   <a href="/privacy" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Privacy policy</a>
                 </p>
               </form>
