@@ -32,7 +32,7 @@ export default function LegalPage({ title, updated, children }: { title: string;
         .legal p { margin: 0 0 16px; }
         .legal ul { margin: 0 0 16px; padding-left: 22px; }
         .legal li { margin-bottom: 8px; }
-        .legal a { color: var(--color-accent); text-underline-offset: 3px; }
+        .legal a { color: var(--color-accent-on-dark); text-underline-offset: 3px; }
         .legal a:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: 2px; }
       `}</style>
     </>

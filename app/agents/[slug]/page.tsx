@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { onDark } from '@/lib/contrast'
 import CallPromise from '@/components/CallPromise'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -130,7 +131,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
             gap: '8px',
             fontFamily: 'var(--font-display)',
             fontSize: '13px',
-            color: 'rgba(255,255,255,0.4)',
+            color: 'rgba(255,255,255,0.6)',
             letterSpacing: '-0.01em',
           }}>
             <li>
@@ -175,7 +176,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 fontFamily: 'var(--font-display)',
                 fontWeight: 700,
                 fontSize: 'clamp(20px, 2.4vw, 28px)',
-                color: agent.color,
+                color: onDark(agent.color),
                 lineHeight: 1.2,
                 letterSpacing: '-0.02em',
                 marginBottom: '20px',
@@ -222,7 +223,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                     padding: '14px 28px',
                     borderRadius: '980px',
                     border: `1.5px solid ${agent.color}`,
-                    color: agent.color,
+                    color: onDark(agent.color),
                     textDecoration: 'none',
                   }}
                 >
@@ -273,7 +274,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                       fontFamily: 'var(--font-display)',
                       fontWeight: 700,
                       fontSize: 'clamp(18px, 2vw, 24px)',
-                      color: agent.color,
+                      color: onDark(agent.color),
                       letterSpacing: '-0.02em',
                       lineHeight: 1.1,
                       marginBottom: '6px',
@@ -283,7 +284,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                     <div style={{
                       fontFamily: 'var(--font-display)',
                       fontSize: '10px',
-                      color: 'rgba(255,255,255,0.4)',
+                      color: 'rgba(255,255,255,0.6)',
                       letterSpacing: '0.03em',
                       lineHeight: 1.4,
                     }}>
@@ -312,7 +313,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
             gap: '12px',
             fontFamily: 'var(--font-display)',
             fontSize: '13px',
-            color: 'rgba(255,255,255,0.4)',
+            color: 'rgba(255,255,255,0.6)',
             letterSpacing: '-0.01em',
           }}>
             <span>By the <Link href="/" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none', borderBottom: '1px solid rgba(255,255,255,0.2)' }}>Frank Media</Link> team</span>
@@ -343,7 +344,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   fontFamily: 'var(--font-display)',
                   fontWeight: 700,
                   fontSize: '14px',
-                  color: agent.color,
+                  color: onDark(agent.color),
                   letterSpacing: '0.08em',
                   textTransform: 'uppercase',
                   margin: '0 0 16px',
@@ -369,7 +370,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                       lineHeight: 1.6,
                       letterSpacing: '-0.01em',
                     }}>
-                      <span aria-hidden="true" style={{ color: agent.color, marginTop: '2px', flexShrink: 0 }}>→</span>
+                      <span aria-hidden="true" style={{ color: onDark(agent.color), marginTop: '2px', flexShrink: 0 }}>→</span>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -446,7 +447,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 paddingTop: '24px',
                 borderTop: '1px solid rgba(255,255,255,0.06)',
               }}>
-                Pair Clark with our <Link href="/agents/content-agent" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>content marketing agent</Link> to compound rankings, or with our <Link href="/agents/paid-search-agent" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>paid search agent</Link> to capture demand while organic builds. <Link href="/agents" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>See all agents</Link>.
+                Pair Clark with our <Link href="/agents/content-agent" style={{ color: onDark(agent.color), textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>content marketing agent</Link> to compound rankings, or with our <Link href="/agents/paid-search-agent" style={{ color: onDark(agent.color), textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>paid search agent</Link> to capture demand while organic builds. <Link href="/agents" style={{ color: onDark(agent.color), textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>See all agents</Link>.
               </p>
             )}
           </section>
@@ -493,7 +494,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   letterSpacing: '-0.01em',
                   lineHeight: 1.55,
                 }}>
-                  <span aria-hidden="true" style={{ color: agent.color, fontSize: '14px', flexShrink: 0, marginTop: '1px' }}>✓</span>
+                  <span aria-hidden="true" style={{ color: onDark(agent.color), fontSize: '14px', flexShrink: 0, marginTop: '1px' }}>✓</span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -583,7 +584,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                     letterSpacing: '-0.01em',
                     lineHeight: 1.55,
                   }}>
-                    <span aria-hidden="true" style={{ color: agent.color, fontSize: '13px', flexShrink: 0, marginTop: '2px' }}>→</span>
+                    <span aria-hidden="true" style={{ color: onDark(agent.color), fontSize: '13px', flexShrink: 0, marginTop: '2px' }}>→</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -668,13 +669,13 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   color: 'rgba(255,255,255,0.75)',
                   minWidth: '640px',
                 }}>
-                  <caption style={{ captionSide: 'bottom', textAlign: 'left', padding: '12px 0 0', fontFamily: 'var(--font-display)', fontSize: '12px', color: 'rgba(255,255,255,0.4)', letterSpacing: '-0.01em' }}>
+                  <caption style={{ captionSide: 'bottom', textAlign: 'left', padding: '12px 0 0', fontFamily: 'var(--font-display)', fontSize: '12px', color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em' }}>
                     Comparison of Frank Media&apos;s AI SEO &amp; GEO agent vs. traditional SEO agency vs. in-house SEO hire.
                   </caption>
                   <thead>
                     <tr style={{ borderBottom: `2px solid ${agent.color}40` }}>
                       <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 600, color: 'rgba(255,255,255,0.5)', letterSpacing: '0.04em', fontSize: '12px', textTransform: 'uppercase' }}>What you get</th>
-                      <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 700, color: agent.color, letterSpacing: '-0.01em' }}>Clark</th>
+                      <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 700, color: onDark(agent.color), letterSpacing: '-0.01em' }}>Clark</th>
                       <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 600, color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em' }}>SEO Agency</th>
                       <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 600, color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em' }}>In-House SEO</th>
                     </tr>
@@ -690,7 +691,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
                         <th scope="row" style={{ textAlign: 'left', padding: '14px 16px', color: '#fff', fontWeight: 500 }}>{row[0]}</th>
-                        <td style={{ padding: '14px 16px', color: agent.color, fontWeight: 600 }}>{row[1]}</td>
+                        <td style={{ padding: '14px 16px', color: onDark(agent.color), fontWeight: 600 }}>{row[1]}</td>
                         <td style={{ padding: '14px 16px' }}>{row[2]}</td>
                         <td style={{ padding: '14px 16px' }}>{row[3]}</td>
                       </tr>
@@ -745,7 +746,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   gap: '16px',
                 }}>
                   <span>{faq.question}</span>
-                  <span aria-hidden="true" style={{ color: agent.color, fontSize: '18px', flexShrink: 0, lineHeight: 1 }}>+</span>
+                  <span aria-hidden="true" style={{ color: onDark(agent.color), fontSize: '18px', flexShrink: 0, lineHeight: 1 }}>+</span>
                 </summary>
                 <p style={{
                   fontFamily: 'var(--font-display)',
@@ -908,7 +909,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                       {a.tagline}
                     </div>
                   </div>
-                  <span aria-hidden="true" style={{ color: a.color, fontSize: '18px', flexShrink: 0 }}>→</span>
+                  <span aria-hidden="true" style={{ color: onDark(a.color), fontSize: '18px', flexShrink: 0 }}>→</span>
                 </Link>
               </li>
             ))}
@@ -919,7 +920,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
               style={{
                 fontFamily: 'var(--font-display)',
                 fontSize: '13px',
-                color: 'rgba(255,255,255,0.4)',
+                color: 'rgba(255,255,255,0.6)',
                 textDecoration: 'none',
                 letterSpacing: '-0.01em',
               }}

@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { onDark } from '@/lib/contrast'
 import CallPromise from '@/components/CallPromise'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -102,7 +103,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
             listStyle: 'none', padding: 0, margin: 0,
             display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px',
             fontFamily: 'var(--font-display)', fontSize: '13px',
-            color: 'rgba(255,255,255,0.4)', letterSpacing: '-0.01em',
+            color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em',
           }}>
             <li><Link href="/" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none' }}>Home</Link></li>
             <li aria-hidden="true" style={{ color: 'rgba(255,255,255,0.25)' }}>/</li>
@@ -121,7 +122,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
           <p style={{
             fontFamily: 'var(--font-display)',
             fontWeight: 500, fontSize: '12px',
-            color: industry.color,
+            color: onDark(industry.color),
             letterSpacing: '0.1em', textTransform: 'uppercase',
             marginBottom: '20px',
           }}>
@@ -143,7 +144,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
             fontFamily: 'var(--font-display)',
             fontWeight: 700,
             fontSize: 'clamp(20px, 2.4vw, 28px)',
-            color: industry.color,
+            color: onDark(industry.color),
             lineHeight: 1.2,
             letterSpacing: '-0.02em',
             marginBottom: '24px',
@@ -174,7 +175,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
             <Link href="/agents" style={{
               fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '15px',
               letterSpacing: '-0.01em', padding: '14px 28px', borderRadius: '980px',
-              border: `1.5px solid ${industry.color}`, color: industry.color, textDecoration: 'none',
+              border: `1.5px solid ${industry.color}`, color: onDark(industry.color), textDecoration: 'none',
             }}>
               Meet the agents
             </Link>
@@ -187,7 +188,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
           {/* Byline */}
           <p style={{
             fontFamily: 'var(--font-display)', fontSize: '13px',
-            color: 'rgba(255,255,255,0.4)', letterSpacing: '-0.01em',
+            color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em',
             marginBottom: '40px',
           }}>
             By the Frank Media team • Updated <time dateTime={industry.updated}>{new Date(industry.updated).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time> • Marketing for {industry.name}
@@ -203,7 +204,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
           }}>
             <h2 style={{
               fontFamily: 'var(--font-display)', fontSize: '13px',
-              color: industry.color, letterSpacing: '0.08em',
+              color: onDark(industry.color), letterSpacing: '0.08em',
               textTransform: 'uppercase', fontWeight: 700, margin: '0 0 12px',
             }}>
               {industry.shortName} marketing in 30 seconds
@@ -218,7 +219,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
                   color: 'rgba(255,255,255,0.85)', lineHeight: 1.55,
                   letterSpacing: '-0.01em', paddingLeft: '20px', position: 'relative',
                 }}>
-                  <span style={{ position: 'absolute', left: 0, color: industry.color }}>→</span>
+                  <span style={{ position: 'absolute', left: 0, color: onDark(industry.color) }}>→</span>
                   {bullet}
                 </li>
               ))}
@@ -298,7 +299,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
                   color: 'rgba(255,255,255,0.75)', lineHeight: 1.55,
                   letterSpacing: '-0.01em', paddingLeft: '24px', position: 'relative',
                 }}>
-                  <span style={{ position: 'absolute', left: 0, color: industry.color, fontWeight: 700 }}>×</span>
+                  <span style={{ position: 'absolute', left: 0, color: onDark(industry.color), fontWeight: 700 }}>×</span>
                   {p}
                 </li>
               ))}
@@ -372,7 +373,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
                 <span style={{
                   position: 'absolute', top: '20px', right: '20px',
                   fontFamily: 'var(--font-display)', fontSize: '12px',
-                  color: 'rgba(255,255,255,0.3)', fontWeight: 700,
+                  color: 'rgba(255,255,255,0.6)', fontWeight: 700,
                 }}>
                   #{i + 1}
                 </span>
@@ -395,7 +396,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
                     </h3>
                     <p style={{
                       fontFamily: 'var(--font-display)', fontSize: '12px',
-                      color: a.color, margin: 0, letterSpacing: '0.02em',
+                      color: onDark(a.color), margin: 0, letterSpacing: '0.02em',
                     }}>
                       {a.role}
                     </p>
@@ -443,7 +444,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
                 }}>
                   <span>{f.question}</span>
                   <span aria-hidden="true" className="faq-marker" style={{
-                    fontSize: '20px', color: industry.color,
+                    fontSize: '20px', color: onDark(industry.color),
                     transition: 'transform 200ms ease', flexShrink: 0,
                   }}>+</span>
                 </summary>

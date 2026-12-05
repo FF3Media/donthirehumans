@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { onDark } from '@/lib/contrast'
 import CallPromise from '@/components/CallPromise'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
@@ -171,7 +172,7 @@ export default function AgentsPage() {
                       <span style={{
                         fontFamily: 'var(--font-display)',
                         fontSize: '11px',
-                        color: agent.color,
+                        color: onDark(agent.color),
                         letterSpacing: '0.05em',
                         textTransform: 'uppercase',
                       }}>
@@ -198,7 +199,7 @@ export default function AgentsPage() {
                   gap: '6px',
                   fontFamily: 'var(--font-display)',
                   fontSize: '13px',
-                  color: agent.color,
+                  color: onDark(agent.color),
                   letterSpacing: '-0.01em',
                 }}>
                   <span>Chat with {agent.name}</span>

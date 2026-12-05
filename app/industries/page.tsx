@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import CallPromise from '@/components/CallPromise'
+import { onDark } from '@/lib/contrast'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
@@ -105,7 +106,7 @@ export default function IndustriesPage() {
                     </p>
                     <span style={{
                       fontFamily: 'var(--font-display)', fontSize: '13px',
-                      color: built.color, letterSpacing: '-0.01em',
+                      color: onDark(built.color), letterSpacing: '-0.01em',
                     }}>
                       View industry →
                     </span>
@@ -119,19 +120,18 @@ export default function IndustriesPage() {
                   borderRadius: '24px',
                   border: '1px solid rgba(255,255,255,0.06)',
                   padding: 'clamp(24px, 3vw, 36px)',
-                  opacity: 0.55,
                 }}>
                   <h2 style={{
                     fontFamily: 'var(--font-display)', fontWeight: 700,
                     fontSize: 'clamp(22px, 2vw, 26px)',
-                    color: '#fff', letterSpacing: '-0.02em',
+                    color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.02em',
                     margin: '0 0 12px',
                   }}>
                     {p.label}
                   </h2>
                   <p style={{
                     fontFamily: 'var(--font-display)', fontSize: '13px',
-                    color: 'rgba(255,255,255,0.4)', letterSpacing: '0.06em',
+                    color: 'rgba(255,255,255,0.6)', letterSpacing: '0.06em',
                     textTransform: 'uppercase', margin: 0,
                   }}>
                     Coming soon

@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import { onDark } from '@/lib/contrast'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
@@ -173,7 +174,7 @@ export default function AboutPage() {
             listStyle: 'none', padding: 0, margin: 0,
             display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px',
             fontFamily: 'var(--font-display)', fontSize: '13px',
-            color: 'rgba(255,255,255,0.4)', letterSpacing: '-0.01em',
+            color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em',
           }}>
             <li><Link href="/" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none' }}>Home</Link></li>
             <li aria-hidden="true" style={{ color: 'rgba(255,255,255,0.25)' }}>/</li>
@@ -289,7 +290,7 @@ export default function AboutPage() {
 
             <p style={{
               fontFamily: 'var(--font-display)', fontSize: '13px',
-              color: 'rgba(255,255,255,0.4)', letterSpacing: '-0.01em',
+              color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em',
               margin: '0 0 32px',
             }}>
               By <strong style={{ color: 'rgba(255,255,255,0.6)', fontWeight: 600 }}>Frank Fitzgerald</strong>, Founder · Updated <time dateTime={LAST_UPDATED}>{new Date(LAST_UPDATED).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
@@ -489,7 +490,7 @@ export default function AboutPage() {
                 </h3>
                 <p style={{
                   fontFamily: 'var(--font-display)', fontSize: '11px',
-                  color: a.color, margin: 0,
+                  color: onDark(a.color), margin: 0,
                   letterSpacing: '0.02em',
                 }}>
                   {a.role}

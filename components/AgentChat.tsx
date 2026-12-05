@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { inkOn, onDark } from '@/lib/contrast'
 import { motion, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
 
@@ -255,7 +256,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
               border: 'none',
               cursor: 'pointer',
               backgroundColor: color,
-              color: '#fff',
+              color: inkOn(color),
               fontFamily: 'var(--font-display)',
               fontWeight: 600,
               fontSize: '14px',
@@ -438,7 +439,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                         padding: '10px 14px',
                         borderRadius: m.role === 'user' ? '16px 16px 4px 16px' : '16px 16px 16px 4px',
                         backgroundColor: m.role === 'user' ? color : 'rgba(255,255,255,0.06)',
-                        color: m.role === 'user' ? '#fff' : 'rgba(255,255,255,0.9)',
+                        color: m.role === 'user' ? inkOn(color) : 'rgba(255,255,255,0.9)',
                         fontFamily: 'var(--font-display)',
                         fontSize: '14px',
                         lineHeight: 1.55,
@@ -514,7 +515,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                     fontFamily: 'var(--font-display)',
                     fontWeight: 600,
                     fontSize: '13px',
-                    color: color,
+                    color: onDark(color),
                     flexShrink: 0,
                     letterSpacing: '-0.01em',
                   }}>
@@ -570,7 +571,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                       borderRadius: '50%',
                       border: 'none',
                       backgroundColor: input.trim() && !streaming ? color : 'rgba(255,255,255,0.1)',
-                      color: '#fff',
+                      color: input.trim() && !streaming ? inkOn(color) : '#fff',
                       cursor: input.trim() && !streaming ? 'pointer' : 'not-allowed',
                       display: 'flex',
                       alignItems: 'center',
@@ -587,7 +588,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                   marginTop: '8px',
                   fontFamily: 'var(--font-display)',
                   fontSize: '10px',
-                  color: 'rgba(255,255,255,0.3)',
+                  color: 'rgba(255,255,255,0.6)',
                   textAlign: 'center',
                   letterSpacing: '0.02em',
                 }}>

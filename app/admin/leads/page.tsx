@@ -78,9 +78,9 @@ export default function LeadsAdminPage() {
       )}
 
       {error && <div style={{ color: '#FF6B6B', fontSize: '14px' }}>Error: {error}</div>}
-      {!leads && !error && dbConfigured && <div style={{ color: 'rgba(255,255,255,0.4)' }}>Loading…</div>}
+      {!leads && !error && dbConfigured && <div style={{ color: 'rgba(255,255,255,0.6)' }}>Loading…</div>}
       {leads && leads.length === 0 && dbConfigured && (
-        <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: '14px' }}>No leads yet.</div>
+        <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '14px' }}>No leads yet.</div>
       )}
 
       <div style={{ display: 'grid', gap: '12px' }}>
@@ -118,7 +118,7 @@ export default function LeadsAdminPage() {
                       </span>
                     )}
                     {lead.agent_slug && (
-                      <span style={{ fontSize: '11px', color: 'rgba(255,255,255,0.4)' }}>
+                      <span style={{ fontSize: '11px', color: 'rgba(255,255,255,0.6)' }}>
                         · {lead.agent_slug}
                       </span>
                     )}
@@ -132,7 +132,7 @@ export default function LeadsAdminPage() {
                     )}
                   </div>
                 </div>
-                <div style={{ fontSize: '11px', color: 'rgba(255,255,255,0.4)', textAlign: 'right' }}>
+                <div style={{ fontSize: '11px', color: 'rgba(255,255,255,0.6)', textAlign: 'right' }}>
                   {lead.message_count} msgs<br />
                   {lead.last_message_at && new Date(lead.last_message_at).toLocaleString()}
                 </div>
@@ -173,7 +173,7 @@ export default function LeadsAdminPage() {
 function Field({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <div style={{ fontSize: '10px', color: 'rgba(255,255,255,0.35)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+      <div style={{ fontSize: '10px', color: 'rgba(255,255,255,0.6)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
         {label}
       </div>
       <div>{value}</div>
