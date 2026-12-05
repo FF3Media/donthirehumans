@@ -232,6 +232,11 @@ export default function ContactPage() {
                 <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
                   No call needed.
                 </p>
+                {/* Consent for Canada's anti-spam law (CASL): a plain line, never a pre-ticked box (Frank, Dec 5, 2026). */}
+                <p style={{ ...lead, fontSize: '13px', lineHeight: 1.5, textAlign: 'center', margin: 0 }}>
+                  By submitting, you agree to receive your plan and occasional emails from Frank Media. Unsubscribe anytime.{' '}
+                  <a href="/privacy" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Privacy policy</a>.
+                </p>
               </form>
             </>
           )}

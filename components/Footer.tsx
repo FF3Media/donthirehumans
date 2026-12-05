@@ -53,8 +53,10 @@ export default function Footer() {
         </nav>
       </div>
 
-      <div style={{ ...text, fontSize: '14px', maxWidth: '1200px', margin: '32px auto 0' }}>
-        © 2026 Frank Media.
+      <div style={{ ...text, fontSize: '14px', maxWidth: '1200px', margin: '32px auto 0', display: 'flex', flexWrap: 'wrap', gap: '8px 24px' }}>
+        <span>© 2026 Frank Media.</span>
+        <a href="/privacy" style={{ ...text, fontSize: '14px' }}>Privacy</a>
+        <a href="/terms" style={{ ...text, fontSize: '14px' }}>Terms</a>
       </div>
     </footer>
   )

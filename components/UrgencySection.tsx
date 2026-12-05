@@ -24,8 +24,8 @@ const stats: Stat[] = [
     aside: ['revenue in 2025,', '500 fewer staff'],
     label: 'CEO memo: before asking for more headcount, show why AI can\u2019t do it.',
     sources: [
-      { label: 'Shopify 10-K', title: 'Shopify 2025 annual report (10-K), filed Feb 11, 2026', href: 'https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm' },
-      { label: 'CEO memo', title: 'Tobi L\u00fctke, "Reflexive AI usage is now a baseline expectation at Shopify," Apr 7, 2025', href: 'https://x.com/tobi/status/1909251946235437514' },
+      { label: 'Shopify', title: 'Shopify 2025 annual report (10-K), filed Feb 11, 2026', href: 'https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm' },
+      { label: 'memo', title: 'Tobi L\u00fctke, "Reflexive AI usage is now a baseline expectation at Shopify," Apr 7, 2025', href: 'https://x.com/tobi/status/1909251946235437514' },
     ],
   },
   {
@@ -34,7 +34,7 @@ const stats: Stat[] = [
     value: '$1.24M',
     label: 'revenue per Klarna employee, up 3.6x since 2022 as headcount fell 49%',
     sources: [
-      { label: 'Klarna, Feb 2026', title: 'Klarna Group plc, Q4 2025 results, Feb 19, 2026', href: 'https://s205.q4cdn.com/644747736/files/doc_earnings/2025/q4/earnings-result/Q4-25-Klarna-Group-plc-Press-Release.pdf' },
+      { label: 'Klarna', title: 'Klarna Group plc, Q4 2025 results, Feb 19, 2026', href: 'https://s205.q4cdn.com/644747736/files/doc_earnings/2025/q4/earnings-result/Q4-25-Klarna-Group-plc-Press-Release.pdf' },
     ],
   },
   {
@@ -43,7 +43,7 @@ const stats: Stat[] = [
     value: '40%',
     label: 'of $1B+ companies are scaling AI agents, up from 27% a year earlier',
     sources: [
-      { label: 'McKinsey, Aug 2026', title: 'McKinsey, The state of AI in 2026, Aug 25, 2026', href: 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai' },
+      { label: 'McKinsey', title: 'McKinsey, The state of AI in 2026, Aug 25, 2026', href: 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai' },
     ],
   },
 ]
@@ -171,20 +171,19 @@ export default function UrgencySection() {
               <div style={{
                 fontFamily: 'var(--font-display)',
                 fontSize: '13px',
-                color: 'rgba(255,255,255,0.6)',
+                color: 'rgba(255,255,255,0.5)',
                 letterSpacing: '0.01em',
                 whiteSpace: 'nowrap',
                 borderTop: '1px solid rgba(255,255,255,0.06)',
                 paddingTop: '12px',
                 marginTop: 'auto',
               }}>
-                Source:{' '}
                 {stat.sources.map((src, j) => (
                   <span key={src.href}>
                     {j > 0 && ' \u00b7 '}
                     <a href={src.href} target="_blank" rel="noopener noreferrer" title={src.title}
-                      style={{ color: 'inherit', textDecoration: 'none' }}>
-                      {src.label} ↗
+                      style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,0.25)', textUnderlineOffset: '3px' }}>
+                      {src.label}
                     </a>
                   </span>
                 ))}

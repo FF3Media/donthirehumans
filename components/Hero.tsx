@@ -5,17 +5,18 @@ import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import Image from 'next/image'
 import CallPromise, { HERO_PROMISE } from '@/components/CallPromise'
 
-// Example activity only: shows what each agent does, not a client result.
+// What each agent does, in plain words. No numbers (Frank, Dec 5, 2026).
+// The name shows above the line, so the line starts with the verb.
 const agents = [
-  { label: 'Frank',  avatar: '/Frank.png',  role: 'Founder',          task: 'Reviewed this week\u2019s numbers with your team' },
-  { label: 'Emmy',   avatar: '/Emmy.png',   role: 'Email agent',      task: 'Sent the abandoned-cart flow to 1,240 shoppers' },
-  { label: 'Musa',   avatar: '/Musa.png',   role: 'Paid search agent', task: 'Paused 3 ads losing money, moved budget to the winner' },
-  { label: 'Barry',  avatar: '/Barry.png',  role: 'Social agent',     task: 'Posted today\u2019s product video to Instagram and TikTok' },
-  { label: 'Clark',  avatar: '/Clark.png',  role: 'Customer service', task: 'Answered 38 order questions overnight' },
-  { label: 'Hannah', avatar: '/Hannah.png', role: 'Content agent',    task: 'Wrote 4 product descriptions in your brand voice' },
-  { label: 'Bruce',  avatar: '/Bruce.png',  role: 'SMS agent',        task: 'Sent the weekend offer to your VIP customers' },
-  { label: 'Vera',   avatar: '/Vera.png',   role: 'Reviews agent',    task: 'Replied to 12 new reviews, flagged 1 for you' },
-  { label: 'Eve',    avatar: '/Evie.png',   role: 'Conversion agent', task: 'Started an A/B test on the checkout button' },
+  { label: 'Frank',  avatar: '/Frank.png',  role: 'Founder',          task: 'Reviews the results with you every week' },
+  { label: 'Emmy',   avatar: '/Emmy.png',   role: 'Email agent',      task: 'Sends your abandoned-cart emails' },
+  { label: 'Musa',   avatar: '/Musa.png',   role: 'Paid search agent', task: 'Moves ad budget to the ads that sell' },
+  { label: 'Barry',  avatar: '/Barry.png',  role: 'Social agent',     task: 'Posts your product videos every day' },
+  { label: 'Clark',  avatar: '/Clark.png',  role: 'Customer service', task: 'Answers order questions overnight' },
+  { label: 'Hannah', avatar: '/Hannah.png', role: 'Content agent',    task: 'Writes product pages in your voice' },
+  { label: 'Bruce',  avatar: '/Bruce.png',  role: 'SMS agent',        task: 'Texts your offers to your best customers' },
+  { label: 'Vera',   avatar: '/Vera.png',   role: 'Reviews agent',    task: 'Replies to every new review' },
+  { label: 'Eve',    avatar: '/Evie.png',   role: 'Conversion agent', task: 'Tests fixes that lift your checkout' },
 ]
 
 const STEP_MS = 2600
@@ -270,16 +271,6 @@ export default function Hero() {
           </AnimatePresence>
         </div>
 
-        {/* Label */}
-        <p style={{
-          fontFamily: 'var(--font-display)',
-          fontSize: '13px',
-          color: 'var(--color-muted)',
-          letterSpacing: '-0.01em',
-          margin: 0,
-        }}>
-          Fully managed agents. Example activity.
-        </p>
       </motion.div>
     </section>
   )
