@@ -70,9 +70,9 @@ export default function Hero() {
         {['We build AI teams', 'that grow your business.'].map((line, i) => (
           <motion.div
             key={line}
-            initial={{ opacity: 0, y: 40 }}
+            initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: 'easeOut', delay: 0.2 + i * 0.1 }}
+            transition={{ duration: 0.45, ease: 'easeOut', delay: i * 0.05 }}
             style={{
               display: 'block',
               fontFamily: 'var(--font-display)',
@@ -91,9 +91,9 @@ export default function Hero() {
 
       {/* Zero salaries */}
       <motion.div
-        initial={{ opacity: 0, y: 10 }}
+        initial={reduce ? false : { opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease: 'easeOut', delay: 0.38 }}
+        transition={{ duration: 0.4, ease: 'easeOut', delay: 0.1 }}
         style={{ marginTop: 'clamp(20px, 2.2vw, 28px)', position: 'relative', zIndex: 2 }}
       >
         <p style={{
@@ -115,9 +115,9 @@ export default function Hero() {
 
       {/* CTA row */}
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
+        initial={reduce ? false : { opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease: 'easeOut', delay: 0.5 }}
+        transition={{ duration: 0.4, ease: 'easeOut', delay: 0.15 }}
         style={{
           marginTop: 'clamp(36px, 4.5vw, 56px)',
           display: 'flex',
@@ -154,9 +154,9 @@ export default function Hero() {
 
       {/* Overlapping avatar row */}
       <motion.div
-        initial={{ opacity: 0, y: 16 }}
+        initial={reduce ? false : { opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.65 }}
+        transition={{ duration: 0.45, delay: 0.25 }}
         style={{
           marginTop: 'clamp(44px, 5.5vw, 68px)',
           display: 'flex',

@@ -10,14 +10,15 @@ import UrgencySection from '@/components/UrgencySection'
 import IntegrationsSection from '@/components/IntegrationsSection'
 import FinalCTA from '@/components/FinalCTA'
 import Footer from '@/components/Footer'
-import CoreOrb from '@/components/demo/CoreOrb'
+import type { ReactNode } from 'react'
 
 export type Theme = {
   name: string
-  fontsHref: string
-  bodyFont: string
-  headFont: string
-  headWeight: number
+  // Leave the font fields out to keep the site's own font (Inter).
+  fontsHref?: string
+  bodyFont?: string
+  headFont?: string
+  headWeight?: number
   bg: string // page and former white sections
   band: string // former black sections
   panel: string // cards and former grey sections
@@ -32,12 +33,14 @@ export type Theme = {
 // ("background-color: rgb(255, 255, 255)"); match both.
 const both = (a: string, b: string) => `.td [style*="${a}"], .td [style*="${b}"]`
 
-export default function ThemeDemo({ t, orb = false }: { t: Theme; orb?: boolean }) {
+export default function ThemeDemo({ t, backdrop }: { t: Theme; backdrop?: ReactNode }) {
+  const orb = !!backdrop
   const css = `
     .td { --color-bg: ${t.bg}; --color-text: ${t.text}; --color-surface: ${t.panel}; --color-muted: ${t.muted};
-          --color-accent: ${t.accent}; --color-accent-on-dark: ${t.accentText}; --font-display: ${t.bodyFont};
-          background: ${t.bg}; color: ${t.text}; font-family: ${t.bodyFont}; }
-    .td h1, .td h2, .td h3, .td h1 *, .td h2 *, .td h3 * { font-family: ${t.headFont} !important; font-weight: ${t.headWeight} !important; }
+          --color-accent: ${t.accent}; --color-accent-on-dark: ${t.accentText};
+          background: ${t.bg}; color: ${t.text}; }
+    ${t.bodyFont ? `.td { --font-display: ${t.bodyFont}; font-family: ${t.bodyFont}; }
+    .td h1, .td h2, .td h3, .td h1 *, .td h2 *, .td h3 * { font-family: ${t.headFont} !important; font-weight: ${t.headWeight} !important; }` : ''}
     ${both('background-color:#fff', 'background-color: rgb(255, 255, 255)')},
     ${both('background-color:#FFFFFF', 'background-color: rgb(255, 255, 255)')} { background-color: ${t.bg} !important; }
     ${both('background-color:#0A0A0A', 'background-color: rgb(10, 10, 10)')} { background-color: ${t.band} !important; }
@@ -58,8 +61,8 @@ export default function ThemeDemo({ t, orb = false }: { t: Theme; orb?: boolean 
   `
   return (
     <main className={orb ? 'td td-orb' : 'td'} style={orb ? { position: 'relative', isolation: 'isolate' } : undefined}>
-      <link rel="stylesheet" href={t.fontsHref} />
-      {orb && <CoreOrb />}
+      {t.fontsHref && <link rel="stylesheet" href={t.fontsHref} />}
+      {backdrop}
       <Nav />
       <Hero />
       <UrgencySection />
