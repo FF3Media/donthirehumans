@@ -1,6 +1,7 @@
 'use client'
 
 // Footer: current pages only, body-size text (Frank, Dec 5, 2026 design review).
+// No city or country: Frank doesn't want the brand to read as local (Dec 5, 2026).
 const links = [
   { label: 'Agents', href: '/agents' },
   { label: 'Industries', href: '/industries' },
@@ -39,7 +40,7 @@ export default function Footer() {
           <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '18px', letterSpacing: '-0.02em', color: 'var(--color-text)', marginBottom: '6px' }}>
             Frank Media
           </div>
-          <div style={text}>AI teams for e-commerce brands. Ottawa, Canada.</div>
+          <div style={text}>AI teams for e-commerce brands.</div>
         </div>
 
         <nav aria-label="Footer">

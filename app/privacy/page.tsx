@@ -1,6 +1,7 @@
 // DRAFT, NOT LEGAL ADVICE. Needs a lawyer's review before Frank Media takes paying clients (Frank, Dec 5, 2026).
 // Keep this page true to what the site does: if a tool is added (analytics, ad pixels, a new email or booking
 // provider), update the "Who helps us" and "Cookies" sections in the same change.
+// No city or address anywhere on the page (Frank, Dec 5, 2026: not a local brand). Naming the laws is fine.
 import type { Metadata } from 'next'
 import LegalPage from '@/components/LegalPage'
 
@@ -16,8 +17,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy policy" updated="December 5, 2026">
       <p>
-        Frank Media (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is based in Ottawa, Ontario, Canada. This page explains, in plain
-        English, what information we collect on frankmedia.co, why we collect it, and what you can do about it.
+        This page explains, in plain English, what information Frank Media (&ldquo;we&rdquo;, &ldquo;us&rdquo;) collects on frankmedia.co, why we collect it, and what you can do about it.
       </p>
 
       <h2>What we collect</h2>
@@ -110,8 +110,6 @@ export default function PrivacyPage() {
 
       <h2>Contact us</h2>
       <p>
-        Frank Media, Ottawa, Ontario, Canada
-        <br />
         <a href={`mailto:${CONTACT}`}>{CONTACT}</a>
       </p>
     </LegalPage>

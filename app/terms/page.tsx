@@ -1,4 +1,5 @@
 // DRAFT, NOT LEGAL ADVICE. Needs a lawyer's review before Frank Media takes paying clients (Frank, Dec 5, 2026).
+// No city or address (Frank, Dec 5, 2026). One governing-law sentence stays: a contract needs one.
 import type { Metadata } from 'next'
 import LegalPage from '@/components/LegalPage'
 
@@ -14,7 +15,7 @@ export default function TermsPage() {
   return (
     <LegalPage title="Terms of use" updated="December 5, 2026">
       <p>
-        These terms cover your use of frankmedia.co, run by Frank Media of Ottawa, Ontario, Canada. By using the site, you
+        These terms cover your use of frankmedia.co, run by Frank Media. By using the site, you
         agree to them.
       </p>
 
@@ -47,7 +48,7 @@ export default function TermsPage() {
 
       <h2>Governing law</h2>
       <p>
-        These terms are governed by the laws of the Province of Ontario and the federal laws of Canada that apply there.
+        These terms are governed by the laws of the Province of Ontario.
       </p>
 
       <h2>Changes to these terms</h2>
@@ -55,8 +56,6 @@ export default function TermsPage() {
 
       <h2>Contact us</h2>
       <p>
-        Frank Media, Ottawa, Ontario, Canada
-        <br />
         <a href={`mailto:${CONTACT}`}>{CONTACT}</a>
       </p>
     </LegalPage>
