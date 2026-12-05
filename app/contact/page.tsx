@@ -121,6 +121,7 @@ export default function ContactPage() {
   const [form, setForm] = useState({
     website: '', name: '', email: '',
     platform: '', revenue: '', competitor: '', timeWaster: '', agentNote: '',
+    marketingOptIn: false,
   })
   const [agentNote, setAgentNote] = useState<{ name: string; role: string; color: string } | null>(null)
 
@@ -145,7 +146,9 @@ export default function ContactPage() {
   const fullPlan = FULL_PLAN.has(form.revenue)
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
-    setForm({ ...form, [e.target.name]: e.target.value })
+    const t = e.target
+    const value = t instanceof HTMLInputElement && t.type === 'checkbox' ? t.checked : t.value
+    setForm({ ...form, [t.name]: value })
   }
 
   // Saves the lead. Called at step 1 (so nobody is lost if they leave on the
@@ -228,14 +231,22 @@ export default function ContactPage() {
                     {SALES_RANGES.map((r) => <option key={r.value} value={r.value}>{r.label}</option>)}
                   </select>
                 </div>
+                {/* Marketing consent (Canada's anti-spam law): optional, never pre-ticked. The plan email always goes out;
+                    only people who tick this join the email list (Frank via Iris, Dec 5, 2026). Save marketingOptIn with the lead. */}
+                <label style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', cursor: 'pointer', fontFamily: 'var(--font-display)', fontSize: '14px', lineHeight: 1.5, color: 'var(--color-muted)' }}>
+                  <input type="checkbox" name="marketingOptIn" checked={form.marketingOptIn} onChange={handleChange}
+                    style={{ width: '18px', height: '18px', marginTop: '2px', flexShrink: 0, accentColor: 'var(--color-accent)' }} />
+                  <span>Also send me occasional emails from Frank Media. Unsubscribe anytime.</span>
+                </label>
                 <button type="submit" style={primaryButton}>Get my free AI plan</button>
                 <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
                   No call needed.
                 </p>
-                {/* Consent for Canada's anti-spam law (CASL): a plain line, never a pre-ticked box (Frank, Dec 5, 2026). */}
+                {/* POSTAL ADDRESS PLACEHOLDER: Frank to choose a mailing address (PO box or virtual mailbox).
+                    Canada's anti-spam law wants it with the consent request and in every marketing email footer. */}
                 <p style={{ ...lead, fontSize: '13px', lineHeight: 1.5, textAlign: 'center', margin: 0 }}>
-                  By submitting, you agree to receive your plan and occasional emails from Frank Media. Unsubscribe anytime.{' '}
-                  <a href="/privacy" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Privacy policy</a>.
+                  Frank Media · [postal address to come] · ff@frankmedia.co ·{' '}
+                  <a href="/privacy" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Privacy policy</a>
                 </p>
               </form>
             </>

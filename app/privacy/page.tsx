@@ -40,10 +40,15 @@ export default function PrivacyPage() {
       <h2>How we use it</h2>
       <ul>
         <li>To research your store and email you your AI plan.</li>
-        <li>To answer your questions in the chat and follow up on them. We use AI to pull the key facts about your business from the chat, such as your platforms and ad spend, so we can tailor your plan.</li>
         <li>
-          If you book a call, to prepare for it. If you don&apos;t book a call, we add you to our email list and send
-          occasional emails about running your store with AI. Every email has an unsubscribe link.
+          To answer your questions in the chat and follow up on them. We send ourselves a copy of each chat by email,
+          and we use AI to pull the key facts about your business from it (such as your name, email, platforms and ad
+          spend) and to rate how well we fit your needs, so we can tailor your plan.
+        </li>
+        <li>If you book a call, to prepare for it.</li>
+        <li>
+          If you tick the box on our form, to send you occasional emails about running your store with AI. We only add
+          you to our email list if you ask. Every email has an unsubscribe link.
         </li>
       </ul>
       <p>We never sell your information, and we don&apos;t share it with anyone for their own marketing.</p>
