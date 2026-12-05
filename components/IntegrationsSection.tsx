@@ -84,7 +84,7 @@ export default function IntegrationsSection() {
             fontFamily: 'var(--font-display)',
             fontWeight: 500,
             fontSize: '12px',
-            color: 'var(--color-accent)',
+            color: 'var(--color-accent-on-dark)',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             marginBottom: '20px',
@@ -102,7 +102,7 @@ export default function IntegrationsSection() {
           }}>
             Your agents connect directly
             <br />
-            <span style={{ color: 'var(--color-accent)' }}>to your data.</span>
+            <span style={{ color: 'var(--color-accent-on-dark)' }}>to your data.</span>
           </h2>
           <p style={{
             fontFamily: 'var(--font-display)',
@@ -306,7 +306,7 @@ export default function IntegrationsSection() {
         >
           {['No manual reporting', 'No data exports', 'Changes made automatically', 'You stay in the loop'].map((item) => (
             <div key={item} style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ color: 'var(--color-accent)', fontSize: '13px' }}>→</span>
+              <span style={{ color: 'var(--color-accent-on-dark)', fontSize: '13px' }}>→</span>
               <span style={{
                 fontFamily: 'var(--font-display)',
                 fontSize: '13px',

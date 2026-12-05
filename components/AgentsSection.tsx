@@ -230,31 +230,6 @@ export default function AgentsSection() {
                 {agent.description}
               </p>
 
-              {/* CTA */}
-              <motion.a
-                href={`/agents/${agent.slug}`}
-                whileHover={{ scale: 1.02 }}
-                style={{
-                  marginTop: '28px',
-                  fontFamily: 'var(--font-display)',
-                  fontWeight: 500,
-                  fontSize: '14px',
-                  letterSpacing: '-0.01em',
-                  color: '#fff',
-                  backgroundColor: 'var(--color-accent)',
-                  border: 'none',
-                  padding: '11px 24px',
-                  borderRadius: '980px',
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  display: 'inline-block',
-                  transition: 'opacity 200ms',
-                }}
-                onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.opacity = '0.85' }}
-                onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.opacity = '1' }}
-              >
-                Chat with {agent.name} →
-              </motion.a>
             </motion.div>
           ))}
         </div>
@@ -285,7 +260,7 @@ export default function AgentsSection() {
             onMouseEnter={(e) => { e.currentTarget.style.opacity = '0.85' }}
             onMouseLeave={(e) => { e.currentTarget.style.opacity = '1' }}
           >
-            Build my team →
+            Book Free Audit
           </a>
           <p style={{
             fontFamily: 'var(--font-display)',

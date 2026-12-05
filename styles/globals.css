@@ -6,6 +6,7 @@
   --color-bg: #FFFFFF;
   --color-text: #1D1D1F;
   --color-accent: #1A7A35;
+  --color-accent-on-dark: #2E9E4F; /* accent text on #0A0A0A, 5.8:1 */
   --color-surface: #F5F5F7;
   --color-muted: #6E6E73;
 }
@@ -17,10 +18,12 @@
 }
 
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
 body {
+  overflow-x: clip;
   background-color: var(--color-bg);
   color: var(--color-text);
   -webkit-font-smoothing: antialiased;

@@ -128,7 +128,7 @@ export default function IndustriesSection() {
             fontFamily: 'var(--font-display)',
             fontWeight: 500,
             fontSize: '12px',
-            color: 'var(--color-accent)',
+            color: 'var(--color-accent-on-dark)',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             marginBottom: '12px',
@@ -216,7 +216,7 @@ export default function IndustriesSection() {
                 marginBottom: '16px',
               }}>
                 {current.heading}{' '}
-                <span style={{ color: 'var(--color-accent)' }}>{current.headingAccent}</span>
+                <span style={{ color: 'var(--color-accent-on-dark)' }}>{current.headingAccent}</span>
               </h2>
               <p style={{
                 fontFamily: 'var(--font-display)',
@@ -297,7 +297,7 @@ export default function IndustriesSection() {
                     <span style={{
                       fontFamily: 'var(--font-display)',
                       fontSize: '11px',
-                      color: 'var(--color-accent)',
+                      color: 'var(--color-accent-on-dark)',
                       letterSpacing: '0.06em',
                       textTransform: 'uppercase',
                     }}>

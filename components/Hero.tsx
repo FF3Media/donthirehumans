@@ -38,7 +38,7 @@ export default function Hero() {
         top: '40%',
         left: '50%',
         transform: 'translate(-50%, -50%)',
-        width: '700px',
+        width: 'min(700px, 100vw)',
         height: '700px',
         background: 'radial-gradient(circle, rgba(36,138,61,0.06) 0%, transparent 70%)',
         pointerEvents: 'none',
@@ -123,28 +123,6 @@ export default function Hero() {
         >
           Book Free Audit
         </a>
-        <a
-          href="#agents"
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontWeight: 500,
-            fontSize: '16px',
-            letterSpacing: '-0.01em',
-            color: 'var(--color-text)',
-            backgroundColor: 'transparent',
-            border: '1.5px solid rgba(0,0,0,0.18)',
-            padding: '16px 32px',
-            borderRadius: '980px',
-            cursor: 'pointer',
-            textDecoration: 'none',
-            transition: 'border-color 200ms, background 200ms',
-            display: 'inline-block',
-          }}
-          onMouseEnter={(e) => { e.currentTarget.style.borderColor = 'rgba(0,0,0,0.4)'; e.currentTarget.style.backgroundColor = 'rgba(0,0,0,0.04)' }}
-          onMouseLeave={(e) => { e.currentTarget.style.borderColor = 'rgba(0,0,0,0.18)'; e.currentTarget.style.backgroundColor = 'transparent' }}
-        >
-          Meet the Agents
-        </a>
       </motion.div>
 
       {/* Overlapping avatar row */}
@@ -208,8 +186,7 @@ export default function Hero() {
           letterSpacing: '-0.01em',
           margin: 0,
         }}>
-          Fully managed agents. Starts at{' '}
-          <span style={{ color: 'var(--color-text)', fontWeight: 600 }}>$1,200/mo</span>
+          Fully managed agents.
         </p>
       </motion.div>
     </section>

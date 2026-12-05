@@ -3,7 +3,6 @@
 import Nav from '@/components/Nav'
 import Hero from '@/components/Hero'
 import BrandsSection from '@/components/BrandsSection'
-import ReviewsSection from '@/components/ReviewsSection'
 import AgentsSection from '@/components/AgentsSection'
 import IndustriesSection from '@/components/IndustriesSection'
 import UrgencySection from '@/components/UrgencySection'
@@ -16,7 +15,6 @@ export default function Home() {
     <main>
       <Nav />
       <Hero />
-      <ReviewsSection />
       <UrgencySection />
       <IndustriesSection />
       <AgentsSection />

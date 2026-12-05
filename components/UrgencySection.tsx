@@ -54,7 +54,7 @@ export default function UrgencySection() {
         top: '50%',
         left: '50%',
         transform: 'translate(-50%, -50%)',
-        width: '700px',
+        width: 'min(700px, 100vw)',
         height: '400px',
         background: 'radial-gradient(ellipse, rgba(36,138,61,0.12) 0%, transparent 70%)',
         pointerEvents: 'none',
@@ -75,7 +75,7 @@ export default function UrgencySection() {
             fontFamily: 'var(--font-display)',
             fontWeight: 500,
             fontSize: '12px',
-            color: 'var(--color-accent)',
+            color: 'var(--color-accent-on-dark)',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             marginBottom: '24px',
@@ -93,7 +93,7 @@ export default function UrgencySection() {
             marginBottom: '24px',
           }}>
             AI is making your competitors{' '}
-            <span style={{ color: 'var(--color-accent)' }}>lethally lean.</span>
+            <span style={{ color: 'var(--color-accent-on-dark)' }}>lethally lean.</span>
           </h2>
 
           <p style={{
@@ -139,7 +139,7 @@ export default function UrgencySection() {
                 fontWeight: 800,
                 fontSize: 'clamp(40px, 4.5vw, 56px)',
                 letterSpacing: '-0.04em',
-                color: 'var(--color-accent)',
+                color: 'var(--color-accent-on-dark)',
                 lineHeight: 1,
               }}>
                 {stat.value}
@@ -200,7 +200,7 @@ export default function UrgencySection() {
             lineHeight: 1.5,
             margin: 0,
           }}>
-            Midjourney does <strong style={{ color: 'var(--color-accent)' }}>$500M+ ARR with ~40 people</strong>. Cursor crossed <strong style={{ color: 'var(--color-accent)' }}>$500M ARR with under 50</strong>. The lean-team era isn&apos;t coming. It&apos;s here.
+            Midjourney does <strong style={{ color: 'var(--color-accent-on-dark)' }}>$500M+ ARR with ~40 people</strong>. Cursor crossed <strong style={{ color: 'var(--color-accent-on-dark)' }}>$500M ARR with under 50</strong>. The lean-team era isn&apos;t coming. It&apos;s here.
           </p>
         </motion.div>
 
@@ -213,7 +213,7 @@ export default function UrgencySection() {
           style={{ textAlign: 'center' }}
         >
           <a
-            href="#final-cta-heading"
+            href="/contact"
             style={{
               display: 'inline-block',
               fontFamily: 'var(--font-display)',
@@ -227,17 +227,8 @@ export default function UrgencySection() {
               textDecoration: 'none',
             }}
           >
-            Get your agents today
+            Book Free Audit
           </a>
-          <p style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '13px',
-            color: 'rgba(255,255,255,0.3)',
-            marginTop: '14px',
-            letterSpacing: '-0.01em',
-          }}>
-            Starts at $1,200/mo. Live in 7 days.
-          </p>
         </motion.div>
 
       </div>

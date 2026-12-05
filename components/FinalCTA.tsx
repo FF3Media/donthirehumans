@@ -33,7 +33,7 @@ export default function FinalCTA() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-100px' }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
-        style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 'clamp(20px, 3vw, 32px)', maxWidth: '700px' }}
+        style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 'clamp(20px, 3vw, 32px)', maxWidth: '1100px', width: '100%' }}
       >
         <h2
           id="final-cta-heading"
@@ -45,6 +45,7 @@ export default function FinalCTA() {
             color: 'var(--color-text)',
             lineHeight: 1.0,
             margin: 0,
+            textWrap: 'balance',
           }}
         >
           READY TO FIRE
@@ -83,7 +84,7 @@ export default function FinalCTA() {
 
         <a
           href="/contact"
-          aria-label="Book a free 15-minute audit"
+          aria-label="Book your free 15-minute audit"
           style={{
             fontFamily: 'var(--font-display)',
             fontWeight: 500,
@@ -104,7 +105,7 @@ export default function FinalCTA() {
           onMouseEnter={() => setHovered(true)}
           onMouseLeave={() => setHovered(false)}
         >
-          BOOK A FREE 15-MINUTE AUDIT →
+          Book Free Audit
         </a>
 
         <p

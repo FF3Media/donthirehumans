@@ -158,7 +158,7 @@ export default function Footer() {
           <p
             style={{
               fontFamily: 'var(--font-display)',
-              fontSize: '10px',
+              fontSize: '12px',
               color: 'var(--color-muted)',
               letterSpacing: '0.05em',
               lineHeight: 1.7,

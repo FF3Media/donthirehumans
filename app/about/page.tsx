@@ -195,14 +195,14 @@ export default function AboutPage() {
           <div style={{
             position: 'absolute', top: '50%', left: '50%',
             transform: 'translate(-50%, -50%)',
-            width: '700px', height: '500px',
+            width: 'min(700px, 100vw)', height: '500px',
             background: 'radial-gradient(ellipse, rgba(36,138,61,0.12) 0%, transparent 70%)',
             pointerEvents: 'none', zIndex: 0,
           }} />
           <div style={{ position: 'relative', zIndex: 1 }}>
             <p style={{
               fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '12px',
-              color: 'var(--color-accent)', letterSpacing: '0.1em',
+              color: 'var(--color-accent-on-dark)', letterSpacing: '0.1em',
               textTransform: 'uppercase', marginBottom: '24px',
             }}>
               About Frank Media
@@ -254,7 +254,7 @@ export default function AboutPage() {
               maxWidth: '760px',
             }}>
               What a time to be alive.{' '}
-              <span style={{ color: 'var(--color-accent)' }}>
+              <span style={{ color: 'var(--color-accent-on-dark)' }}>
                 For the first time in history, you can run a real business with a full team of AI employees — at a fraction of what it used to cost.
               </span>
             </p>
@@ -317,7 +317,7 @@ export default function AboutPage() {
         }}>
           <p style={{
             fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '12px',
-            color: 'var(--color-accent)', letterSpacing: '0.1em',
+            color: 'var(--color-accent-on-dark)', letterSpacing: '0.1em',
             textTransform: 'uppercase', marginBottom: '12px',
           }}>
             Why I built Frank Media
@@ -347,7 +347,7 @@ export default function AboutPage() {
               And the math gets worse every year. A senior paid media manager in 2026 costs $140K base, plus benefits, plus tools, plus a manager to manage them. By the time you&apos;ve covered head of marketing, paid media, SEO, email, and content, you&apos;re burning <strong style={{ color: '#fff' }}>$40,000 to $50,000 a month</strong> before a single ad has run.
             </p>
             <p style={{ margin: 0 }}>
-              I kept asking the same question: what if the team didn&apos;t need to be human? What if the work — the actual execution — could be done by software that doesn&apos;t quit, doesn&apos;t need health insurance, doesn&apos;t take a vacation, and costs <strong style={{ color: 'var(--color-accent)' }}>1/10th</strong> of a payroll?
+              I kept asking the same question: what if the team didn&apos;t need to be human? What if the work — the actual execution — could be done by software that doesn&apos;t quit, doesn&apos;t need health insurance, doesn&apos;t take a vacation, and costs <strong style={{ color: 'var(--color-accent-on-dark)' }}>1/10th</strong> of a payroll?
             </p>
             <p style={{ margin: 0 }}>
               That question became Frank Media.
@@ -364,7 +364,7 @@ export default function AboutPage() {
         }}>
           <p style={{
             fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '12px',
-            color: 'var(--color-accent)', letterSpacing: '0.1em',
+            color: 'var(--color-accent-on-dark)', letterSpacing: '0.1em',
             textTransform: 'uppercase', marginBottom: '12px',
           }}>
             What changed
@@ -407,7 +407,7 @@ export default function AboutPage() {
               }}>
                 <h3 style={{
                   fontFamily: 'var(--font-display)', fontWeight: 700,
-                  fontSize: '17px', color: 'var(--color-accent)',
+                  fontSize: '17px', color: 'var(--color-accent-on-dark)',
                   letterSpacing: '-0.01em', margin: '0 0 8px',
                 }}>
                   {item.k}
@@ -434,7 +434,7 @@ export default function AboutPage() {
           <div style={{ marginBottom: '40px' }}>
             <p style={{
               fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '12px',
-              color: 'var(--color-accent)', letterSpacing: '0.1em',
+              color: 'var(--color-accent-on-dark)', letterSpacing: '0.1em',
               textTransform: 'uppercase', marginBottom: '12px',
             }}>
               The team
@@ -522,7 +522,7 @@ export default function AboutPage() {
                 }}>
                   <span>{f.question}</span>
                   <span aria-hidden="true" className="faq-marker" style={{
-                    fontSize: '20px', color: 'var(--color-accent)',
+                    fontSize: '20px', color: 'var(--color-accent-on-dark)',
                     transition: 'transform 200ms ease', flexShrink: 0,
                   }}>+</span>
                 </summary>
@@ -546,9 +546,9 @@ export default function AboutPage() {
             borderTop: '1px solid rgba(255,255,255,0.06)',
           }}>
             Meet the full team on the{' '}
-            <Link href="/agents" style={{ color: 'var(--color-accent)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>agents page</Link>, see how we work for{' '}
-            <Link href="/industries/ecommerce" style={{ color: 'var(--color-accent)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>ecommerce brands</Link>, or browse all{' '}
-            <Link href="/industries" style={{ color: 'var(--color-accent)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>industries we serve</Link>.
+            <Link href="/agents" style={{ color: 'var(--color-accent-on-dark)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>agents page</Link>, see how we work for{' '}
+            <Link href="/industries/ecommerce" style={{ color: 'var(--color-accent-on-dark)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>ecommerce brands</Link>, or browse all{' '}
+            <Link href="/industries" style={{ color: 'var(--color-accent-on-dark)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>industries we serve</Link>.
           </p>
         </section>
 
