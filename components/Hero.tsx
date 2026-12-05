@@ -8,7 +8,7 @@ import CallPromise, { HERO_PROMISE } from '@/components/CallPromise'
 // What each agent does, in plain words. No numbers (Frank, Dec 5, 2026).
 // The name shows above the line, so the line starts with the verb.
 const agents = [
-  { label: 'Frank',  avatar: '/Frank.png',  role: 'Founder',          task: 'Reviews the results with you every week' },
+  { label: 'Frank',  avatar: '/Frank.png',  role: 'Founder',          task: 'Oversees your AI team' },
   { label: 'Emmy',   avatar: '/Emmy.png',   role: 'Email agent',      task: 'Sends your abandoned-cart emails' },
   { label: 'Musa',   avatar: '/Musa.png',   role: 'Paid search agent', task: 'Moves ad budget to the ads that sell' },
   { label: 'Barry',  avatar: '/Barry.png',  role: 'Social agent',     task: 'Posts your product videos every day' },

@@ -25,7 +25,7 @@ const stats: Stat[] = [
     label: 'CEO memo: before asking for more headcount, show why AI can\u2019t do it.',
     sources: [
       { label: 'Shopify', title: 'Shopify 2025 annual report (10-K), filed Feb 11, 2026', href: 'https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm' },
-      { label: 'memo', title: 'Tobi L\u00fctke, "Reflexive AI usage is now a baseline expectation at Shopify," Apr 7, 2025', href: 'https://x.com/tobi/status/1909251946235437514' },
+      { label: 'CEO memo', title: 'Tobi L\u00fctke, "Reflexive AI usage is now a baseline expectation at Shopify," Apr 7, 2025', href: 'https://x.com/tobi/status/1909251946235437514' },
     ],
   },
   {
