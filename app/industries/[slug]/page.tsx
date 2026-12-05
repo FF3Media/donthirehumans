@@ -126,7 +126,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
             letterSpacing: '0.1em', textTransform: 'uppercase',
             marginBottom: '20px',
           }}>
-            Industry — {industry.name}
+            Industry: {industry.name}
           </p>
           <h1 style={{
             fontFamily: 'var(--font-display)',

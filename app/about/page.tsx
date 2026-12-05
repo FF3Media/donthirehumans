@@ -12,7 +12,7 @@ const LAST_UPDATED = '2026-04-23'
 export const metadata: Metadata = {
   title: 'About Frank Media | The AI Marketing Agency Built on Agents, Not Headcount',
   description:
-    'Frank Media is an AI marketing agency founded by Frank Fitzgerald. We replace expensive, hard-to-hire marketing teams with a fully managed team of AI employees — same coverage, no sick days, no turnover.',
+    'Frank Media is an AI marketing agency founded by Frank Fitzgerald. We replace expensive, hard-to-hire marketing teams with a fully managed team of AI employees: same coverage, no sick days, no turnover.',
   keywords: [
     'AI marketing agency', 'AI marketing agents', 'autonomous marketing',
     'managed marketing service', 'AI agency', 'replace marketing team',
@@ -125,7 +125,7 @@ export default function AboutPage() {
     url: 'https://frankmedia.co/about',
     name: 'About Frank Media',
     description:
-      'The vision, the founder, and the math behind Frank Media — an AI marketing agency replacing expensive human teams with fully managed AI employees.',
+      'The vision, the founder, and the math behind Frank Media, an AI marketing agency replacing expensive human teams with fully managed AI employees.',
     mainEntity: { '@id': 'https://frankmedia.co/#organization' },
     about: { '@id': 'https://frankmedia.co/about#frank' },
     dateModified: LAST_UPDATED,

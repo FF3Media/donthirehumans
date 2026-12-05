@@ -13,7 +13,7 @@ export async function POST(req: NextRequest) {
     await resend.emails.send({
       from: 'Frank Media <onboarding@resend.dev>',
       to: 'ff@ff3media.com',
-      subject: `New audit request from ${name} — ${brand}`,
+      subject: `New audit request from ${name} (${brand})`,
       html: `
         <div style="font-family: sans-serif; max-width: 560px; margin: 0 auto; color: #1D1D1F;">
           <div style="background: #1A7A35; padding: 24px 32px; border-radius: 12px 12px 0 0;">

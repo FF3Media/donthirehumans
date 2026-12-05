@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       url,
       siteName: 'Frank Media',
       type: 'website',
-      images: [{ url: `https://frankmedia.co${agent.avatar}`, width: 800, height: 800, alt: `${agent.name} — ${agent.role}` }],
+      images: [{ url: `https://frankmedia.co${agent.avatar}`, width: 800, height: 800, alt: `${agent.name}, ${agent.role}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -245,7 +245,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
               }}>
                 <Image
                   src={agent.avatar}
-                  alt={`${agent.name} — Frank Media's ${/agent$/i.test(agent.role) ? agent.role : `${agent.role} agent`}`}
+                  alt={`${agent.name}, Frank Media's ${/agent$/i.test(agent.role) ? agent.role : `${agent.role} agent`}`}
                   width={220}
                   height={220}
                   style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }}
@@ -682,12 +682,12 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   </thead>
                   <tbody>
                     {[
-                      ['Hours of attention per week', '24/7, every week', '4–8 hours', '40 hours, one person'],
-                      ['Clients per strategist', 'You only', '15–25', 'You only'],
+                      ['Hours of attention per week', '24/7, every week', '4 to 8 hours', '40 hours, one person'],
+                      ['Clients per strategist', 'You only', '15 to 25', 'You only'],
                       ['GEO included (ChatGPT, Gemini, AI Overviews)', 'Yes, by default', 'Rarely', 'Depends on hire'],
                       ['Connects to your GSC and GA4 data', 'Yes', 'Sometimes', 'Yes'],
                       ['Technical, on-page, and off-page audit', 'Continuous', 'Quarterly at best', 'Time-permitting'],
-                      ['Time to first output', 'Same week', '4–8 weeks', 'Months to hire'],
+                      ['Time to first output', 'Same week', '4 to 8 weeks', 'Months to hire'],
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
                         <th scope="row" style={{ textAlign: 'left', padding: '14px 16px', color: '#fff', fontWeight: 500 }}>{row[0]}</th>
@@ -721,7 +721,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
             marginBottom: '32px',
             textAlign: 'center',
           }}>
-            {agent.role} — Frequently Asked Questions
+            {agent.role}: Frequently Asked Questions
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
             {agent.faqs.map((faq, i) => (
@@ -882,7 +882,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   }}>
                     <Image
                       src={a.avatar}
-                      alt={`${a.name} — Frank Media's ${a.role}`}
+                      alt={`${a.name}, Frank Media's ${a.role}`}
                       width={44}
                       height={44}
                       style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }}

@@ -230,7 +230,7 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
         answer: 'Deliverability comes down to sender reputation. Keep complaint rates low, bounce rates clean, and engagement signals strong. That means sunsetting unengaged subscribers before they hurt your domain, segmenting properly so you only send to people likely to engage, and maintaining a steady send cadence. Emmy monitors all of this continuously and adjusts before problems escalate.',
       },
       {
-        question: 'Klaviyo vs Mailchimp vs Omnisend — what should DTC brands use?',
+        question: 'Klaviyo vs Mailchimp vs Omnisend: what should DTC brands use?',
         answer: 'For DTC ecommerce, Klaviyo is the clear standard. The native Shopify integration, the segmentation depth, and the flow logic are purpose-built for online stores. Mailchimp is fine for B2B newsletters but underpowered for ecommerce. Omnisend is closer to Klaviyo but the ecosystem and integrations are smaller. Emmy is built on Klaviyo because it is the right foundation for the work.',
       },
       {
