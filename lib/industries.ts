@@ -34,15 +34,15 @@ export const industries: Industry[] = [
     shortName: 'Ecommerce',
     h1: 'Marketing for Ecommerce & DTC Brands',
     tagline: 'A full marketing team for your Shopify store, without the agency invoice.',
-    description: 'Frank Media runs the full marketing operation for ecommerce and DTC brands on Shopify, WooCommerce, and BigCommerce. SEO, email, paid search, social, content, SMS, reputation, customer service, and CRO. Nine AI employees working as one team, fully managed, starting at $1,200 per month per employee.',
+    description: 'Frank Media runs the full marketing operation for ecommerce and DTC brands on Shopify and WooCommerce. SEO, email, paid search, social, content, SMS, reputation, customer service, and CRO. Nine AI employees working as one team, fully managed.',
     color: '#248A3D',
     updated: '2026-04-23',
     tldr: [
-      'Built for Shopify, WooCommerce, and BigCommerce DTC brands',
+      'Built for Shopify and WooCommerce DTC brands',
       'Covers every channel that moves ecommerce revenue: SEO, email, paid, social, SMS, CRO',
       'Connects directly to Klaviyo, Meta Ads, Google Ads, GA4, Search Console, and your store',
       'Replaces $15K to $40K per month in agency and freelancer spend',
-      'Starts at $1,200 per employee per month, fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media. No contracts',
     ],
     sections: [
       {
@@ -63,7 +63,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'What does Frank Media replace for an ecommerce brand?',
-        body: `A typical Shopify brand running paid, email, SEO, content, and social is paying somewhere between $15,000 and $40,000 per month across an in-house marketer, a paid agency, an email agency or freelancer, an SEO consultant, a content writer, and ad-hoc creative help. Frank Media replaces most or all of that with a coordinated team starting at $1,200 per employee per month. Most brands run a 3 to 5 employee stack, which lands between $3,600 and $6,000 per month all in.`,
+        body: `A typical Shopify brand running paid, email, SEO, content, and social is paying somewhere between $15,000 and $40,000 per month across an in-house marketer, a paid agency, an email agency or freelancer, an SEO consultant, a content writer, and ad-hoc creative help. Frank Media replaces most or all of that with a coordinated team. Most brands run a 3 to 5 employee stack, which lands between $3,600 and $6,000 per month all in.`,
       },
       {
         heading: 'How fast do ecommerce brands see results?',
@@ -88,12 +88,12 @@ export const industries: Industry[] = [
       'Customer service tickets piling up, slow response times hurting reviews',
       'Conversion rate flat, no testing program in place',
     ],
-    integrations: ['Shopify', 'Shopify Plus', 'WooCommerce', 'BigCommerce', 'Klaviyo', 'Postscript', 'Attentive', 'Meta Ads', 'Google Ads', 'TikTok Ads', 'GA4', 'Google Search Console', 'Yotpo', 'Okendo', 'Gorgias', 'Recharge'],
+    integrations: ['Shopify', 'Shopify Plus', 'WooCommerce', 'WordPress', 'Klaviyo', 'Postscript', 'Attentive', 'Meta Ads', 'Google Ads', 'TikTok Ads', 'GA4', 'Google Search Console', 'Yotpo', 'Okendo', 'Gorgias', 'Recharge'],
     recommendedAgents: ['email-agent', 'paid-search-agent', 'seo-agent', 'social-agent', 'cro-agent', 'sms-agent', 'reputation-agent', 'customer-service-agent', 'content-agent'],
     faqs: [
       {
         question: 'How much does ecommerce marketing cost per month?',
-        answer: 'Traditional ecommerce marketing agencies charge $5,000 to $25,000 per month per channel, with most DTC brands running 3 to 5 agencies in parallel. Total spend typically lands between $15,000 and $40,000 per month before media. Frank Media is a flat $1,200 per employee per month, fully managed. Most ecommerce brands run a 3 to 5 employee stack covering email, paid, SEO, and CRO, landing between $3,600 and $6,000 per month all in. No setup fees. No contracts.',
+        answer: 'Traditional ecommerce marketing agencies charge $5,000 to $25,000 per month per channel, with most DTC brands running 3 to 5 agencies in parallel. Total spend typically lands between $15,000 and $40,000 per month before media. Frank Media is fully managed, with no setup fees and no contracts. Pricing depends on which channels you need, and your free AI plan shows where to start.',
       },
       {
         question: 'Does Frank Media work with Shopify Plus?',
@@ -113,7 +113,7 @@ export const industries: Industry[] = [
       },
       {
         question: 'Does Frank Media work with brands not on Shopify?',
-        answer: 'Yes. The agents support WooCommerce, BigCommerce, Wix, and custom-built ecommerce stacks. Integrations are deepest on Shopify because most DTC brands run there, but every agent works on any platform that exposes order, product, and customer data via API. Headless and composable stacks are fully supported.',
+        answer: 'Yes. The agents work on Shopify and WooCommerce today, including WooCommerce stores built on WordPress. Other platforms can work if they share order, product and customer data through an API; we check that in your free AI plan.',
       },
       {
         question: 'How does Frank Media report on ecommerce marketing performance?',
@@ -121,7 +121,7 @@ export const industries: Industry[] = [
       },
       {
         question: 'Is Frank Media a good fit for early-stage DTC brands?',
-        answer: 'Yes if you have a product that is selling and want to scale it. The starting price of $1,200 per employee per month makes a coordinated marketing operation accessible to brands doing $30K+ per month in revenue, which is typically the point where in-house or agency overhead stops making sense. Pre-revenue brands are usually better served by a single employee focused on acquisition until product-market fit is clear.',
+        answer: 'Yes if you have a product that is selling and want to scale it. Pre-revenue brands are usually better served by a single employee focused on acquisition until product-market fit is clear.',
       },
     ],
   },
@@ -131,7 +131,7 @@ export const industries: Industry[] = [
     shortName: 'Roofing',
     h1: 'Marketing for Roofing Companies',
     tagline: 'Own your local market instead of renting shared leads from Angi.',
-    description: 'Frank Media runs the full marketing operation for roofing companies: Google Local Services Ads, Google Ads, local SEO, review generation, and fast lead follow-up. We replace the shared-lead treadmill with a pipeline you own, so you stay booked through slow seasons and capture every storm. Fully managed AI employees, starting at $1,200 per month per employee.',
+    description: 'Frank Media runs the full marketing operation for roofing companies: Google Local Services Ads, Google Ads, local SEO, review generation, and fast lead follow-up. We replace the shared-lead treadmill with a pipeline you own, so you stay booked through slow seasons and capture every storm. Fully managed AI employees.',
     color: '#C2683A',
     updated: '2026-05-21',
     tldr: [
@@ -139,7 +139,7 @@ export const industries: Industry[] = [
       'Wins the Google Map Pack and Local Services Ads instead of buying shared Angi leads',
       'Connects to CallRail, AccuLynx, JobNimbus, and Google Business Profile to track real jobs, not just clicks',
       'Keeps the pipeline full year-round so you are not stuck in feast-or-famine',
-      'Starts at $1,200 per employee per month, fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media. No contracts',
     ],
     sections: [
       {
@@ -189,7 +189,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does roofing marketing cost per month?',
-        answer: 'Traditional roofing marketing agencies charge $2,500 to $10,000 per month plus management fees on ad spend, often with long contracts. Frank Media is a flat $1,200 per employee per month, fully managed, with no markup on your media spend. Most roofers run a 3 to 4 employee stack covering paid search and Local Services Ads, local SEO, and reputation, landing between $3,600 and $4,800 per month all in. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly. No setup fees. No contracts.',
+        answer: 'Traditional roofing marketing agencies charge $2,500 to $10,000 per month plus management fees on ad spend, often with long contracts. Frank Media is fully managed, with no markup on your media spend. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly. No setup fees. No contracts.',
       },
       {
         question: 'How do Google Local Services Ads work for roofers?',
@@ -223,7 +223,7 @@ export const industries: Industry[] = [
     shortName: 'Kitchen Remodeling',
     h1: 'Marketing for Kitchen Remodeling Companies',
     tagline: 'Fewer tire-kickers, more qualified homeowners ready to invest.',
-    description: 'Frank Media runs the full marketing operation for kitchen and bath remodelers: Google Ads, local SEO, a portfolio that actually shows your work, review generation, and email nurture built for a months-long sales cycle. We focus on lead quality over lead volume, so your estimators spend time on homeowners who can afford the project. Fully managed AI employees, starting at $1,200 per month per employee.',
+    description: 'Frank Media runs the full marketing operation for kitchen and bath remodelers: Google Ads, local SEO, a portfolio that actually shows your work, review generation, and email nurture built for a months-long sales cycle. We focus on lead quality over lead volume, so your estimators spend time on homeowners who can afford the project. Fully managed AI employees.',
     color: '#B5893C',
     updated: '2026-05-21',
     tldr: [
@@ -231,7 +231,7 @@ export const industries: Industry[] = [
       'Optimizes for lead quality, not just volume, so estimators stop chasing no-budget tire-kickers',
       'Builds a portfolio and review presence that wins bids against cheaper competitors',
       'Nurtures the long, months-long remodeling sales cycle with email and retargeting',
-      'Starts at $1,200 per employee per month, fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media. No contracts',
     ],
     sections: [
       {
@@ -281,7 +281,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does kitchen remodeling marketing cost per month?',
-        answer: 'Traditional remodeling marketing agencies charge $2,500 to $8,000 per month plus a percentage of ad spend. Frank Media is a flat $1,200 per employee per month, fully managed, with no markup on media. Most remodelers run a 3 to 5 employee stack covering paid search, local SEO, social and portfolio content, and reputation, landing between $3,600 and $6,000 per month all in. Your Google and Meta ad budget sits on your own accounts and is billed directly. No setup fees. No contracts.',
+        answer: 'Traditional remodeling marketing agencies charge $2,500 to $8,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your Google and Meta ad budget sits on your own accounts and is billed directly. No setup fees. No contracts.',
       },
       {
         question: 'What is the best way to get high-quality kitchen remodeling leads?',
@@ -315,7 +315,7 @@ export const industries: Industry[] = [
     shortName: 'Pool Builders',
     h1: 'Marketing for Pool Builders',
     tagline: 'Stay booked this season and fill next season before it starts.',
-    description: 'Frank Media runs the full marketing operation for inground pool builders: Google Ads, local SEO, visual social proof, financing-offer landing pages, and nurture that books next season while you are slammed this one. We focus on qualified high-ticket leads and smoothing the seasonal demand curve. Fully managed AI employees, starting at $1,200 per month per employee.',
+    description: 'Frank Media runs the full marketing operation for inground pool builders: Google Ads, local SEO, visual social proof, financing-offer landing pages, and nurture that books next season while you are slammed this one. We focus on qualified high-ticket leads and smoothing the seasonal demand curve. Fully managed AI employees.',
     color: '#1E8FB0',
     updated: '2026-05-21',
     tldr: [
@@ -323,7 +323,7 @@ export const industries: Industry[] = [
       'Manages seasonal demand so you book next season instead of going quiet',
       'Qualifies $50K to $150K+ leads before they reach your design consultation',
       'Turns finished builds into visual proof across Instagram, Google, and your site',
-      'Starts at $1,200 per employee per month, fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media. No contracts',
     ],
     sections: [
       {
@@ -373,7 +373,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does marketing for pool builders cost per month?',
-        answer: 'Traditional home-services marketing agencies charge $2,500 to $10,000 per month plus a percentage of ad spend. Frank Media is a flat $1,200 per employee per month, fully managed, with no markup on media. Most pool builders run a 3 to 5 employee stack covering paid search, local SEO, visual social, conversion optimization, and reputation, landing between $3,600 and $6,000 per month all in. Your ad budget sits on your own accounts and is billed by the platforms directly. No setup fees. No contracts.',
+        answer: 'Traditional home-services marketing agencies charge $2,500 to $10,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your ad budget sits on your own accounts and is billed by the platforms directly. No setup fees. No contracts.',
       },
       {
         question: 'What is the best way to get inground pool leads?',

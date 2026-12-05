@@ -58,7 +58,7 @@ export default function AboutPage() {
     {
       question: 'How is an AI marketing agency different from a traditional agency?',
       answer:
-        'A traditional agency staffs humans against your account, charges $5,000 to $25,000 per month per channel, and bills for hours. Frank Media runs your marketing on a coordinated team of AI employees that share data with each other and operate around the clock. Pricing is a flat $1,200 per employee per month with no setup fees, no contracts, and no headcount risk.',
+        'A traditional agency staffs humans against your account, charges $5,000 to $25,000 per month per channel, and bills for hours. Frank Media runs your marketing on a coordinated team of AI employees that share data with each other and operate around the clock. No setup fees, no contracts, and no headcount risk.',
     },
     {
       question: 'How much does Frank Media cost compared to hiring a marketing team?',
@@ -97,7 +97,7 @@ export default function AboutPage() {
     name: 'Frank Media',
     url: 'https://frankmedia.co',
     description:
-      'Frank Media is an AI marketing agency. A fully managed team of AI employees covering every marketing channel, starting at $1,200 per employee per month.',
+      'Frank Media is an AI marketing agency. A fully managed team of AI employees covering every marketing channel.',
     foundingDate: '2025',
     founder: { '@id': 'https://frankmedia.co/about#frank' },
     slogan: 'Push a button. Run a business.',
@@ -407,7 +407,7 @@ export default function AboutPage() {
               { k: 'Never quits', v: 'No counter-offers, no resignation letters, no knowledge walking out the door.' },
               { k: 'Never sleeps', v: 'Runs 24 hours a day, across every timezone, every weekend, every holiday.' },
               { k: 'Onboards in hours', v: 'No 90-day ramp. Connect your accounts and the agent is live the same day.' },
-              { k: 'No payroll, no benefits', v: '$1,200 per employee per month. No taxes, no health insurance, no PTO accruing.' },
+              { k: 'No payroll, no benefits', v: 'No salaries, no taxes, no health insurance, no PTO accruing.' },
               { k: 'No turnover risk', v: 'Your senior hire isn\'t one LinkedIn message away from leaving.' },
               { k: 'Scales in a click', v: 'Add an agent for a new channel in a day, not a six-month hiring cycle.' },
             ].map((item) => (

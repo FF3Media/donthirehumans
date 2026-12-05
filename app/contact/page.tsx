@@ -18,6 +18,18 @@ const DEMO_ONLY = true
 // link here once Frank picks the Google account. Empty = marked placeholder.
 const BOOKING_URL = ''
 
+// Monthly online sales (Frank, Dec 5, 2026). Never show the cut-off on the page.
+const SALES_RANGES = [
+  { value: 'under-25k', label: 'Under $25K' },
+  { value: '25k-75k', label: '$25K to $75K' },
+  { value: '75k-200k', label: '$75K to $200K' },
+  { value: '200k-500k', label: '$200K to $500K' },
+  { value: '500k-1m', label: '$500K to $1M' },
+  { value: '1m+', label: 'Over $1M' },
+]
+// $75K a month and up get the full plan within the hour and the call calendar.
+const FULL_PLAN = new Set(['75k-200k', '200k-500k', '500k-1m', '1m+'])
+
 // Per-agent prefill. Currently: Musa only (from the chat on his page).
 const AGENT_PREFILL: Record<string, string> = {
   'paid-search-agent': 'Paid ads: I would like Musa to review my Google Ads, GA4 and Meta Ads accounts as part of my plan.',
@@ -130,6 +142,8 @@ export default function ContactPage() {
     document.getElementById('step-heading')?.focus({ preventScroll: true })
   }, [step])
 
+  const fullPlan = FULL_PLAN.has(form.revenue)
+
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setForm({ ...form, [e.target.name]: e.target.value })
   }
@@ -207,6 +221,13 @@ export default function ContactPage() {
                   <input id="email" name="email" type="email" autoComplete="email"
                     placeholder="you@yourstore.com" required value={form.email} onChange={handleChange} style={field} />
                 </div>
+                <div>
+                  <label htmlFor="revenue" style={label}>Monthly online sales</label>
+                  <select id="revenue" name="revenue" required value={form.revenue} onChange={handleChange} style={{ ...field, appearance: 'none', cursor: 'pointer' }}>
+                    <option value="">Choose a range</option>
+                    {SALES_RANGES.map((r) => <option key={r.value} value={r.value}>{r.label}</option>)}
+                  </select>
+                </div>
                 <button type="submit" style={primaryButton}>Get my free AI plan</button>
                 <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
                   No call needed. You can book one later if you want.
@@ -224,7 +245,7 @@ export default function ContactPage() {
                 <h1 id="step-heading" tabIndex={-1} style={{ ...h1, fontSize: 'clamp(30px, 4vw, 44px)', outline: 'none' }}>
                   Want a sharper plan?
                 </h1>
-                <p style={lead}>Four quick answers make your plan more specific. Skip any of them.</p>
+                <p style={lead}>Three quick answers make your plan more specific. Skip any of them.</p>
               </div>
 
               <form onSubmit={finish} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
@@ -237,16 +258,6 @@ export default function ContactPage() {
                     <option>Adobe Commerce (Magento)</option>
                     <option>BigCommerce</option>
                     <option>Other</option>
-                  </select>
-                </div>
-                <div>
-                  <label htmlFor="revenue" style={label}>Monthly revenue</label>
-                  <select id="revenue" name="revenue" value={form.revenue} onChange={handleChange} style={{ ...field, appearance: 'none', cursor: 'pointer' }}>
-                    <option value="">Choose a range</option>
-                    <option value="under-50k">Under $50k</option>
-                    <option value="50k-250k">$50k to $250k</option>
-                    <option value="250k-1m">$250k to $1M</option>
-                    <option value="1m+">Over $1M</option>
                   </select>
                 </div>
                 <div>
@@ -276,11 +287,12 @@ export default function ContactPage() {
               <DemoNote>nothing was sent. Plans go out once the plan engine and email sender are ready.</DemoNote>
               <div style={{ marginBottom: 'clamp(32px, 4vw, 44px)' }}>
                 <h1 id="step-heading" tabIndex={-1} style={{ ...h1, outline: 'none' }}>
-                  Your plan is on its way.
+                  {fullPlan ? 'Your plan arrives within the hour.' : 'Your plan is on its way.'}
                 </h1>
-                <p style={lead}>It arrives within the hour{form.email ? ` at ${form.email}` : ''}.</p>
+                <p style={lead}>We&apos;ll email it to {form.email || 'you'}.</p>
               </div>
 
+              {fullPlan && (
               <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: 'clamp(28px, 4vw, 40px)' }}>
                 <h2 style={{
                   fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '22px',
@@ -308,6 +320,7 @@ export default function ContactPage() {
                   </div>
                 )}
               </div>
+              )}
             </>
           )}
 

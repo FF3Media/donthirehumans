@@ -85,17 +85,6 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
       url: 'https://frankmedia.co',
     },
     areaServed: 'Worldwide',
-    offers: {
-      '@type': 'Offer',
-      price: '1200',
-      priceCurrency: 'USD',
-      priceSpecification: {
-        '@type': 'UnitPriceSpecification',
-        price: '1200',
-        priceCurrency: 'USD',
-        unitText: 'MONTH',
-      },
-    },
   }
 
   const breadcrumbSchema = {
@@ -692,7 +681,6 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   </thead>
                   <tbody>
                     {[
-                      ['Starting cost per month', '$1,200', '$3,000–$10,000', '$6,000–$12,000+'],
                       ['Hours of attention per week', '24/7, every week', '4–8 hours', '40 hours, one person'],
                       ['Clients per strategist', 'You only', '15–25', 'You only'],
                       ['GEO included (ChatGPT, Gemini, AI Overviews)', 'Yes, by default', 'Rarely', 'Depends on hire'],

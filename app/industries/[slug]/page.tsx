@@ -72,17 +72,6 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
       '@type': 'BusinessAudience',
       name: industry.name,
     },
-    offers: {
-      '@type': 'Offer',
-      price: '1200',
-      priceCurrency: 'USD',
-      priceSpecification: {
-        '@type': 'UnitPriceSpecification',
-        price: '1200',
-        priceCurrency: 'USD',
-        unitText: 'MONTH',
-      },
-    },
   }
 
   const breadcrumbSchema = {
