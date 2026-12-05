@@ -33,7 +33,7 @@ export type Theme = {
 // ("background-color: rgb(255, 255, 255)"); match both.
 const both = (a: string, b: string) => `.td [style*="${a}"], .td [style*="${b}"]`
 
-export default function ThemeDemo({ t, backdrop, hero }: { t: Theme; backdrop?: ReactNode; hero?: ReactNode }) {
+export default function ThemeDemo({ t, backdrop }: { t: Theme; backdrop?: ReactNode }) {
   const orb = !!backdrop
   const css = `
     .td { --color-bg: ${t.bg}; --color-text: ${t.text}; --color-surface: ${t.panel}; --color-muted: ${t.muted};
@@ -64,7 +64,7 @@ export default function ThemeDemo({ t, backdrop, hero }: { t: Theme; backdrop?: 
       {t.fontsHref && <link rel="stylesheet" href={t.fontsHref} />}
       {backdrop}
       <Nav />
-      {hero ?? <Hero />}
+      <Hero />
       <UrgencySection />
       <IndustriesSection />
       <IntegrationsSection />

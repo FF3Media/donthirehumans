@@ -42,7 +42,7 @@ export default function Hero() {
       aria-label="Hero"
       style={{
         minHeight: '100vh',
-        backgroundColor: 'var(--color-bg)',
+        backgroundColor: 'transparent', // the page color shows through, with the orb behind the words
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center',
@@ -134,7 +134,7 @@ export default function Hero() {
             fontWeight: 500,
             fontSize: '16px',
             letterSpacing: '-0.01em',
-            color: '#fff',
+            color: 'var(--color-on-accent)',
             backgroundColor: 'var(--color-accent)',
             border: 'none',
             padding: '16px 32px',
@@ -252,7 +252,7 @@ export default function Hero() {
                   height: '22px',
                   borderRadius: '50%',
                   backgroundColor: 'var(--color-accent)',
-                  color: '#fff',
+                  color: 'var(--color-on-accent)',
                   fontSize: '13px',
                   lineHeight: '22px',
                   textAlign: 'center',

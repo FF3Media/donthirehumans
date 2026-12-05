@@ -1,6 +1,7 @@
 'use client'
 
-// LOOK TEST ONLY (Frank, Dec 5, 2026: "there's no animation in the banner. I'd like to see what that looks like").
+// The homepage hero animation (Frank, Dec 5, 2026: "Let's go with core 4 though, and let's push it live"; first asked for in
+// "there's no animation in the banner").
 // The Core theme's hero animation (Frank Media/website/design/core/index.html): a glowing core with agents orbiting it
 // and pulsing work back in. Ported as a quiet backdrop behind the homepage hero:
 // - Dimmed and without the floating name labels, so it never competes with the headline or the button.
@@ -11,7 +12,7 @@ import { useEffect, useRef } from 'react'
 
 const THREE_URL = 'https://unpkg.com/three@0.160.0/build/three.module.js'
 
-// faces: sample 4 (Frank, Dec 5: "push the team"). The orb Frank liked, pushed further: the real team orbits the core as
+// faces (used on the homepage): The orb Frank liked, pushed further: the real team orbits the core as
 // small portraits, and each finished task travels into the core and makes it glow. The same orb, now visibly your team.
 const FACES = ['/Emmy.png', '/Musa.png', '/Barry.png', '/Chris.png', '/Hannah.png', '/Bruce.png', '/Vera.png'] // the agents in the hero's team row
 
@@ -176,7 +177,7 @@ export default function CoreOrb({ faces = false }: { faces?: boolean }) {
         if (visible && !reduce) { cancelAnimationFrame(raf); raf = requestAnimationFrame(loop) }
       })
       io.observe(wrap)
-      if (reduce) render(5); else raf = requestAnimationFrame(loop)
+      if (reduce) { wrap.style.transition = 'none'; render(5) } else raf = requestAnimationFrame(loop)
       wrap.style.opacity = '0.6' // dimmed: a backdrop, never louder than the button
 
       cleanup = () => {

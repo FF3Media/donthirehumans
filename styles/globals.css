@@ -12,7 +12,8 @@
   --color-muted: #8A95A8; /* 6.4:1 on bg */
   --color-line: rgba(138,149,168,.15);
   --color-accent: #1A6FE0; /* buttons: white text 4.78:1 (Cora) */
-  --color-accent-on-dark: #2B8CFF; /* blue as text on navy, 6.0:1 */
+  --color-accent-on-dark: #2B8CFF;
+  --color-on-accent: #fff; /* text on the button blue, 4.8:1 */ /* blue as text on navy, 6.0:1 */
 }
 
 * {
