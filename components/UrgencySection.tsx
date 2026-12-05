@@ -21,8 +21,8 @@ const stats: Stat[] = [
     // Memo: "Before asking for more Headcount and resources, teams must demonstrate why they cannot get what they want done using AI."
     // The 10-K does not say AI caused the drop: show the facts side by side, nothing more.
     value: '+30%',
-    aside: ['revenue,', '500 fewer people'],
-    label: 'Shopify\u2019s rule: before hiring anyone, prove AI can\u2019t do the job.',
+    aside: ['revenue in 2025,', '500 fewer staff'],
+    label: 'CEO memo: before asking for more headcount, show why AI can\u2019t do it.',
     sources: [
       { label: 'Shopify 10-K', title: 'Shopify 2025 annual report (10-K), filed Feb 11, 2026', href: 'https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm' },
       { label: 'CEO memo', title: 'Tobi L\u00fctke, "Reflexive AI usage is now a baseline expectation at Shopify," Apr 7, 2025', href: 'https://x.com/tobi/status/1909251946235437514' },
@@ -132,11 +132,11 @@ export default function UrgencySection() {
                 gap: '12px',
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minHeight: 'clamp(40px, 4.5vw, 56px)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minHeight: 'clamp(40px, 4.2vw, 52px)' }}>
                 <span style={{
                   fontFamily: 'var(--font-display)',
                   fontWeight: 800,
-                  fontSize: 'clamp(40px, 4.5vw, 56px)',
+                  fontSize: 'clamp(40px, 4.2vw, 52px)',
                   letterSpacing: '-0.04em',
                   color: 'var(--color-accent-on-dark)',
                   lineHeight: 1,
@@ -148,7 +148,7 @@ export default function UrgencySection() {
                   <span style={{
                     fontFamily: 'var(--font-display)',
                     fontWeight: 600,
-                    fontSize: '15px',
+                    fontSize: '14px',
                     lineHeight: 1.3,
                     color: 'rgba(255,255,255,0.85)',
                     letterSpacing: '-0.01em',
