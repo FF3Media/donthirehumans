@@ -13,11 +13,11 @@ const team = [
   { name: 'Emmy', role: 'Email Marketing', avatar: '/Emmy.png', size: 124 },
   { name: 'Musa', role: 'Paid Search', avatar: '/Musa.png', size: 144 },
   { name: 'Frank', role: 'Founder', avatar: '/Frank.png', size: 184 },
-  { name: 'Michael', role: 'SEO & GEO', avatar: '/Chris.png', size: 144 },
-  { name: 'Clark', role: 'Customer Service', avatar: '/Clark.png', size: 124 },
+  { name: 'Clark', role: 'SEO & GEO', avatar: '/Clark.png', size: 144 },
+  { name: 'Michael', role: 'Customer Service', avatar: '/Chris.png', size: 124 },
   { name: 'Bruce', role: 'SMS & Push', avatar: '/Bruce.png', size: 108 },
-  { name: 'Vera', role: 'Reviews', avatar: '/Vera.png', size: 92 },
-  { name: 'Eve', role: 'Conversion', avatar: '/Evie.png', size: 80 },
+  { name: 'Vera', role: 'Reputation management & reviews', avatar: '/Vera.png', size: 92 },
+  { name: 'Eve', role: 'Conversion rate optimization', avatar: '/Evie.png', size: 80 },
 ]
 
 // One unit = 0.85px on desktop. On small screens the group stays large and is cropped at the band's edges,

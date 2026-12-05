@@ -244,7 +244,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
               }}>
                 <Image
                   src={agent.avatar}
-                  alt={`${agent.name} — Frank Media's ${agent.role}`}
+                  alt={`${agent.name} — Frank Media's ${/agent$/i.test(agent.role) ? agent.role : `${agent.role} agent`}`}
                   width={220}
                   height={220}
                   style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }}
@@ -392,7 +392,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
               color: '#fff',
               marginBottom: '32px',
             }}>
-              How does an AI {agent.role} work?
+              How does an AI {/agent$/i.test(agent.role) ? agent.role : `${agent.role} agent`} work?
             </h2>
 
             {agent.sections && agent.sections.length > 0 ? (
@@ -446,7 +446,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 paddingTop: '24px',
                 borderTop: '1px solid rgba(255,255,255,0.06)',
               }}>
-                Pair Michael with our <Link href="/agents/content-agent" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>content marketing agent</Link> to compound rankings, or with our <Link href="/agents/paid-search-agent" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>paid search agent</Link> to capture demand while organic builds. <Link href="/agents" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>See all agents</Link>.
+                Pair Clark with our <Link href="/agents/content-agent" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>content marketing agent</Link> to compound rankings, or with our <Link href="/agents/paid-search-agent" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>paid search agent</Link> to capture demand while organic builds. <Link href="/agents" style={{ color: agent.color, textDecoration: 'none', borderBottom: `1px solid ${agent.color}40` }}>See all agents</Link>.
               </p>
             )}
           </section>
@@ -639,7 +639,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 letterSpacing: '-0.01em',
                 marginBottom: '0',
               }}>
-                Michael handles GEO across ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews in parallel with traditional SEO on Google. Most businesses have zero presence in AI search today. The brands that build it now will compound an unfair advantage as LLM-driven discovery continues to grow.
+                Clark handles GEO across ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews in parallel with traditional SEO on Google. Most businesses have zero presence in AI search today. The brands that build it now will compound an unfair advantage as LLM-driven discovery continues to grow.
               </p>
             </section>
 
@@ -657,7 +657,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 color: '#fff',
                 marginBottom: '32px',
               }}>
-                Michael vs. Traditional SEO Agency vs. In-House SEO
+                Clark vs. Traditional SEO Agency vs. In-House SEO
               </h2>
               <div style={{ overflowX: 'auto' }}>
                 <table style={{
@@ -674,7 +674,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   <thead>
                     <tr style={{ borderBottom: `2px solid ${agent.color}40` }}>
                       <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 600, color: 'rgba(255,255,255,0.5)', letterSpacing: '0.04em', fontSize: '12px', textTransform: 'uppercase' }}>What you get</th>
-                      <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 700, color: agent.color, letterSpacing: '-0.01em' }}>Michael</th>
+                      <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 700, color: agent.color, letterSpacing: '-0.01em' }}>Clark</th>
                       <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 600, color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em' }}>SEO Agency</th>
                       <th scope="col" style={{ textAlign: 'left', padding: '14px 16px', fontWeight: 600, color: 'rgba(255,255,255,0.6)', letterSpacing: '-0.01em' }}>In-House SEO</th>
                     </tr>

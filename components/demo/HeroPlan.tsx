@@ -9,7 +9,7 @@ import HeroCopy from '@/components/demo/HeroCopy'
 const findings = [
   { title: 'Abandoned-cart emails missing', agent: 'Emmy', avatar: '/Emmy.png', action: 'Emmy builds reminder emails that bring shoppers back to their cart.' },
   { title: 'Ads paying for searches that don’t sell', agent: 'Musa', avatar: '/Musa.png', action: 'Musa cuts those searches and moves the budget to ads that sell.' },
-  { title: 'Customer questions answered too slowly', agent: 'Clark', avatar: '/Clark.png', action: 'Clark answers order and return questions day and night.' },
+  { title: 'Customer questions answered too slowly', agent: 'Michael', avatar: '/Chris.png', action: 'Michael answers order and return questions day and night.' },
 ]
 
 function PlanCard() {

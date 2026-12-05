@@ -8,10 +8,10 @@ const vp = { once: true, margin: '-80px' as const }
 const agents = [
   {
     id: 'frank',
-    name: 'Michael',
+    name: 'Clark',
     role: 'SEO & GEO',
     description: "Fixes your site's SEO and publishes content for Google and AI search.",
-    avatar: '/Chris.png',
+    avatar: '/Clark.png',
     slug: 'seo-agent',
   },
   {
@@ -40,10 +40,10 @@ const agents = [
   },
   {
     id: 'clark',
-    name: 'Clark',
+    name: 'Michael',
     role: 'Customer Service',
     description: 'Answers order, return and complaint questions, day and night.',
-    avatar: '/Clark.png',
+    avatar: '/Chris.png',
     slug: 'customer-service-agent',
   },
   {
@@ -65,7 +65,7 @@ const agents = [
   {
     id: 'vera',
     name: 'Vera',
-    role: 'Reviews',
+    role: 'Reputation management & reviews',
     description: 'Asks every buyer for a review and replies to each one.',
     avatar: '/Vera.png',
     slug: 'reputation-agent',
@@ -73,8 +73,8 @@ const agents = [
   {
     id: 'eve',
     name: 'Eve',
-    role: 'Conversion',
-    description: 'Finds where shoppers drop off and tests fixes to win them back.',
+    role: 'Conversion rate optimization',
+    description: 'Eve moves shoppers from first visit to checkout. She finds where they drop off, fixes the journey, and tests what converts, so every ad dollar buys more customers.',
     avatar: '/Evie.png',
     slug: 'cro-agent',
   },

@@ -12,11 +12,11 @@ const agents = [
   { label: 'Emmy',   avatar: '/Emmy.png',   role: 'Email agent',      task: 'Sends your abandoned-cart emails' },
   { label: 'Musa',   avatar: '/Musa.png',   role: 'Paid search agent', task: 'Moves ad budget to the ads that sell' },
   { label: 'Barry',  avatar: '/Barry.png',  role: 'Social agent',     task: 'Posts your product videos every day' },
-  { label: 'Clark',  avatar: '/Clark.png',  role: 'Customer service', task: 'Answers order questions overnight' },
+  { label: 'Michael',  avatar: '/Chris.png',  role: 'Customer service', task: 'Answers order questions overnight' },
   { label: 'Hannah', avatar: '/Hannah.png', role: 'Content agent',    task: 'Writes product pages in your voice' },
   { label: 'Bruce',  avatar: '/Bruce.png',  role: 'SMS agent',        task: 'Texts your offers to your best customers' },
-  { label: 'Vera',   avatar: '/Vera.png',   role: 'Reviews agent',    task: 'Replies to every new review' },
-  { label: 'Eve',    avatar: '/Evie.png',   role: 'Conversion agent', task: 'Tests fixes that lift your checkout' },
+  { label: 'Vera',   avatar: '/Vera.png',   role: 'Reputation management & reviews', task: 'Replies to every new review' },
+  { label: 'Eve',    avatar: '/Evie.png',   role: 'Conversion rate optimization', task: 'Finds where shoppers drop off before checkout' },
 ]
 
 const STEP_MS = 2600
@@ -107,8 +107,8 @@ export default function Hero() {
           maxWidth: '720px',
           textWrap: 'balance',
         }}>
-          Our AI teams already help run an{' '}
-          <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure business across 30+&nbsp;websites</strong>.
+          Proven inside an{' '}
+          <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure e&#8209;commerce operation running 30+&nbsp;online stores</strong>.
           Now we build yours.
         </p>
       </motion.div>

@@ -25,7 +25,7 @@ const orderedAgents = [...agents].sort(
 
 export const metadata: Metadata = {
   title: 'Meet the Agents | Frank Media',
-  description: 'Fully managed AI employees that run your business. Email, SEO, paid search, social, customer service, content, SMS, reputation, and CRO — each one built to run autonomously.',
+  description: 'Fully managed AI employees that run your business. Email, SEO, paid search, social, customer service, content, SMS, reputation, and conversion rate optimization — each one built to run autonomously.',
 }
 
 export default function AgentsPage() {

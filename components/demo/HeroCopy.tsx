@@ -49,8 +49,8 @@ export default function HeroCopy({ align = 'center', size = 'clamp(48px, 7vw, 10
           textWrap: 'balance',
         }}
       >
-        Our AI teams already help run an{' '}
-        <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure business across 30+&nbsp;websites</strong>.
+        Proven inside an{' '}
+        <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure e&#8209;commerce operation running 30+&nbsp;online stores</strong>.
         Now we build yours.
       </motion.p>
 

@@ -10,9 +10,9 @@ const agentLinks = [
   { label: 'Content Marketing', href: '/agents/content-agent' },
   { label: 'Paid Search', href: '/agents/paid-search-agent' },
   { label: 'Social Media', href: '/agents/social-agent' },
-  { label: 'Reputation Management', href: '/agents/reputation-agent' },
+  { label: 'Reputation management & reviews', href: '/agents/reputation-agent' },
   { label: 'Customer Service', href: '/agents/customer-service-agent' },
-  { label: 'CRO', href: '/agents/cro-agent' },
+  { label: 'Conversion rate optimization', href: '/agents/cro-agent' },
   { label: 'SMS & Push', href: '/agents/sms-agent' },
 ]
 

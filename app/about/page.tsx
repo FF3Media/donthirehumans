@@ -253,7 +253,7 @@ export default function AboutPage() {
               margin: '0 0 24px',
               maxWidth: '720px',
             }}>
-              I&apos;ve been a marketer and entrepreneur for <strong style={{ color: '#fff' }}>15+ years</strong>. I&apos;ve built brands, hired teams, fired teams, run agencies, and signed enough payroll cheques to know exactly where the money goes — and where it gets wasted.
+              I&apos;ve been a marketer and entrepreneur for <strong style={{ color: '#fff' }}>15+ years</strong>, and I&apos;ve driven <strong style={{ color: '#fff' }}>more than $100M in online sales</strong>. I&apos;ve built brands, hired teams, fired teams, run agencies, and signed enough payroll cheques to know exactly where the money goes — and where it gets wasted.
             </p>
 
             <p className="vision-statement" style={{

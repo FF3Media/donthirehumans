@@ -23,27 +23,27 @@ export type Agent = {
 export const agents: Agent[] = [
   {
     slug: 'seo-agent',
-    name: 'Michael',
+    name: 'Clark',
     role: 'SEO & GEO Agent',
     tagline: 'Rank Higher, Rank Faster.',
-    avatar: '/Chris.png',
+    avatar: '/Clark.png',
     color: '#248A3D',
-    description: 'Meet Michael. Michael combines the expertise of working on a large number of products in a number of niches. He brings all of that objective experience to your product, dealing only in data. Michael connects directly to your website and your data. He runs a complete technical, on-page, and off-page audit, identifies every keyword gap your competitors are exploiting, and gets to work. He does not sleep. He does not stop.',
-    longDescription: `Search has changed. Your customers are no longer just typing into Google. They are asking ChatGPT to recommend a vendor. They are asking Gemini to compare two products. They are asking Claude to shortlist three options. They are reading Google's AI Overviews and Perplexity answers before a single blue link gets clicked. The brands cited in those AI answers are winning the customer before a competitor even shows up. Michael's first job is to make sure that brand is yours.
+    description: 'Meet Clark. Clark combines the expertise of working on a large number of products in a number of niches. He brings all of that objective experience to your product, dealing only in data. Clark connects directly to your website and your data. He runs a complete technical, on-page, and off-page audit, identifies every keyword gap your competitors are exploiting, and gets to work. He does not sleep. He does not stop.',
+    longDescription: `Search has changed. Your customers are no longer just typing into Google. They are asking ChatGPT to recommend a vendor. They are asking Gemini to compare two products. They are asking Claude to shortlist three options. They are reading Google's AI Overviews and Perplexity answers before a single blue link gets clicked. The brands cited in those AI answers are winning the customer before a competitor even shows up. Clark's first job is to make sure that brand is yours.
 
-Generative Engine Optimization is what Michael was built for. He structures your content so large language models can actually parse, understand, and cite it. Clear answer-format paragraphs, proper schema markup, factual authority signals, and topical depth that LLMs reward. He tracks where you appear across ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews, identifies the prompts where competitors are being cited and you are not, and rebuilds your content so you start showing up. Most businesses have zero presence in AI search today. Michael builds it from scratch and compounds it.
+Generative Engine Optimization is what Clark was built for. He structures your content so large language models can actually parse, understand, and cite it. Clear answer-format paragraphs, proper schema markup, factual authority signals, and topical depth that LLMs reward. He tracks where you appear across ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews, identifies the prompts where competitors are being cited and you are not, and rebuilds your content so you start showing up. Most businesses have zero presence in AI search today. Clark builds it from scratch and compounds it.
 
-Google still matters. The blue links are not dead, they are just sharing the page with AI. Michael runs your traditional SEO in parallel because the technical foundations that make a site rank on Google are the same ones that make it citeable by an LLM. Crawlable structure, fast load times, clean schema, authoritative backlinks. Win one and you tend to win the other.
+Google still matters. The blue links are not dead, they are just sharing the page with AI. Clark runs your traditional SEO in parallel because the technical foundations that make a site rank on Google are the same ones that make it citeable by an LLM. Crawlable structure, fast load times, clean schema, authoritative backlinks. Win one and you tend to win the other.
 
-Michael connects directly to your Google Search Console, Google Analytics, and your website whether it runs on Shopify, WordPress, or any other platform. Once connected, you can ask him questions about your own data. Which pages are losing traffic? Which keywords are ranking on page two and just need a push? Where are users dropping off? He surfaces answers from your actual site data, not generic advice.
+Clark connects directly to your Google Search Console, Google Analytics, and your website whether it runs on Shopify, WordPress, or any other platform. Once connected, you can ask him questions about your own data. Which pages are losing traffic? Which keywords are ranking on page two and just need a push? Where are users dropping off? He surfaces answers from your actual site data, not generic advice.
 
 His technical audit covers everything that slows a site down or confuses a search engine, human or AI. Core Web Vitals, crawl errors, indexing issues, broken internal links, duplicate content, slow page speed, missing metadata and structured data. Every issue is identified, prioritized, and addressed. What he can fix directly, he fixes. What needs a developer, he documents clearly so nothing falls through the cracks.
 
-On-page optimization means your existing content is working as hard as it possibly can. Title tags, header structure, keyword placement, internal linking architecture, image optimization, and content gaps within pages that already rank but have not reached their ceiling. Michael strengthens what you already have before building anything new.
+On-page optimization means your existing content is working as hard as it possibly can. Title tags, header structure, keyword placement, internal linking architecture, image optimization, and content gaps within pages that already rank but have not reached their ceiling. Clark strengthens what you already have before building anything new.
 
-Off-page authority is where most businesses fall short. Michael analyses your backlink profile against your top competitors, identifies the gap, and builds a link acquisition strategy targeting the exact domains that will move your rankings and reinforce the authority signals LLMs use to decide who to cite.
+Off-page authority is where most businesses fall short. Clark analyses your backlink profile against your top competitors, identifies the gap, and builds a link acquisition strategy targeting the exact domains that will move your rankings and reinforce the authority signals LLMs use to decide who to cite.
 
-The gap analysis is where businesses consistently find the most immediate value. Michael maps every keyword and every AI prompt your competitors are winning that you are not. He segments them by volume, commercial intent, and difficulty so the highest value opportunities are acted on first. You know exactly what to target and why.
+The gap analysis is where businesses consistently find the most immediate value. Clark maps every keyword and every AI prompt your competitors are winning that you are not. He segments them by volume, commercial intent, and difficulty so the highest value opportunities are acted on first. You know exactly what to target and why.
 
 He does not wait for a weekly check-in. He does not take weekends. He is monitoring your rankings, your AI citations, your competitors, and your opportunities at all times and acting on what he finds.`,
     whatItDoes: [
@@ -72,34 +72,34 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
     sections: [
       {
         heading: 'How does Generative Engine Optimization (GEO) actually work?',
-        body: `Large language models like ChatGPT, Gemini, Claude, and Perplexity choose what to cite based on content structure as much as content quality. They reward clear answer-format paragraphs, factual claims with sources, comprehensive topical coverage, and proper schema markup. Michael rebuilds your highest-intent pages around the prompts buyers actually send to AI engines, then tracks where you appear and where competitors are being cited instead of you. The work compounds. Once you are cited, you tend to keep getting cited.`,
+        body: `Large language models like ChatGPT, Gemini, Claude, and Perplexity choose what to cite based on content structure as much as content quality. They reward clear answer-format paragraphs, factual claims with sources, comprehensive topical coverage, and proper schema markup. Clark rebuilds your highest-intent pages around the prompts buyers actually send to AI engines, then tracks where you appear and where competitors are being cited instead of you. The work compounds. Once you are cited, you tend to keep getting cited.`,
       },
       {
         heading: 'Why does traditional Google SEO still matter alongside GEO?',
-        body: `The blue links are not dead. Google still drives the majority of discovery for most categories, and the technical foundations that make a site rank on Google are the same ones that make it citeable by an LLM. Crawlable structure, fast load times, clean schema, authoritative backlinks. Win one and you tend to win the other. Michael runs SEO and GEO in parallel because they reinforce each other.`,
+        body: `The blue links are not dead. Google still drives the majority of discovery for most categories, and the technical foundations that make a site rank on Google are the same ones that make it citeable by an LLM. Crawlable structure, fast load times, clean schema, authoritative backlinks. Win one and you tend to win the other. Clark runs SEO and GEO in parallel because they reinforce each other.`,
       },
       {
-        heading: 'How does Michael connect to your website and data?',
-        body: `Michael integrates with Google Search Console, Google Analytics 4, Google Business Profile, and your website whether it runs on Shopify, WordPress, or any other platform. Once connected, you can ask him questions about your own data. Which pages are losing traffic? Which keywords are ranking on page two and just need a push? Where are users dropping off? He surfaces answers from your actual site data, not generic advice.`,
+        heading: 'How does Clark connect to your website and data?',
+        body: `Clark integrates with Google Search Console, Google Analytics 4, Google Business Profile, and your website whether it runs on Shopify, WordPress, or any other platform. Once connected, you can ask him questions about your own data. Which pages are losing traffic? Which keywords are ranking on page two and just need a push? Where are users dropping off? He surfaces answers from your actual site data, not generic advice.`,
       },
       {
         heading: 'What does the technical SEO audit cover?',
-        body: `Everything that slows a site down or confuses a search engine, human or AI. Core Web Vitals, crawl errors, indexing issues, broken internal links, duplicate content, slow page speed, missing metadata, and structured data. Every issue is identified, prioritized, and addressed. What Michael can fix directly, he fixes. What needs a developer, he documents clearly so nothing falls through the cracks.`,
+        body: `Everything that slows a site down or confuses a search engine, human or AI. Core Web Vitals, crawl errors, indexing issues, broken internal links, duplicate content, slow page speed, missing metadata, and structured data. Every issue is identified, prioritized, and addressed. What Clark can fix directly, he fixes. What needs a developer, he documents clearly so nothing falls through the cracks.`,
       },
       {
         heading: 'How does on-page SEO optimization work?',
-        body: `On-page optimization means your existing content is working as hard as it possibly can. Title tags, header structure, keyword placement, internal linking architecture, image optimization, and content gaps within pages that already rank but have not reached their ceiling. Michael strengthens what you already have before building anything new.`,
+        body: `On-page optimization means your existing content is working as hard as it possibly can. Title tags, header structure, keyword placement, internal linking architecture, image optimization, and content gaps within pages that already rank but have not reached their ceiling. Clark strengthens what you already have before building anything new.`,
       },
       {
-        heading: 'How does Michael build backlinks and off-page authority?',
-        body: `Off-page authority is where most businesses fall short. Michael analyses your backlink profile against your top competitors, identifies the gap, and builds a link acquisition strategy targeting the exact domains that will move your rankings and reinforce the authority signals LLMs use to decide who to cite. Editorial placements, resource links, brand mentions that convert into authority signals.`,
+        heading: 'How does Clark build backlinks and off-page authority?',
+        body: `Off-page authority is where most businesses fall short. Clark analyses your backlink profile against your top competitors, identifies the gap, and builds a link acquisition strategy targeting the exact domains that will move your rankings and reinforce the authority signals LLMs use to decide who to cite. Editorial placements, resource links, brand mentions that convert into authority signals.`,
       },
       {
         heading: 'What does keyword and AI prompt gap analysis include?',
-        body: `Michael maps every keyword and every AI prompt your competitors are winning that you are not. He segments them by volume, commercial intent, and difficulty so the highest value opportunities are acted on first. You know exactly what to target and why. Pair this with the work our content agent does and the cumulative output is significantly higher than any traditional team can match.`,
+        body: `Clark maps every keyword and every AI prompt your competitors are winning that you are not. He segments them by volume, commercial intent, and difficulty so the highest value opportunities are acted on first. You know exactly what to target and why. Pair this with the work our content agent does and the cumulative output is significantly higher than any traditional team can match.`,
       },
       {
-        heading: 'Why does Michael work 24/7?',
+        heading: 'Why does Clark work 24/7?',
         body: `He does not wait for a weekly check-in. He does not take weekends. He is monitoring your rankings, your AI citations, your competitors, and your opportunities at all times and acting on what he finds. That is the structural advantage of an AI employee over a human team. The work never stops.`,
       },
     ],
@@ -114,35 +114,35 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
     faqs: [
       {
         question: 'How do I rank in ChatGPT, Gemini, and Claude?',
-        answer: 'Large language models cite content that is structured for them to parse. That means clear answer-format paragraphs, factual claims with sources, comprehensive topical coverage, and proper schema markup. Michael rebuilds your highest-intent pages around question and answer structures the LLMs actually pull from, then tracks where you appear across ChatGPT, Gemini, Claude, and Perplexity so the work compounds.',
+        answer: 'Large language models cite content that is structured for them to parse. That means clear answer-format paragraphs, factual claims with sources, comprehensive topical coverage, and proper schema markup. Clark rebuilds your highest-intent pages around question and answer structures the LLMs actually pull from, then tracks where you appear across ChatGPT, Gemini, Claude, and Perplexity so the work compounds.',
       },
       {
         question: 'How do I appear in Google AI Overviews?',
-        answer: 'Google AI Overviews pull from pages that already rank in the top ten for the underlying query, then favour content with clear definitions, lists, and direct answers near the top. Michael identifies which of your pages are eligible, restructures the on-page content to match what AI Overviews extract, and adds the schema markup that improves your odds of being the cited source.',
+        answer: 'Google AI Overviews pull from pages that already rank in the top ten for the underlying query, then favour content with clear definitions, lists, and direct answers near the top. Clark identifies which of your pages are eligible, restructures the on-page content to match what AI Overviews extract, and adds the schema markup that improves your odds of being the cited source.',
       },
       {
         question: 'What is the difference between SEO, AEO, and GEO?',
-        answer: 'SEO is optimizing to rank in traditional Google and Bing search results. AEO, Answer Engine Optimization, is optimizing to be the answer in featured snippets and voice search. GEO, Generative Engine Optimization, is optimizing to be cited inside AI-generated answers from ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews. They overlap heavily on the technical foundation but differ in content structure. Michael handles all three.',
+        answer: 'SEO is optimizing to rank in traditional Google and Bing search results. AEO, Answer Engine Optimization, is optimizing to be the answer in featured snippets and voice search. GEO, Generative Engine Optimization, is optimizing to be cited inside AI-generated answers from ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews. They overlap heavily on the technical foundation but differ in content structure. Clark handles all three.',
       },
       {
         question: 'How long does SEO take to work?',
-        answer: 'Michael does not sell timelines. The honest answer is that technical fixes can move rankings within days, on-page optimization usually shows in weeks, and authority building compounds over months. Because Michael does not sleep and does not stop, the cumulative output in any given period is significantly higher than a human team. The free AI plan shows you exactly where your fastest wins are.',
+        answer: 'Clark does not sell timelines. The honest answer is that technical fixes can move rankings within days, on-page optimization usually shows in weeks, and authority building compounds over months. Because Clark does not sleep and does not stop, the cumulative output in any given period is significantly higher than a human team. The free AI plan shows you exactly where your fastest wins are.',
       },
       {
         question: 'How much does an AI SEO agent cost?',
-        answer: 'Michael is fully managed by the Frank Media team. No setup fees. No contracts. Pricing depends on which agents you run alongside him, and your free AI plan shows where to start. For comparison, a traditional SEO agency typically gives you a fraction of one strategist who is splitting time across 15 to 25 other clients.',
+        answer: 'Clark is fully managed by the Frank Media team. No setup fees. No contracts. Pricing depends on which agents you run alongside him, and your free AI plan shows where to start. For comparison, a traditional SEO agency typically gives you a fraction of one strategist who is splitting time across 15 to 25 other clients.',
       },
       {
-        question: 'What does it mean that Michael connects to my data?',
-        answer: 'Michael integrates with Google Search Console, Google Analytics 4, and Google Business Profile so he is working from your actual performance data, not assumptions. You can ask him what is happening with specific pages, keywords, or traffic sources and get answers based on what your site is actually doing.',
+        question: 'What does it mean that Clark connects to my data?',
+        answer: 'Clark integrates with Google Search Console, Google Analytics 4, and Google Business Profile so he is working from your actual performance data, not assumptions. You can ask him what is happening with specific pages, keywords, or traffic sources and get answers based on what your site is actually doing.',
       },
       {
-        question: 'Does Michael write original content or use templates?',
-        answer: 'Every piece of content is written from scratch based on your brand, your product, and the specific search intent behind each query. Michael researches what is currently ranking and being cited by AI engines, identifies what those pages are missing, and writes to outperform them on both fronts.',
+        question: 'Does Clark write original content or use templates?',
+        answer: 'Every piece of content is written from scratch based on your brand, your product, and the specific search intent behind each query. Clark researches what is currently ranking and being cited by AI engines, identifies what those pages are missing, and writes to outperform them on both fronts.',
       },
       {
         question: 'What if I already have an SEO agency?',
-        answer: 'Michael produces more output, more consistently, at a fraction of the cost of a traditional agency. Most agencies run 15 to 25 clients per strategist and very few have a dedicated GEO practice. Michael works exclusively on your site, around the clock, with GEO built in from day one.',
+        answer: 'Clark produces more output, more consistently, at a fraction of the cost of a traditional agency. Most agencies run 15 to 25 clients per strategist and very few have a dedicated GEO practice. Clark works exclusively on your site, around the clock, with GEO built in from day one.',
       },
     ],
   },
@@ -481,12 +481,12 @@ He monitors performance daily, doubles down on formats driving engagement, and q
   },
   {
     slug: 'customer-service-agent',
-    name: 'Clark',
+    name: 'Michael',
     role: 'Customer Service Agent',
     tagline: 'Every customer question answered. Instantly. Every time.',
-    avatar: '/Clark.png',
+    avatar: '/Chris.png',
     color: '#FF6B35',
-    description: 'Meet Clark. Clark connects directly to Shopify, your helpdesk, and every channel your customers reach you on. He handles order questions, returns, complaints, and product enquiries across email, chat, Instagram DMs, and WhatsApp with full order history and resolution authority. Response time measured in seconds. He does not sleep. He does not stop.',
+    description: 'Meet Michael. Michael connects directly to Shopify, your helpdesk, and every channel your customers reach you on. He handles order questions, returns, complaints, and product enquiries across email, chat, Instagram DMs, and WhatsApp with full order history and resolution authority. Response time measured in seconds. He does not sleep. He does not stop.',
     updated: '2026-04-23',
     tldr: [
       'AI customer service agent for Shopify and DTC brands',
@@ -495,39 +495,39 @@ He monitors performance daily, doubles down on formats driving engagement, and q
       'Coverage across email, live chat, Instagram DMs, Facebook Messenger, and WhatsApp',
       'Fully managed by Frank Media. No contracts',
     ],
-    longDescription: `Clark connects to your Shopify or WooCommerce store before he handles a single customer. When someone emails about their order, Clark already knows their full purchase history, shipping status, and any previous support interactions. No copy-pasting from dashboards. No "let me look that up" delays. Just accurate, instant answers.
+    longDescription: `Michael connects to your Shopify or WooCommerce store before he handles a single customer. When someone emails about their order, Michael already knows their full purchase history, shipping status, and any previous support interactions. No copy-pasting from dashboards. No "let me look that up" delays. Just accurate, instant answers.
 
-He handles the full volume of support that would otherwise require a dedicated team. Order status inquiries, tracking questions, return requests, exchange processing, product questions, complaints, and general support. Most tickets resolve without any human involvement. For complex cases such as returns outside policy, disputes, or unusual situations, Clark flags them for your review with a complete summary so you can resolve them in under a minute.
+He handles the full volume of support that would otherwise require a dedicated team. Order status inquiries, tracking questions, return requests, exchange processing, product questions, complaints, and general support. Most tickets resolve without any human involvement. For complex cases such as returns outside policy, disputes, or unusual situations, Michael flags them for your review with a complete summary so you can resolve them in under a minute.
 
-Clark works across every channel your customers use. Email, live chat, Instagram DMs, Facebook Messenger, and WhatsApp. He is available every hour of every day, so a customer messaging at 11pm on Sunday gets a response before they wake up on Monday.`,
+Michael works across every channel your customers use. Email, live chat, Instagram DMs, Facebook Messenger, and WhatsApp. He is available every hour of every day, so a customer messaging at 11pm on Sunday gets a response before they wake up on Monday.`,
     sections: [
       {
         heading: 'How does an AI customer service agent work?',
-        body: `Clark connects to your Shopify or WooCommerce store, your helpdesk, and your communication channels through their official APIs. Before he answers a single ticket, he has full visibility into customer order history, fulfilment status, returns history, and previous support interactions. From there he runs continuously. Inbound messages get triaged, answered, escalated, or resolved end to end. The work happens around the clock with no shift changes, no hand-offs, and no information loss between agents.`,
+        body: `Michael connects to your Shopify or WooCommerce store, your helpdesk, and your communication channels through their official APIs. Before he answers a single ticket, he has full visibility into customer order history, fulfilment status, returns history, and previous support interactions. From there he runs continuously. Inbound messages get triaged, answered, escalated, or resolved end to end. The work happens around the clock with no shift changes, no hand-offs, and no information loss between agents.`,
       },
       {
         heading: 'Can AI handle customer service for Shopify stores?',
-        body: `Yes when it has the right integrations and authority. Generic AI chatbots fail because they cannot see the customer order or take action. Clark sees everything Shopify exposes: order status, fulfilment tracking, refund eligibility, payment methods, and customer history. He can issue refunds, initiate returns, update shipping addresses, and apply discounts within the rules you define. Anything outside those rules is flagged for human review with full context.`,
+        body: `Yes when it has the right integrations and authority. Generic AI chatbots fail because they cannot see the customer order or take action. Michael sees everything Shopify exposes: order status, fulfilment tracking, refund eligibility, payment methods, and customer history. He can issue refunds, initiate returns, update shipping addresses, and apply discounts within the rules you define. Anything outside those rules is flagged for human review with full context.`,
       },
       {
-        heading: 'How does Clark handle returns and refunds?',
+        heading: 'How does Michael handle returns and refunds?',
         body: `Returns and refunds run on rules you set during onboarding. Within policy returns are processed automatically with the right return label, restocking fee, and refund timing. Exchanges are handled end to end including new product reservation. Refunds outside policy or unusual cases are escalated to you with a full summary, the customer history, and a recommended resolution so you can decide in seconds rather than reading through a long ticket thread.`,
       },
       {
-        heading: 'How does Clark reduce support ticket volume?',
-        body: `Most ticket volume is repetitive. Where is my order, how do I return this, what is your sizing, do you ship to my country. Clark answers all of it instantly without queueing. He also surfaces the patterns. If 40 percent of tickets in the last week are about delayed shipments from one warehouse, you find out before the negative reviews start. Pair Clark with our reputation agent and the customer service signal feeds directly into review prevention.`,
+        heading: 'How does Michael reduce support ticket volume?',
+        body: `Most ticket volume is repetitive. Where is my order, how do I return this, what is your sizing, do you ship to my country. Michael answers all of it instantly without queueing. He also surfaces the patterns. If 40 percent of tickets in the last week are about delayed shipments from one warehouse, you find out before the negative reviews start. Pair Michael with our reputation agent and the customer service signal feeds directly into review prevention.`,
       },
       {
-        heading: 'How does Clark handle social DMs and WhatsApp?',
-        body: `Customers increasingly message brands on Instagram, Facebook Messenger, and WhatsApp instead of opening support emails. Clark handles all four channels in one conversation thread per customer, so a person who starts on Instagram and follows up via email gets continuous service rather than starting from scratch. Pair Clark with our social media agent who handles public comments and mentions, and the inbound coverage is complete.`,
+        heading: 'How does Michael handle social DMs and WhatsApp?',
+        body: `Customers increasingly message brands on Instagram, Facebook Messenger, and WhatsApp instead of opening support emails. Michael handles all four channels in one conversation thread per customer, so a person who starts on Instagram and follows up via email gets continuous service rather than starting from scratch. Pair Michael with our social media agent who handles public comments and mentions, and the inbound coverage is complete.`,
       },
       {
-        heading: 'How does Clark match our brand voice?',
-        body: `During onboarding we build a brand voice profile for support specifically. Tone, vocabulary, escalation language, apology framing, and resolution style. Clark works from this profile on every conversation. He sounds like your brand, not like a generic AI helpdesk. Voice gets refined continuously based on customer satisfaction signals and your feedback.`,
+        heading: 'How does Michael match our brand voice?',
+        body: `During onboarding we build a brand voice profile for support specifically. Tone, vocabulary, escalation language, apology framing, and resolution style. Michael works from this profile on every conversation. He sounds like your brand, not like a generic AI helpdesk. Voice gets refined continuously based on customer satisfaction signals and your feedback.`,
       },
       {
-        heading: 'How does Clark escalate to humans?',
-        body: `Clark escalates the moment a case meets the criteria you set. Refunds outside policy, legal threats, press inquiries, VIP customers, or any keyword you flag. Escalations come with full context: customer history, what they are asking for, what Clark has already done, and a recommended resolution. You handle the decision in under a minute rather than reading through a long ticket history.`,
+        heading: 'How does Michael escalate to humans?',
+        body: `Michael escalates the moment a case meets the criteria you set. Refunds outside policy, legal threats, press inquiries, VIP customers, or any keyword you flag. Escalations come with full context: customer history, what they are asking for, what Michael has already done, and a recommended resolution. You handle the decision in under a minute rather than reading through a long ticket history.`,
       },
     ],
     whatItDoes: [
@@ -557,35 +557,35 @@ Clark works across every channel your customers use. Email, live chat, Instagram
     faqs: [
       {
         question: 'How much does an AI customer service agent cost?',
-        answer: 'Traditional customer service teams cost $40,000 to $80,000 per agent per year, and most brands need multiple agents for full coverage. Outsourced BPO is typically $1,500 to $4,000 per month per seat with limited integration depth. Clark comes with full Shopify and WooCommerce integration, every major channel covered, and 24-hour availability. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional customer service teams cost $40,000 to $80,000 per agent per year, and most brands need multiple agents for full coverage. Outsourced BPO is typically $1,500 to $4,000 per month per seat with limited integration depth. Michael comes with full Shopify and WooCommerce integration, every major channel covered, and 24-hour availability. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Can AI replace customer service representatives?',
-        answer: 'For most ticket volume, yes. Order status, tracking, returns, exchanges, refunds, product questions, and routine complaints all resolve without human involvement when the AI has proper integrations and authority. Where humans still matter is complex disputes, VIP customers, legal issues, and cases requiring judgement. Clark handles the volume so your humans focus on the cases that actually need them.',
+        answer: 'For most ticket volume, yes. Order status, tracking, returns, exchanges, refunds, product questions, and routine complaints all resolve without human involvement when the AI has proper integrations and authority. Where humans still matter is complex disputes, VIP customers, legal issues, and cases requiring judgement. Michael handles the volume so your humans focus on the cases that actually need them.',
       },
       {
-        question: 'How does Clark integrate with Shopify?',
-        answer: 'Clark connects through the Shopify API with full read access to customer orders, fulfilment, payments, and history, plus write permissions for refunds, returns, address updates, and discount application within your rules. The integration is read-write within your defined permissions, so Clark can actually resolve tickets rather than just answering them.',
+        question: 'How does Michael integrate with Shopify?',
+        answer: 'Michael connects through the Shopify API with full read access to customer orders, fulfilment, payments, and history, plus write permissions for refunds, returns, address updates, and discount application within your rules. The integration is read-write within your defined permissions, so Michael can actually resolve tickets rather than just answering them.',
       },
       {
-        question: 'What if Clark gets a question he cannot answer?',
-        answer: 'He escalates with a complete summary including customer history, what they are asking, what he has already tried, and a recommended resolution. You make the decision in seconds rather than reading through a ticket thread. Escalation criteria are fully configurable during onboarding, so cases that match your rules never get attempted by Clark in the first place.',
+        question: 'What if Michael gets a question he cannot answer?',
+        answer: 'He escalates with a complete summary including customer history, what they are asking, what he has already tried, and a recommended resolution. You make the decision in seconds rather than reading through a ticket thread. Escalation criteria are fully configurable during onboarding, so cases that match your rules never get attempted by Michael in the first place.',
       },
       {
         question: 'Will customers know they are talking to AI?',
-        answer: 'That is your call. Some brands prefer transparency and brand Clark explicitly as their AI assistant. Others prefer he operates under a generic team name. Either approach is supported. What does not change is the quality of the resolution, which is consistently faster and more accurate than most human-only support teams.',
+        answer: 'That is your call. Some brands prefer transparency and brand Michael explicitly as their AI assistant. Others prefer he operates under a generic team name. Either approach is supported. What does not change is the quality of the resolution, which is consistently faster and more accurate than most human-only support teams.',
       },
       {
-        question: 'How does Clark handle multiple languages?',
-        answer: 'Clark handles English natively and can be configured for additional languages during onboarding. For brands with international customer bases, he detects the language of incoming messages and responds in kind. Tone and brand voice profiles are built per language so the response sounds native, not translated.',
+        question: 'How does Michael handle multiple languages?',
+        answer: 'Michael handles English natively and can be configured for additional languages during onboarding. For brands with international customer bases, he detects the language of incoming messages and responds in kind. Tone and brand voice profiles are built per language so the response sounds native, not translated.',
       },
       {
-        question: 'Does Clark work with Gorgias and Zendesk?',
-        answer: 'Yes. Clark integrates natively with Gorgias and Zendesk, working within your existing helpdesk so your team retains visibility into every conversation. He also supports Intercom, Front, and direct integrations with email, live chat, Instagram, Facebook, and WhatsApp if you do not currently use a helpdesk.',
+        question: 'Does Michael work with Gorgias and Zendesk?',
+        answer: 'Yes. Michael integrates natively with Gorgias and Zendesk, working within your existing helpdesk so your team retains visibility into every conversation. He also supports Intercom, Front, and direct integrations with email, live chat, Instagram, Facebook, and WhatsApp if you do not currently use a helpdesk.',
       },
       {
-        question: 'How does Clark improve CSAT scores?',
-        answer: 'Three ways. Faster response time, which is the single biggest CSAT driver. More accurate first responses because Clark has full order context from the start. Consistent tone and quality regardless of time of day or which agent is on shift. Brands typically see CSAT improvements within the first month from the speed and accuracy alone.',
+        question: 'How does Michael improve CSAT scores?',
+        answer: 'Three ways. Faster response time, which is the single biggest CSAT driver. More accurate first responses because Michael has full order context from the start. Consistent tone and quality regardless of time of day or which agent is on shift. Brands typically see CSAT improvements within the first month from the speed and accuracy alone.',
       },
     ],
   },
@@ -816,7 +816,7 @@ Bruce works in lockstep with Emmy so your email and SMS programs complement each
   {
     slug: 'reputation-agent',
     name: 'Vera',
-    role: 'Reputation Management Agent',
+    role: 'Reputation management & reviews',
     tagline: 'More 5-star reviews. Every negative handled before it costs you.',
     avatar: '/Vera.png',
     color: '#E74C3C',
@@ -925,11 +925,11 @@ When a negative review does arrive, Vera responds publicly and professionally. S
   {
     slug: 'cro-agent',
     name: 'Eve',
-    role: 'CRO Agent',
+    role: 'Conversion rate optimization',
     tagline: 'More revenue from the traffic you already have.',
     avatar: '/Evie.png',
     color: '#F39C12',
-    description: 'Meet Eve. Eve connects directly to Google Analytics 4, your heatmap tool, and your Shopify or WooCommerce store. She maps your full conversion funnel, diagnoses exactly where revenue is leaking, runs structured A/B tests to fix it, and ships winners. Compounding lifts at every step. She does not sleep. She does not stop.',
+    description: 'Meet Eve. Eve moves shoppers from first visit to checkout. She connects to Google Analytics 4, your heatmap tool and your Shopify or WooCommerce store, finds where shoppers drop off, fixes the journey, and tests what converts, so every ad dollar buys more customers.',
     updated: '2026-04-23',
     tldr: [
       'AI conversion rate optimization for Shopify, WooCommerce, and DTC brands',
@@ -945,7 +945,7 @@ Then she identifies the specific points where customers are leaving and why. Not
 She runs structured A/B tests simultaneously, tracks statistical significance, and implements winning variants. The improvements compound. A 0.5 percent lift in checkout conversion, a 0.3 percent lift on the product page, a 0.2 percent lift from a stronger CTA. Each one small, together they move your revenue materially without spending another pound on acquisition.`,
     sections: [
       {
-        heading: 'How does an AI CRO agent work?',
+        heading: 'How does an AI conversion rate optimization agent work?',
         body: `Eve connects to Google Analytics 4, your heatmap and session recording tool, your A/B testing platform, and your Shopify or WooCommerce store through their official APIs. From there she runs continuously. Funnel mapping, drop-off diagnosis, hypothesis development, test design, traffic allocation, statistical significance monitoring, and winner implementation are all handled in a single workflow. The work happens around the clock, so winning variants ship the moment significance is reached rather than waiting for next week\'s strategy meeting.`,
       },
       {
@@ -1002,11 +1002,11 @@ She runs structured A/B tests simultaneously, tracks statistical significance, a
         answer: 'Conversion rate optimization (CRO) is the systematic process of increasing the percentage of visitors who complete a desired action on your site, usually a purchase. It works by mapping the conversion funnel, diagnosing where customers drop off, hypothesising why, testing targeted fixes through A/B tests, and shipping the winners. Done well, CRO compounds. Each small lift adds to the next without buying another visitor.',
       },
       {
-        question: 'How much does a CRO agency cost?',
+        question: 'How much does a conversion rate optimization agency cost?',
         answer: 'Traditional CRO agencies charge $5,000 to $20,000 per month for a few tests per quarter. Specialist CRO consultants cost $200 to $400 per hour. In-house CRO managers cost $90,000 to $130,000 per year. Eve covers continuous funnel diagnosis, hypothesis development, and test execution. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
-        question: 'How much traffic do I need for CRO to work?',
+        question: 'How much traffic do I need for conversion rate optimization to work?',
         answer: 'For statistically significant A/B tests on transactional pages, you generally need at least 1,000 conversions per variant per month, which translates to roughly 10,000 monthly sessions on most ecommerce sites. Below that threshold, tests take too long to be meaningful. Eve flags traffic constraints upfront and prioritizes tests on high-traffic pages where significance is achievable.',
       },
       {
