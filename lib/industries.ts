@@ -189,7 +189,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does roofing marketing cost per month?',
-        answer: 'Traditional roofing marketing agencies bill for hours and people, often with long contracts. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly.',
+        answer: 'Traditional roofing marketing agencies bill for hours and people. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly.',
       },
       {
         question: 'How do Google Local Services Ads work for roofers?',

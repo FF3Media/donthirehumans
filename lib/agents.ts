@@ -780,7 +780,7 @@ Bruce works in lockstep with Emmy so your email and SMS programs complement each
     faqs: [
       {
         question: 'How much does an SMS marketing agency cost?',
-        answer: 'Traditional SMS agencies bill for hours and people, plus platform fees, often with multi-month contracts. Freelance SMS strategists bill by the hour for limited deliverables. Bruce is fully managed, including platform setup, automations, campaigns, and compliance. Platform fees from Postscript, Klaviyo, or Attentive are billed separately.',
+        answer: 'Traditional SMS agencies bill for hours and people, plus platform fees. Freelance SMS strategists bill by the hour for limited deliverables. Bruce is fully managed, including platform setup, automations, campaigns, and compliance. Platform fees from Postscript, Klaviyo, or Attentive are billed separately.',
       },
       {
         question: 'Klaviyo SMS vs Postscript vs Attentive, which should I use?',
