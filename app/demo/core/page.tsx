@@ -7,6 +7,7 @@ export const metadata: Metadata = { title: 'Look test: Core | Frank Media', robo
 export default function CoreDemo() {
   return (
     <ThemeDemo
+      orb
       t={{
         name: 'Core',
         fontsHref: 'https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap',

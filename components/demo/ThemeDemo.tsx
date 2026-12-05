@@ -10,6 +10,7 @@ import UrgencySection from '@/components/UrgencySection'
 import IntegrationsSection from '@/components/IntegrationsSection'
 import FinalCTA from '@/components/FinalCTA'
 import Footer from '@/components/Footer'
+import CoreOrb from '@/components/demo/CoreOrb'
 
 export type Theme = {
   name: string
@@ -31,7 +32,7 @@ export type Theme = {
 // ("background-color: rgb(255, 255, 255)"); match both.
 const both = (a: string, b: string) => `.td [style*="${a}"], .td [style*="${b}"]`
 
-export default function ThemeDemo({ t }: { t: Theme }) {
+export default function ThemeDemo({ t, orb = false }: { t: Theme; orb?: boolean }) {
   const css = `
     .td { --color-bg: ${t.bg}; --color-text: ${t.text}; --color-surface: ${t.panel}; --color-muted: ${t.muted};
           --color-accent: ${t.accent}; --color-accent-on-dark: ${t.accentText}; --font-display: ${t.bodyFont};
@@ -51,11 +52,14 @@ export default function ThemeDemo({ t }: { t: Theme }) {
     ${both('rgba(36,138,61,0.06)', 'rgba(36, 138, 61, 0.06)')} { background: radial-gradient(ellipse, color-mix(in srgb, ${t.accent} 16%, transparent) 0%, transparent 70%) !important; }
     .td [style*="color:var(--color-accent)"]:not([style*="background-color:var(--color-accent)"]) { color: ${t.accentText} !important; }
     .td nav, .td header { background-color: color-mix(in srgb, ${t.bg} 88%, transparent) !important; }
+    .td-orb section[aria-label="Hero"] { background-color: transparent !important; }
+    @media (prefers-reduced-motion: reduce) { .core-orb { transition: none !important; } }
     .td ::selection { background: color-mix(in srgb, ${t.accent} 35%, transparent); }
   `
   return (
-    <main className="td">
+    <main className={orb ? 'td td-orb' : 'td'} style={orb ? { position: 'relative', isolation: 'isolate' } : undefined}>
       <link rel="stylesheet" href={t.fontsHref} />
+      {orb && <CoreOrb />}
       <Nav />
       <Hero />
       <UrgencySection />
