@@ -25,7 +25,7 @@ const stats: Stat[] = [
   {
     // "About one-third say AI saves their team 10 to 14 hours per week, and another third say it saves them over 15 hours."
     value: '2 in 3',
-    label: 'marketing teams say AI saves them 10 or more hours a week',
+    label: 'marketing teams say AI saves them 10 or more hours a week (about a third say 10 to 14, another third over 15)',
     sourceLabel: 'HubSpot, 2026 State of Marketing',
     sourceHref: 'https://blog.hubspot.com/marketing/hubspot-blog-marketing-industry-trends-report',
   },
@@ -178,33 +178,6 @@ export default function UrgencySection() {
           ))}
         </div>
 
-        {/* Lean-team callout — concrete, not abstract */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.25 }}
-          style={{
-            backgroundColor: 'rgba(36,138,61,0.06)',
-            border: '1px solid rgba(36,138,61,0.25)',
-            borderRadius: '16px',
-            padding: 'clamp(20px, 2.5vw, 28px) clamp(24px, 3vw, 36px)',
-            marginBottom: 'clamp(40px, 5vw, 56px)',
-            textAlign: 'center',
-          }}
-        >
-          <p style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: 'clamp(15px, 1.4vw, 17px)',
-            fontWeight: 500,
-            color: 'rgba(255,255,255,0.85)',
-            letterSpacing: '-0.01em',
-            lineHeight: 1.5,
-            margin: 0,
-          }}>
-            Midjourney does <strong style={{ color: 'var(--color-accent-on-dark)' }}>$500M+ ARR with ~40 people</strong>. Cursor crossed <strong style={{ color: 'var(--color-accent-on-dark)' }}>$500M ARR with under 50</strong>. The lean-team era isn&apos;t coming. It&apos;s here.
-          </p>
-        </motion.div>
 
         {/* CTA */}
         <motion.div

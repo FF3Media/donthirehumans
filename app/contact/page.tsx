@@ -4,62 +4,141 @@ import { useState, useEffect } from 'react'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import { getAgentBySlug } from '@/lib/agents'
+import { CALL_PROMISE } from '@/components/CallPromise'
 
-// BOOKING CALENDAR SLOT: paste Frank's Google Calendar appointment booking
-// page link here (Iris is sending it). Empty = the marked placeholder shows.
+// The free AI plan form (Frank, Dec 5, 2026: plan first, call second).
+// Spec: Frank Media/website/free-ai-plan.md
+//
+// DEMO ONLY: nothing is sent anywhere. Real sending waits for the plan engine
+// and a verified email sender (Resend). While DEMO_ONLY is true the form never
+// calls the server, and every screen says plainly that nothing was sent.
+const DEMO_ONLY = true
+
+// BOOKING CALENDAR SLOT: paste the Google Calendar appointment booking page
+// link here once Frank picks the Google account. Empty = marked placeholder.
 const BOOKING_URL = ''
 
-// Per-agent audit prefill copy. Add an entry as each agent's connector
-// stack goes live. Currently: Musa only.
-const AUDIT_PREFILL: Record<string, string> = {
-  'paid-search-agent': "I'd like Musa to review my paid ads as part of my free AI plan. Please connect to my Google Ads, GA4, and Meta Ads accounts.",
+// Per-agent prefill. Currently: Musa only (from the chat on his page).
+const AGENT_PREFILL: Record<string, string> = {
+  'paid-search-agent': 'Paid ads: I would like Musa to review my Google Ads, GA4 and Meta Ads accounts as part of my plan.',
+}
+
+type Step = 'store' | 'more' | 'done'
+
+const label: React.CSSProperties = {
+  display: 'block',
+  fontFamily: 'var(--font-display)',
+  fontWeight: 500,
+  fontSize: '14px',
+  color: 'var(--color-text)',
+  letterSpacing: '-0.01em',
+  marginBottom: '8px',
+}
+
+const field: React.CSSProperties = {
+  width: '100%',
+  fontFamily: 'var(--font-display)',
+  fontSize: '16px',
+  color: 'var(--color-text)',
+  backgroundColor: 'var(--color-surface)',
+  border: '1px solid rgba(0,0,0,0.12)',
+  borderRadius: '12px',
+  padding: '14px 16px',
+  letterSpacing: '-0.01em',
+  boxSizing: 'border-box',
+}
+
+const primaryButton: React.CSSProperties = {
+  marginTop: '8px',
+  fontFamily: 'var(--font-display)',
+  fontWeight: 600,
+  fontSize: '16px',
+  letterSpacing: '-0.01em',
+  color: '#fff',
+  backgroundColor: 'var(--color-accent)',
+  border: 'none',
+  padding: '16px 32px',
+  borderRadius: '980px',
+  cursor: 'pointer',
+  width: '100%',
+}
+
+const h1: React.CSSProperties = {
+  fontFamily: 'var(--font-display)',
+  fontWeight: 800,
+  fontSize: 'clamp(36px, 5vw, 56px)',
+  letterSpacing: '-0.04em',
+  lineHeight: 1.05,
+  color: 'var(--color-text)',
+  margin: '0 0 16px',
+}
+
+const lead: React.CSSProperties = {
+  fontFamily: 'var(--font-display)',
+  fontSize: 'clamp(16px, 1.5vw, 18px)',
+  color: 'var(--color-muted)',
+  lineHeight: 1.6,
+  letterSpacing: '-0.01em',
+  margin: 0,
+}
+
+function DemoNote({ children }: { children: React.ReactNode }) {
+  if (!DEMO_ONLY) return null
+  return (
+    <p
+      role="note"
+      style={{
+        fontFamily: 'var(--font-display)',
+        fontSize: '14px',
+        lineHeight: 1.5,
+        color: '#7A4A00',
+        backgroundColor: '#FFF4DB',
+        border: '1px solid #F2D38A',
+        borderRadius: '12px',
+        padding: '12px 14px',
+        margin: '0 0 24px',
+      }}
+    >
+      <strong>Demo only:</strong> {children}
+    </p>
+  )
 }
 
 export default function ContactPage() {
-  const [submitted, setSubmitted] = useState(false)
-  const [loading, setLoading] = useState(false)
-  const [error, setError] = useState(false)
-  const [form, setForm] = useState({ name: '', email: '', brand: '', revenue: '', message: '' })
-  const [auditAgent, setAuditAgent] = useState<{ name: string; role: string; color: string } | null>(null)
+  const [step, setStep] = useState<Step>('store')
+  const [form, setForm] = useState({
+    website: '', name: '', email: '',
+    platform: '', revenue: '', competitor: '', timeWaster: '',
+  })
+  const [agentNote, setAgentNote] = useState<{ name: string; role: string; color: string } | null>(null)
 
-  // Prefill from ?agent=<slug>&intent=audit (used by chat audit CTA).
-  // Read from window to avoid the useSearchParams Suspense requirement.
+  // Prefill from ?agent=<slug>&intent=audit (the chat button on Musa's page).
   useEffect(() => {
-    if (typeof window === 'undefined') return
     const params = new URLSearchParams(window.location.search)
     const slug = params.get('agent')
-    const intent = params.get('intent')
-    if (slug && intent === 'audit' && AUDIT_PREFILL[slug]) {
+    if (slug && params.get('intent') === 'audit' && AGENT_PREFILL[slug]) {
       const agent = getAgentBySlug(slug)
-      if (agent) setAuditAgent({ name: agent.name, role: agent.role, color: agent.color })
-      setForm((f) => f.message ? f : { ...f, message: AUDIT_PREFILL[slug] })
+      if (agent) setAgentNote({ name: agent.name, role: agent.role, color: agent.color })
+      setForm((f) => (f.timeWaster ? f : { ...f, timeWaster: AGENT_PREFILL[slug] }))
     }
   }, [])
+
+  // Move focus to the new screen's heading so keyboard and screen-reader users follow along.
+  useEffect(() => {
+    if (step === 'store') return
+    window.scrollTo(0, 0)
+    document.getElementById('step-heading')?.focus({ preventScroll: true })
+  }, [step])
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setForm({ ...form, [e.target.name]: e.target.value })
   }
 
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault()
-    setLoading(true)
-    setError(false)
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      })
-      if (res.ok) {
-        setSubmitted(true)
-      } else {
-        setError(true)
-      }
-    } catch {
-      setError(true)
-    } finally {
-      setLoading(false)
-    }
+  function finish(e?: React.FormEvent) {
+    e?.preventDefault()
+    // DEMO_ONLY: no request is made. When the plan engine is live, send `form`
+    // here and show the thank-you only after the server confirms.
+    setStep('done')
   }
 
   return (
@@ -75,282 +154,146 @@ export default function ContactPage() {
       }}>
         <div style={{ maxWidth: '560px', width: '100%' }}>
 
-          {!submitted ? (
+          {step === 'store' && (
             <>
-              {auditAgent && (
-                <div style={{
-                  display: 'flex', alignItems: 'center', gap: '12px',
-                  padding: '14px 16px', marginBottom: '24px',
-                  borderRadius: '14px',
-                  backgroundColor: `${auditAgent.color}10`,
-                  border: `1px solid ${auditAgent.color}40`,
-                }}>
-                  <span style={{
-                    width: '8px', height: '8px', borderRadius: '50%',
-                    backgroundColor: auditAgent.color, flexShrink: 0,
-                  }} />
-                  <span style={{
-                    fontFamily: 'var(--font-display)',
-                    fontSize: '13px',
-                    color: 'var(--color-text)',
-                    letterSpacing: '-0.01em',
-                  }}>
-                    <strong>{auditAgent.name}</strong> ({auditAgent.role}) will review your ad accounts for your free AI plan. Just fill in your details below.
-                  </span>
-                </div>
-              )}
-              <div style={{ marginBottom: 'clamp(32px, 4vw, 48px)' }}>
-                <h1 style={{
-                  fontFamily: 'var(--font-display)',
-                  fontWeight: 800,
-                  fontSize: 'clamp(36px, 5vw, 56px)',
-                  letterSpacing: '-0.04em',
-                  lineHeight: 1.05,
-                  color: 'var(--color-text)',
-                  marginBottom: '16px',
-                }}>
-                  Get your free AI plan.
-                </h1>
-                <p style={{
-                  fontFamily: 'var(--font-display)',
-                  fontWeight: 400,
-                  fontSize: 'clamp(15px, 1.5vw, 17px)',
-                  color: 'var(--color-muted)',
-                  lineHeight: 1.6,
-                  letterSpacing: '-0.01em',
-                }}>
-                  Pick a time for a 15-minute call. You leave with 3 places AI would save you time and money.
-                </p>
+              <div style={{ marginBottom: 'clamp(28px, 4vw, 40px)' }}>
+                <h1 style={h1}>Get your free AI plan.</h1>
+                <p style={lead}>{CALL_PROMISE}</p>
               </div>
 
-              {/* Booking calendar (Google Calendar appointment page) */}
-              <div id="book" style={{ marginBottom: 'clamp(40px, 5vw, 56px)' }}>
+              {agentNote && (
+                <div style={{
+                  display: 'flex', alignItems: 'center', gap: '12px',
+                  padding: '14px 16px', marginBottom: '24px', borderRadius: '14px',
+                  backgroundColor: `${agentNote.color}10`, border: `1px solid ${agentNote.color}40`,
+                  fontFamily: 'var(--font-display)', fontSize: '14px', color: 'var(--color-text)',
+                }}>
+                  <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: agentNote.color, flexShrink: 0 }} />
+                  <span><strong>{agentNote.name}</strong> ({agentNote.role}) will review your ad accounts as part of your plan.</span>
+                </div>
+              )}
+
+              <form
+                onSubmit={(e) => { e.preventDefault(); setStep('more') }}
+                style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}
+              >
+                <div>
+                  <label htmlFor="website" style={label}>Your store&apos;s website</label>
+                  <input id="website" name="website" type="text" inputMode="url" autoComplete="url"
+                    placeholder="yourstore.com" required value={form.website} onChange={handleChange} style={field} />
+                </div>
+                <div>
+                  <label htmlFor="name" style={label}>Your name</label>
+                  <input id="name" name="name" type="text" autoComplete="name"
+                    required value={form.name} onChange={handleChange} style={field} />
+                </div>
+                <div>
+                  <label htmlFor="email" style={label}>Email for your plan</label>
+                  <input id="email" name="email" type="email" autoComplete="email"
+                    placeholder="you@yourstore.com" required value={form.email} onChange={handleChange} style={field} />
+                </div>
+                <button type="submit" style={primaryButton}>Get my free AI plan</button>
+                <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
+                  No call needed. You can book one later if you want.
+                </p>
+              </form>
+            </>
+          )}
+
+          {step === 'more' && (
+            <>
+              <div style={{ marginBottom: 'clamp(28px, 4vw, 36px)' }}>
+                <p style={{ ...lead, fontSize: '14px', fontWeight: 600, color: 'var(--color-accent)', marginBottom: '12px' }}>
+                  Optional
+                </p>
+                <h1 id="step-heading" tabIndex={-1} style={{ ...h1, fontSize: 'clamp(30px, 4vw, 44px)', outline: 'none' }}>
+                  Want a sharper plan?
+                </h1>
+                <p style={lead}>Four quick answers make your plan more specific. Skip any of them.</p>
+              </div>
+
+              <form onSubmit={finish} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
+                <div>
+                  <label htmlFor="platform" style={label}>Store platform</label>
+                  <select id="platform" name="platform" value={form.platform} onChange={handleChange} style={{ ...field, appearance: 'none', cursor: 'pointer' }}>
+                    <option value="">Choose one</option>
+                    <option>Shopify</option>
+                    <option>WooCommerce</option>
+                    <option>Adobe Commerce (Magento)</option>
+                    <option>BigCommerce</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div>
+                  <label htmlFor="revenue" style={label}>Monthly revenue</label>
+                  <select id="revenue" name="revenue" value={form.revenue} onChange={handleChange} style={{ ...field, appearance: 'none', cursor: 'pointer' }}>
+                    <option value="">Choose a range</option>
+                    <option value="under-50k">Under $50k</option>
+                    <option value="50k-250k">$50k to $250k</option>
+                    <option value="250k-1m">$250k to $1M</option>
+                    <option value="1m+">Over $1M</option>
+                  </select>
+                </div>
+                <div>
+                  <label htmlFor="competitor" style={label}>Your main competitor</label>
+                  <input id="competitor" name="competitor" type="text" placeholder="theirstore.com"
+                    value={form.competitor} onChange={handleChange} style={field} />
+                </div>
+                <div>
+                  <label htmlFor="timeWaster" style={label}>Your biggest time-waster</label>
+                  <textarea id="timeWaster" name="timeWaster" rows={3}
+                    placeholder="For example: writing product descriptions, answering order emails"
+                    value={form.timeWaster} onChange={handleChange} style={{ ...field, resize: 'vertical' }} />
+                </div>
+                <button type="submit" style={primaryButton}>Finish</button>
+                <button type="button" onClick={() => finish()} style={{
+                  ...primaryButton, marginTop: 0, color: 'var(--color-text)',
+                  backgroundColor: 'transparent', border: '1.5px solid rgba(0,0,0,0.18)',
+                }}>
+                  Skip these
+                </button>
+              </form>
+            </>
+          )}
+
+          {step === 'done' && (
+            <>
+              <DemoNote>nothing was sent. Plans go out once the plan engine and email sender are ready.</DemoNote>
+              <div style={{ marginBottom: 'clamp(32px, 4vw, 44px)' }}>
+                <h1 id="step-heading" tabIndex={-1} style={{ ...h1, outline: 'none' }}>
+                  Your plan is on its way.
+                </h1>
+                <p style={lead}>It arrives within the hour{form.email ? ` at ${form.email}` : ''}.</p>
+              </div>
+
+              <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: 'clamp(28px, 4vw, 40px)' }}>
+                <h2 style={{
+                  fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '22px',
+                  letterSpacing: '-0.02em', color: 'var(--color-text)', margin: '0 0 8px',
+                }}>
+                  Want to walk through it?
+                </h2>
+                <p style={{ ...lead, fontSize: '16px', marginBottom: '20px' }}>
+                  Book a 15-minute call now. Optional.
+                </p>
                 {BOOKING_URL ? (
                   <iframe
                     src={BOOKING_URL}
-                    title="Book your 15-minute call for your free AI plan"
+                    title="Book a 15-minute call"
                     style={{ border: 0, width: '100%', height: '640px', borderRadius: '16px', backgroundColor: 'var(--color-surface)' }}
                   />
                 ) : (
-                  <div
-                    role="note"
-                    style={{
-                      border: '2px dashed rgba(26,122,53,0.45)',
-                      borderRadius: '16px',
-                      backgroundColor: 'rgba(26,122,53,0.04)',
-                      padding: '48px 24px',
-                      textAlign: 'center',
-                      fontFamily: 'var(--font-display)',
-                      color: 'var(--color-text)',
-                    }}
-                  >
+                  <div role="note" style={{
+                    border: '2px dashed rgba(26,122,53,0.45)', borderRadius: '16px',
+                    backgroundColor: 'rgba(26,122,53,0.04)', padding: '48px 24px', textAlign: 'center',
+                    fontFamily: 'var(--font-display)', color: 'var(--color-text)',
+                  }}>
                     <strong style={{ display: 'block', fontSize: '16px', marginBottom: '6px' }}>Placeholder: booking calendar goes here</strong>
-                    <span style={{ fontSize: '14px', color: 'var(--color-muted)' }}>Google Calendar appointment page, link to come. Not for launch.</span>
+                    <span style={{ fontSize: '14px', color: 'var(--color-muted)' }}>Google Calendar appointment page, once Frank picks the account. Not for launch.</span>
                   </div>
                 )}
               </div>
-
-              <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: 'clamp(28px, 4vw, 40px)', marginBottom: '20px' }}>
-                <h2 style={{
-                  fontFamily: 'var(--font-display)',
-                  fontWeight: 700,
-                  fontSize: '22px',
-                  letterSpacing: '-0.02em',
-                  color: 'var(--color-text)',
-                  margin: '0 0 8px',
-                }}>
-                  No time that works?
-                </h2>
-                <p style={{
-                  fontFamily: 'var(--font-display)',
-                  fontSize: '16px',
-                  color: 'var(--color-muted)',
-                  lineHeight: 1.6,
-                  margin: 0,
-                }}>
-                  Leave your details and we&apos;ll email you a link to book your 15-minute call.
-                </p>
-              </div>
-
-              <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-
-                {[
-                  { name: 'name', label: 'Your name', type: 'text', placeholder: 'Your name' },
-                  { name: 'email', label: 'Email address', type: 'email', placeholder: 'frank@yourbrand.com' },
-                  { name: 'brand', label: 'Brand name', type: 'text', placeholder: 'Your Brand' },
-                ].map(field => (
-                  <div key={field.name}>
-                    <label style={{
-                      display: 'block',
-                      fontFamily: 'var(--font-display)',
-                      fontWeight: 500,
-                      fontSize: '13px',
-                      color: 'var(--color-text)',
-                      letterSpacing: '-0.01em',
-                      marginBottom: '8px',
-                    }}>
-                      {field.label}
-                    </label>
-                    <input
-                      type={field.type}
-                      name={field.name}
-                      placeholder={field.placeholder}
-                      value={form[field.name as keyof typeof form]}
-                      onChange={handleChange}
-                      required
-                      style={{
-                        width: '100%',
-                        fontFamily: 'var(--font-display)',
-                        fontSize: '15px',
-                        color: 'var(--color-text)',
-                        backgroundColor: 'var(--color-surface)',
-                        border: '1px solid rgba(0,0,0,0.1)',
-                        borderRadius: '12px',
-                        padding: '14px 16px',
-                        outline: 'none',
-                        letterSpacing: '-0.01em',
-                        boxSizing: 'border-box',
-                      }}
-                    />
-                  </div>
-                ))}
-
-                <div>
-                  <label style={{
-                    display: 'block',
-                    fontFamily: 'var(--font-display)',
-                    fontWeight: 500,
-                    fontSize: '13px',
-                    color: 'var(--color-text)',
-                    letterSpacing: '-0.01em',
-                    marginBottom: '8px',
-                  }}>
-                    Annual revenue range
-                  </label>
-                  <select
-                    name="revenue"
-                    value={form.revenue}
-                    onChange={handleChange}
-                    required
-                    style={{
-                      width: '100%',
-                      fontFamily: 'var(--font-display)',
-                      fontSize: '15px',
-                      color: form.revenue ? 'var(--color-text)' : 'var(--color-muted)',
-                      backgroundColor: 'var(--color-surface)',
-                      border: '1px solid rgba(0,0,0,0.1)',
-                      borderRadius: '12px',
-                      padding: '14px 16px',
-                      outline: 'none',
-                      letterSpacing: '-0.01em',
-                      boxSizing: 'border-box',
-                      appearance: 'none',
-                      cursor: 'pointer',
-                    }}
-                  >
-                    <option value="" disabled>Select range</option>
-                    <option value="under-500k">Under $500k</option>
-                    <option value="500k-1m">$500k to $1M</option>
-                    <option value="1m-5m">$1M to $5M</option>
-                    <option value="5m-10m">$5M to $10M</option>
-                    <option value="10m+">$10M+</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label style={{
-                    display: 'block',
-                    fontFamily: 'var(--font-display)',
-                    fontWeight: 500,
-                    fontSize: '13px',
-                    color: 'var(--color-text)',
-                    letterSpacing: '-0.01em',
-                    marginBottom: '8px',
-                  }}>
-                    Anything else we should know? (optional)
-                  </label>
-                  <textarea
-                    name="message"
-                    placeholder="Current team size, biggest pain points, channels you want to improve..."
-                    value={form.message}
-                    onChange={handleChange}
-                    rows={4}
-                    style={{
-                      width: '100%',
-                      fontFamily: 'var(--font-display)',
-                      fontSize: '15px',
-                      color: 'var(--color-text)',
-                      backgroundColor: 'var(--color-surface)',
-                      border: '1px solid rgba(0,0,0,0.1)',
-                      borderRadius: '12px',
-                      padding: '14px 16px',
-                      outline: 'none',
-                      letterSpacing: '-0.01em',
-                      boxSizing: 'border-box',
-                      resize: 'vertical',
-                    }}
-                  />
-                </div>
-
-                {error && (
-                  <p style={{
-                    fontFamily: 'var(--font-display)',
-                    fontSize: '13px',
-                    color: 'rgba(200,50,50,0.9)',
-                    letterSpacing: '-0.01em',
-                  }}>
-                    Something went wrong. Please try again or email us at ff@ff3media.com
-                  </p>
-                )}
-                <button
-                  type="submit"
-                  disabled={loading}
-                  style={{
-                    marginTop: '8px',
-                    fontFamily: 'var(--font-display)',
-                    fontWeight: 600,
-                    fontSize: '16px',
-                    letterSpacing: '-0.01em',
-                    color: '#fff',
-                    backgroundColor: 'var(--color-accent)',
-                    border: 'none',
-                    padding: '16px 32px',
-                    borderRadius: '980px',
-                    cursor: loading ? 'not-allowed' : 'pointer',
-                    opacity: loading ? 0.6 : 1,
-                    width: '100%',
-                    transition: 'opacity 200ms',
-                  }}
-                >
-                  {loading ? 'Sending...' : 'Send my details'}
-                </button>
-
-              </form>
             </>
-          ) : (
-            <div style={{ textAlign: 'center', paddingTop: '48px' }}>
-              <div style={{ fontSize: '48px', marginBottom: '24px' }}>✓</div>
-              <h2 style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 800,
-                fontSize: 'clamp(28px, 4vw, 40px)',
-                letterSpacing: '-0.03em',
-                color: 'var(--color-text)',
-                marginBottom: '16px',
-              }}>
-                Thanks. Your details are in.
-              </h2>
-              <p style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 400,
-                fontSize: '17px',
-                color: 'var(--color-muted)',
-                lineHeight: 1.6,
-                letterSpacing: '-0.01em',
-              }}>
-                We&apos;ll email you a link to book your 15-minute call. You leave with 3 places AI would save you time and money.
-              </p>
-            </div>
           )}
 
         </div>

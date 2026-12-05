@@ -5,9 +5,9 @@ import { useState } from 'react'
 import CallPromise from '@/components/CallPromise'
 
 const callSteps = [
-  'We look at your marketing: email, search, AI search and ads',
-  'We show you 3 places AI would save you time and money, with specifics, not slides',
-  'You decide if you want to move forward. No pressure. No follow-up spam.',
+  'Our agents check your store: conversion, search, emails, ads and reviews',
+  'Within the hour you get a one-page plan: 3 places AI would save you time and money',
+  'Want to walk through it? Book a 15-minute call. No pressure, no follow-up spam.',
 ]
 
 export default function FinalCTA() {
@@ -63,10 +63,10 @@ export default function FinalCTA() {
             margin: 0,
           }}
         >
-          Here&apos;s exactly what happens on the call:
+          Here&apos;s exactly what you get:
         </p>
 
-        {/* What happens on the call */}
+        {/* What you get */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%', maxWidth: '520px', textAlign: 'left' }}>
           {callSteps.map((item, i) => (
             <motion.div
