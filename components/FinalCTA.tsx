@@ -41,17 +41,17 @@ export default function FinalCTA() {
           style={{
             fontFamily: 'var(--font-display)',
             fontWeight: 700,
-            fontSize: 'clamp(48px, 8vw, 112px)',
-            letterSpacing: '-0.03em',
+            fontSize: 'clamp(40px, 6vw, 84px)',
+            letterSpacing: '-0.035em',
             color: 'var(--color-text)',
-            lineHeight: 1.0,
+            lineHeight: 1.02,
             margin: 0,
+            maxWidth: '960px',
             textWrap: 'balance',
           }}
         >
-          READY TO FIRE
-          <br />
-          YOUR AGENCY?
+          {/* PLACEHOLDER headline (Frank, Dec 5); final wording after Paige's messaging pick */}
+          See what an AI team would do in your business.
         </h2>
 
         <p
