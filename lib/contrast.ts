@@ -25,12 +25,12 @@ export function onDark(hex: string, bg = '#0B1220', target = 5.2): string {
 }
 
 /** A brand color as text on a badge tinted with that same color (`${color}18` over the card): measured against the tint. */
-export function onTint(hex: string, alphaHex = '18', base = '#0B1220'): string {
+export function onTint(hex: string, alphaHex = '18', base = '#141B29'): string { // base: the card (#0B1220 plus 4% white), per Cora
   if (!/^#[0-9a-fA-F]{6}$/.test(hex)) return hex
   const a = parseInt(alphaHex, 16) / 255
   const ch = (h: string, i: number) => parseInt(h.slice(1 + i, 3 + i), 16)
   const bg = '#' + [0, 2, 4].map((i) => Math.round(ch(base, i) * (1 - a) + ch(hex, i) * a).toString(16).padStart(2, '0')).join('')
-  return onDark(hex, bg, 4.9)
+  return onDark(hex, bg, 5)
 }
 
 /** Text color for a button filled with a brand color: dark ink on light colors, white on dark ones. */
