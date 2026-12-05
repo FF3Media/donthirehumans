@@ -28,8 +28,9 @@ export default function PrivacyPage() {
         <li>If you choose to answer: your store platform, a competitor you watch, and the task that wastes the most of your time.</li>
       </ul>
       <p>
-        When you chat with one of our agents on the site, we keep the messages you type, together with a random ID stored
-        in your browser so the agent can pick up the conversation where you left off. Please don&apos;t put sensitive
+        When you chat with one of our agents on the site, we keep the messages you type and the details our AI notes
+        from them, such as your name, email, platforms and ad spend. We also keep a random ID stored in your browser so
+        the agent can pick up the conversation where you left off. Please don&apos;t put sensitive
         personal information in the chat.
       </p>
       <p>
@@ -58,7 +59,7 @@ export default function PrivacyPage() {
       <ul>
         <li><strong>Vercel</strong> hosts the website and stores form and chat data.</li>
         <li><strong>Resend</strong> sends our emails, including your plan.</li>
-        <li><strong>Anthropic</strong> provides the AI that writes the chat agents&apos; replies.</li>
+        <li><strong>Anthropic</strong> provides the AI that writes the chat agents&apos; replies and summarizes chats for us.</li>
         <li><strong>Google</strong> runs our booking calendar, if you book a call.</li>
       </ul>
       <p>
