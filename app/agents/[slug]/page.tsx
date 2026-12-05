@@ -223,7 +223,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   Hire {agent.name} →
                 </Link>
                 <Link
-                  href="#chat"
+                  href="/contact"
                   style={{
                     fontFamily: 'var(--font-display)',
                     fontWeight: 500,
@@ -236,7 +236,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                     textDecoration: 'none',
                   }}
                 >
-                  Book audit
+                  Get my free AI plan
                 </Link>
               </div>
             </div>
@@ -818,7 +818,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
               Get your free AI plan and we&apos;ll show you exactly what {agent.name} can do for your business before you commit to anything.
             </p>
             <Link
-              href="#chat"
+              href="/contact"
               style={{
                 display: 'inline-block',
                 fontFamily: 'var(--font-display)',
@@ -832,7 +832,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 textDecoration: 'none',
               }}
             >
-              Book audit →
+              Get my free AI plan
             </Link>
           </div>
         </section>

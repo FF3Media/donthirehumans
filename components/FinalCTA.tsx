@@ -4,10 +4,9 @@ import { motion } from 'framer-motion'
 import { useState } from 'react'
 import CallPromise from '@/components/CallPromise'
 
-const auditItems = [
-  'We review your current email flows and identify revenue gaps',
-  'We check your SEO and AI search (GEO) visibility vs. competitors',
-  'We show you exactly what an agent would do, with specifics, not slides',
+const callSteps = [
+  'We look at your marketing: email, search, AI search and ads',
+  'We show you 3 places AI would save you time and money, with specifics, not slides',
   'You decide if you want to move forward. No pressure. No follow-up spam.',
 ]
 
@@ -64,12 +63,12 @@ export default function FinalCTA() {
             margin: 0,
           }}
         >
-          Pick a time for a free 15-minute call. Here&apos;s exactly what happens on it:
+          Here&apos;s exactly what happens on the call:
         </p>
 
         {/* What happens on the call */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%', maxWidth: '520px', textAlign: 'left' }}>
-          {auditItems.map((item, i) => (
+          {callSteps.map((item, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, x: -16 }}
