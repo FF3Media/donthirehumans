@@ -95,7 +95,7 @@ export default function IndustriesSection() {
             color: 'var(--color-text)',
           }}>
             {current.heading}{' '}
-            <span style={{ color: 'var(--color-accent)' }}>{current.headingAccent}</span>
+            <span style={{ color: 'var(--color-accent-on-dark)' }}>{current.headingAccent}</span>
           </h2>
         </div>
 
@@ -110,10 +110,10 @@ export default function IndustriesSection() {
               flexWrap: 'nowrap',
               overflowX: 'auto',
               maxWidth: '100%',
-              backgroundColor: 'rgba(0,0,0,0.04)',
+              backgroundColor: 'rgba(255,255,255,0.06)',
               borderRadius: '14px',
               padding: '5px',
-              border: '1px solid rgba(0,0,0,0.08)',
+              border: '1px solid rgba(255,255,255,0.11)',
               WebkitOverflowScrolling: 'touch',
               scrollbarWidth: 'none',
             }}
@@ -189,7 +189,7 @@ export default function IndustriesSection() {
                   style={{
                     backgroundColor: 'var(--color-surface)',
                     borderRadius: '24px',
-                    border: '1px solid rgba(0,0,0,0.06)',
+                    border: '1px solid rgba(255,255,255,0.08)',
                     padding: 'clamp(24px, 3vw, 36px)',
                     display: 'flex',
                     flexDirection: 'column',
@@ -202,7 +202,7 @@ export default function IndustriesSection() {
                     height: 'clamp(100px, 12vw, 128px)',
                     borderRadius: '20px',
                     overflow: 'hidden',
-                    backgroundColor: '#E8E8ED',
+                    backgroundColor: 'var(--color-dim)',
                     marginBottom: '20px',
                     flexShrink: 0,
                   }}>
@@ -230,11 +230,11 @@ export default function IndustriesSection() {
                     display: 'inline-block',
                     padding: '4px 12px',
                     borderRadius: '980px',
-                    backgroundColor: 'rgba(26,122,53,0.08)',
+                    backgroundColor: 'rgba(43,140,255,0.08)',
                     fontFamily: 'var(--font-display)',
                     fontSize: '13px',
                     fontWeight: 500,
-                    color: 'var(--color-accent)',
+                    color: 'var(--color-accent-on-dark)',
                     marginBottom: '14px',
                   }}>
                     {agent.role}

@@ -36,7 +36,7 @@ export default function ProblemSection() {
       style={{
         backgroundColor: 'var(--color-bg)',
         padding: 'clamp(80px, 10vw, 120px) clamp(24px, 5vw, 80px)',
-        borderTop: '1px solid #222222',
+        borderTop: '1px solid var(--color-line)',
       }}
     >
       <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
@@ -51,7 +51,7 @@ export default function ProblemSection() {
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '20px' }}>
             <div style={{ width: '24px', height: '1px', backgroundColor: 'var(--color-accent)' }} />
-            <span style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-accent)', letterSpacing: '0.15em', textTransform: 'uppercase' }}>
+            <span style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-accent-on-dark)', letterSpacing: '0.15em', textTransform: 'uppercase' }}>
               The Threat Is Already Here
             </span>
           </div>
@@ -68,7 +68,7 @@ export default function ProblemSection() {
             }}
           >
             AI Is Making Your Competitors<br />
-            <span style={{ color: 'var(--color-accent)' }}>Lethally Lean.</span>
+            <span style={{ color: 'var(--color-accent-on-dark)' }}>Lethally Lean.</span>
           </h2>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '14px', color: 'var(--color-muted)', lineHeight: 1.75, maxWidth: '580px' }}>
             Business is changing faster than any point in history. The brands that adopt AI employees now will dominate their categories. The ones that don&apos;t will be priced out.
@@ -88,10 +88,10 @@ export default function ProblemSection() {
                 padding: 'clamp(24px, 3.5vw, 40px)',
                 borderRadius: '16px',
                 backgroundColor: 'var(--color-surface)',
-                border: '1px solid rgba(0,0,0,0.08)',
+                border: '1px solid rgba(255,255,255,0.11)',
               }}
             >
-              <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'clamp(48px, 5.5vw, 72px)', color: 'var(--color-accent)', lineHeight: 1, letterSpacing: '-0.03em', marginBottom: '12px' }}>
+              <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'clamp(48px, 5.5vw, 72px)', color: 'var(--color-accent-on-dark)', lineHeight: 1, letterSpacing: '-0.03em', marginBottom: '12px' }}>
                 {t.stat}
               </div>
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-text)', lineHeight: 1.65, marginBottom: '10px' }}>
@@ -128,7 +128,7 @@ export default function ProblemSection() {
               marginBottom: '0',
             }}>
               While you&apos;re managing a team,<br />
-              <span style={{ color: 'var(--color-accent)' }}>they&apos;re running agents.</span>
+              <span style={{ color: 'var(--color-accent-on-dark)' }}>they&apos;re running agents.</span>
             </h3>
           </motion.div>
 
@@ -143,7 +143,7 @@ export default function ProblemSection() {
                 transition={{ duration: 0.5, delay: i * 0.1 }}
                 style={{ display: 'flex', gap: '14px', alignItems: 'flex-start' }}
               >
-                <span style={{ color: 'var(--color-accent)', fontFamily: 'var(--font-display)', fontSize: '12px', flexShrink: 0, marginTop: '3px' }}>→</span>
+                <span style={{ color: 'var(--color-accent-on-dark)', fontFamily: 'var(--font-display)', fontSize: '12px', flexShrink: 0, marginTop: '3px' }}>→</span>
                 <p style={{ fontFamily: 'var(--font-display)', fontSize: '13px', color: 'var(--color-text)', lineHeight: 1.7, margin: 0 }}>
                   {text}
                 </p>
@@ -157,7 +157,7 @@ export default function ProblemSection() {
               transition={{ duration: 0.5, delay: 0.45 }}
               style={{ marginTop: '12px', padding: '16px 20px', backgroundColor: 'var(--color-surface)', border: '1px solid var(--color-accent)', borderRadius: '2px' }}
             >
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-accent)', lineHeight: 1.65, margin: 0, letterSpacing: '0.04em' }}>
+              <p style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-accent-on-dark)', lineHeight: 1.65, margin: 0, letterSpacing: '0.04em' }}>
                 The question isn&apos;t whether AI will change your industry.<br />
                 <strong>It already has. The only question is which side you&apos;re on.</strong>
               </p>

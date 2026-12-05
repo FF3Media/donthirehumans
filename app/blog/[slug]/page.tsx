@@ -56,10 +56,10 @@ export default function PostPage({ params }: { params: { slug: string } }) {
               fontFamily: 'var(--font-display)',
               fontWeight: 600,
               fontSize: '11px',
-              color: 'var(--color-accent)',
+              color: 'var(--color-accent-on-dark)',
               letterSpacing: '0.08em',
               textTransform: 'uppercase',
-              backgroundColor: 'rgba(36,138,61,0.1)',
+              backgroundColor: 'rgba(43,140,255,0.1)',
               padding: '4px 10px',
               borderRadius: '980px',
             }}>
@@ -84,7 +84,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
           </h1>
 
           {/* Divider */}
-          <div style={{ height: '1px', backgroundColor: 'rgba(0,0,0,0.08)', marginBottom: 'clamp(32px, 4vw, 48px)' }} />
+          <div style={{ height: '1px', backgroundColor: 'rgba(255,255,255,0.11)', marginBottom: 'clamp(32px, 4vw, 48px)' }} />
 
           {/* Body */}
           <div
@@ -105,7 +105,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
             padding: 'clamp(28px, 4vw, 40px)',
             backgroundColor: 'var(--color-surface)',
             borderRadius: '20px',
-            border: '1px solid rgba(0,0,0,0.07)',
+            border: '1px solid rgba(255,255,255,0.1)',
             textAlign: 'center',
           }}>
             <p style={{
@@ -168,7 +168,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
                       padding: '20px 24px',
                       backgroundColor: 'var(--color-surface)',
                       borderRadius: '14px',
-                      border: '1px solid rgba(0,0,0,0.07)',
+                      border: '1px solid rgba(255,255,255,0.1)',
                       display: 'flex',
                       justifyContent: 'space-between',
                       alignItems: 'center',
@@ -190,7 +190,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
                           {r.date} · {r.readTime}
                         </p>
                       </div>
-                      <span style={{ color: 'var(--color-accent)', fontSize: '18px', flexShrink: 0 }}>→</span>
+                      <span style={{ color: 'var(--color-accent-on-dark)', fontSize: '18px', flexShrink: 0 }}>→</span>
                     </div>
                   </Link>
                 ))}

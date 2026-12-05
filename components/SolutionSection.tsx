@@ -30,7 +30,7 @@ function AgentCard({
       whileHover={{ borderColor: 'var(--color-accent)' } as never}
       style={{
         backgroundColor: 'var(--color-surface)',
-        border: '1px solid #222222',
+        border: '1px solid var(--color-line)',
         padding: 'clamp(28px, 4vw, 40px)',
         borderRadius: '2px',
         transition: 'border-color 300ms',
@@ -43,7 +43,7 @@ function AgentCard({
     >
       {/* Top row */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '20px' }}>
-        <span style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-accent)', letterSpacing: '0.1em' }}>
+        <span style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-accent-on-dark)', letterSpacing: '0.1em' }}>
           {number}
         </span>
         <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
@@ -58,7 +58,7 @@ function AgentCard({
           fontFamily: 'var(--font-display)',
           fontSize: '9px',
           letterSpacing: '0.12em',
-          color: '#000',
+          color: '#fff',
           backgroundColor: 'var(--color-accent)',
           padding: '3px 8px',
           textTransform: 'uppercase',
@@ -94,14 +94,14 @@ function AgentCard({
           marginBottom: '32px',
           borderRadius: '2px',
         }}>
-          <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-accent)', lineHeight: 1.65, margin: 0 }}>
+          <p style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-accent-on-dark)', lineHeight: 1.65, margin: 0 }}>
             <strong>What is GEO?</strong> Generative Engine Optimization — getting your brand cited when buyers search inside ChatGPT, Perplexity, and Google AI Overviews. The new search. Most brands aren&apos;t in it yet.
           </p>
         </div>
       )}
 
       {/* Stat */}
-      <div style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(64px, 8vw, 96px)', color: 'var(--color-accent)', lineHeight: 1, letterSpacing: '0.02em' }}>
+      <div style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(64px, 8vw, 96px)', color: 'var(--color-accent-on-dark)', lineHeight: 1, letterSpacing: '0.02em' }}>
         {stat}
       </div>
       <div style={{ fontFamily: 'var(--font-display)', fontSize: '11px', color: 'var(--color-muted)', lineHeight: 1.6, marginTop: '8px', maxWidth: '260px' }}>
@@ -119,7 +119,7 @@ export default function SolutionSection() {
       style={{
         backgroundColor: 'var(--color-bg)',
         padding: 'clamp(80px, 10vw, 120px) clamp(24px, 5vw, 80px)',
-        borderTop: '1px solid #222222',
+        borderTop: '1px solid var(--color-line)',
       }}
     >
       <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
@@ -148,7 +148,7 @@ export default function SolutionSection() {
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '13px', color: 'var(--color-muted)', lineHeight: 1.7, marginBottom: '8px' }}>
             Two AI employees. Fully managed. Results in 30 days.
           </p>
-          <p style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-accent)', letterSpacing: '0.08em' }}>
+          <p style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-accent-on-dark)', letterSpacing: '0.08em' }}>
             We handle everything. You approve nothing.
           </p>
         </motion.div>

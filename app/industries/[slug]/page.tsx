@@ -90,7 +90,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Nav dark />
-      <main style={{ backgroundColor: '#0A0A0A', minHeight: '100vh' }}>
+      <main style={{ backgroundColor: 'var(--color-band)', minHeight: '100vh' }}>
 
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" style={{
@@ -380,7 +380,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
                   <div style={{
                     width: '52px', height: '52px',
                     borderRadius: '12px', overflow: 'hidden',
-                    backgroundColor: '#E8E8ED', flexShrink: 0,
+                    backgroundColor: 'var(--color-dim)', flexShrink: 0,
                   }}>
                     <Image src={a.avatar} alt={a.name} width={52} height={52}
                       style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }} />

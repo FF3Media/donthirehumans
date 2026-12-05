@@ -35,7 +35,7 @@ export const industries: Industry[] = [
     h1: 'Marketing for Ecommerce & DTC Brands',
     tagline: 'A full marketing team for your Shopify store, without the agency invoice.',
     description: 'Frank Media runs the full marketing operation for ecommerce and DTC brands on Shopify and WooCommerce. SEO, email, paid search, social, content, SMS, reputation, customer service, and CRO. Nine AI employees working as one team, fully managed.',
-    color: '#248A3D',
+    color: '#2B8CFF',
     updated: '2026-04-23',
     tldr: [
       'Built for Shopify and WooCommerce DTC brands',

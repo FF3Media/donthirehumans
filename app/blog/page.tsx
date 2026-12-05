@@ -29,7 +29,7 @@ export default function BlogPage() {
               fontFamily: 'var(--font-display)',
               fontWeight: 500,
               fontSize: '12px',
-              color: 'var(--color-accent)',
+              color: 'var(--color-accent-on-dark)',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
               marginBottom: '16px',
@@ -68,7 +68,7 @@ export default function BlogPage() {
               backgroundColor: 'var(--color-surface)',
               borderRadius: '20px',
               padding: 'clamp(32px, 5vw, 56px)',
-              border: '1px solid rgba(0,0,0,0.07)',
+              border: '1px solid rgba(255,255,255,0.1)',
               transition: 'border-color 200ms',
               cursor: 'pointer',
             }}>
@@ -77,10 +77,10 @@ export default function BlogPage() {
                   fontFamily: 'var(--font-display)',
                   fontWeight: 600,
                   fontSize: '11px',
-                  color: 'var(--color-accent)',
+                  color: 'var(--color-accent-on-dark)',
                   letterSpacing: '0.08em',
                   textTransform: 'uppercase',
-                  backgroundColor: 'rgba(36,138,61,0.1)',
+                  backgroundColor: 'rgba(43,140,255,0.1)',
                   padding: '4px 10px',
                   borderRadius: '980px',
                 }}>
@@ -120,7 +120,7 @@ export default function BlogPage() {
                 fontFamily: 'var(--font-display)',
                 fontWeight: 600,
                 fontSize: '14px',
-                color: 'var(--color-accent)',
+                color: 'var(--color-accent-on-dark)',
                 letterSpacing: '-0.01em',
               }}>
                 Read article →
@@ -144,7 +144,7 @@ export default function BlogPage() {
                   backgroundColor: 'var(--color-surface)',
                   borderRadius: '16px',
                   padding: 'clamp(24px, 3vw, 32px)',
-                  border: '1px solid rgba(0,0,0,0.07)',
+                  border: '1px solid rgba(255,255,255,0.1)',
                   height: '100%',
                   display: 'flex',
                   flexDirection: 'column',
@@ -156,10 +156,10 @@ export default function BlogPage() {
                       fontFamily: 'var(--font-display)',
                       fontWeight: 600,
                       fontSize: '10px',
-                      color: 'var(--color-accent)',
+                      color: 'var(--color-accent-on-dark)',
                       letterSpacing: '0.08em',
                       textTransform: 'uppercase',
-                      backgroundColor: 'rgba(36,138,61,0.1)',
+                      backgroundColor: 'rgba(43,140,255,0.1)',
                       padding: '3px 9px',
                       borderRadius: '980px',
                     }}>
@@ -199,7 +199,7 @@ export default function BlogPage() {
                       fontFamily: 'var(--font-display)',
                       fontWeight: 600,
                       fontSize: '13px',
-                      color: 'var(--color-accent)',
+                      color: 'var(--color-accent-on-dark)',
                     }}>
                       →
                     </span>

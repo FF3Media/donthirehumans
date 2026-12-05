@@ -61,7 +61,7 @@ export default function Hero() {
         transform: 'translate(-50%, -50%)',
         width: 'min(700px, 100vw)',
         height: '700px',
-        background: 'radial-gradient(circle, rgba(36,138,61,0.06) 0%, transparent 70%)',
+        background: 'radial-gradient(circle, rgba(43,140,255,0.06) 0%, transparent 70%)',
         pointerEvents: 'none',
       }} />
 
@@ -191,7 +191,7 @@ export default function Hero() {
                   overflow: 'hidden',
                   border: '2.5px solid var(--color-bg)',
                   boxShadow: on ? '0 0 0 2.5px var(--color-accent)' : 'none',
-                  backgroundColor: '#E8E8ED',
+                  backgroundColor: 'var(--color-dim)',
                   marginLeft: i === 0 ? 0 : '-12px',
                   position: 'relative',
                   zIndex: on ? 99 : agents.length - i,
@@ -238,8 +238,8 @@ export default function Hero() {
                 gap: '10px',
                 padding: '10px 16px',
                 borderRadius: '14px',
-                backgroundColor: '#FFFFFF',
-                border: '1px solid rgba(0,0,0,0.08)',
+                backgroundColor: 'var(--color-surface)',
+                border: '1px solid rgba(255,255,255,0.11)',
                 boxShadow: '0 6px 20px rgba(0,0,0,0.06)',
                 textAlign: 'left',
               }}

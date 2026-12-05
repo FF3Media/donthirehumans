@@ -53,7 +53,7 @@ export default function UrgencySection() {
     <section
       aria-label="Urgency"
       style={{
-        backgroundColor: '#0A0A0A',
+        backgroundColor: 'var(--color-band)',
         padding: 'clamp(72px, 8vw, 96px) clamp(24px, 5vw, 80px)',
         position: 'relative',
         overflow: 'hidden',
@@ -67,7 +67,7 @@ export default function UrgencySection() {
         transform: 'translate(-50%, -50%)',
         width: 'min(700px, 100vw)',
         height: '400px',
-        background: 'radial-gradient(ellipse, rgba(36,138,61,0.12) 0%, transparent 70%)',
+        background: 'radial-gradient(ellipse, rgba(43,140,255,0.12) 0%, transparent 70%)',
         pointerEvents: 'none',
       }} />
 

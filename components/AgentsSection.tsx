@@ -113,7 +113,7 @@ export default function AgentsSection() {
             }}
           >
             Meet the{' '}
-            <span style={{ color: 'var(--color-accent)' }}>team.</span>
+            <span style={{ color: 'var(--color-accent-on-dark)' }}>team.</span>
           </h2>
           <p style={{
             fontFamily: 'var(--font-display)',
@@ -161,7 +161,7 @@ export default function AgentsSection() {
                 aspectRatio: '1 / 1',
                 borderRadius: 'clamp(18px, 2vw, 28px)',
                 overflow: 'hidden',
-                backgroundColor: '#E8E8ED',
+                backgroundColor: 'var(--color-dim)',
                 marginBottom: 'clamp(14px, 2vw, 24px)',
                 flexShrink: 0,
               }}>
@@ -192,12 +192,12 @@ export default function AgentsSection() {
                 display: 'inline-block',
                 padding: '4px 12px',
                 borderRadius: '12px',
-                backgroundColor: 'rgba(26,122,53,0.08)',
+                backgroundColor: 'rgba(43,140,255,0.08)',
                 fontFamily: 'var(--font-display)',
                 fontSize: '13px',
                 fontWeight: 500,
                 lineHeight: 1.35,
-                color: 'var(--color-accent)',
+                color: 'var(--color-accent-on-dark)',
                 marginBottom: '12px',
                 alignSelf: 'start',
                 maxWidth: '100%',

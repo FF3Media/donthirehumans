@@ -54,7 +54,7 @@ export default function IntegrationsSection() {
     <section
       aria-label="Integrations"
       style={{
-        backgroundColor: '#0A0A0A',
+        backgroundColor: 'var(--color-band)',
         padding: 'clamp(72px, 8vw, 96px) clamp(24px, 5vw, 80px)',
         position: 'relative',
         overflow: 'hidden',

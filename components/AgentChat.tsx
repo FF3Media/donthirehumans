@@ -275,7 +275,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
               height: '36px',
               borderRadius: '50%',
               overflow: 'hidden',
-              backgroundColor: '#E8E8ED',
+              backgroundColor: 'var(--color-dim)',
               flexShrink: 0,
               border: '2px solid rgba(255,255,255,0.4)',
             }}>
@@ -343,14 +343,14 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                 gap: '12px',
                 padding: '16px 20px',
                 borderBottom: '1px solid rgba(255,255,255,0.08)',
-                backgroundColor: '#0A0A0A',
+                backgroundColor: 'var(--color-band)',
               }}>
                 <div style={{
                   width: '40px',
                   height: '40px',
                   borderRadius: '12px',
                   overflow: 'hidden',
-                  backgroundColor: '#E8E8ED',
+                  backgroundColor: 'var(--color-dim)',
                   flexShrink: 0,
                   border: `2px solid ${color}40`,
                 }}>
@@ -527,7 +527,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
               <div style={{
                 padding: '12px 16px 16px',
                 borderTop: '1px solid rgba(255,255,255,0.08)',
-                backgroundColor: '#0A0A0A',
+                backgroundColor: 'var(--color-band)',
               }}>
                 <div style={{
                   display: 'flex',

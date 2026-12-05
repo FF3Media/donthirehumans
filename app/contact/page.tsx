@@ -255,7 +255,7 @@ export default function ContactPage() {
           {step === 'more' && (
             <>
               <div style={{ marginBottom: 'clamp(28px, 4vw, 36px)' }}>
-                <p style={{ ...lead, fontSize: '14px', fontWeight: 600, color: 'var(--color-accent)', marginBottom: '12px' }}>
+                <p style={{ ...lead, fontSize: '14px', fontWeight: 600, color: 'var(--color-accent-on-dark)', marginBottom: '12px' }}>
                   Optional
                 </p>
                 <h1 id="step-heading" tabIndex={-1} style={{ ...h1, fontSize: 'clamp(30px, 4vw, 44px)', outline: 'none' }}>
@@ -309,7 +309,7 @@ export default function ContactPage() {
               </div>
 
               {fullPlan && (
-              <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: 'clamp(28px, 4vw, 40px)' }}>
+              <div style={{ borderTop: '1px solid rgba(255,255,255,0.14)', paddingTop: 'clamp(28px, 4vw, 40px)' }}>
                 <h2 style={{
                   fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '22px',
                   letterSpacing: '-0.02em', color: 'var(--color-text)', margin: '0 0 8px',
@@ -327,8 +327,8 @@ export default function ContactPage() {
                   />
                 ) : (
                   <div role="note" style={{
-                    border: '2px dashed rgba(26,122,53,0.45)', borderRadius: '16px',
-                    backgroundColor: 'rgba(26,122,53,0.04)', padding: '48px 24px', textAlign: 'center',
+                    border: '2px dashed rgba(43,140,255,0.45)', borderRadius: '16px',
+                    backgroundColor: 'rgba(43,140,255,0.04)', padding: '48px 24px', textAlign: 'center',
                     fontFamily: 'var(--font-display)', color: 'var(--color-text)',
                   }}>
                     <strong style={{ display: 'block', fontSize: '16px', marginBottom: '6px' }}>Placeholder: booking calendar goes here</strong>

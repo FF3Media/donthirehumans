@@ -112,7 +112,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <Nav dark />
-      <main style={{ backgroundColor: '#0A0A0A', minHeight: '100vh' }}>
+      <main style={{ backgroundColor: 'var(--color-band)', minHeight: '100vh' }}>
 
         {/* Visible breadcrumb (matches BreadcrumbList schema) */}
         <nav aria-label="Breadcrumb" style={{
@@ -239,7 +239,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                 height: 'clamp(160px, 20vw, 220px)',
                 borderRadius: '32px',
                 overflow: 'hidden',
-                backgroundColor: '#E8E8ED',
+                backgroundColor: 'var(--color-dim)',
                 border: `2px solid ${agent.color}30`,
               }}>
                 <Image
@@ -876,7 +876,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                     height: '44px',
                     borderRadius: '10px',
                     overflow: 'hidden',
-                    backgroundColor: '#E8E8ED',
+                    backgroundColor: 'var(--color-dim)',
                     flexShrink: 0,
                   }}>
                     <Image

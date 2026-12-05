@@ -18,7 +18,7 @@ const agents = [
 
 export default function PasswordPage() {
   return (
-    <Suspense fallback={<main style={{ minHeight: '100vh', backgroundColor: '#FFFFFF' }} />}>
+    <Suspense fallback={<main style={{ minHeight: '100vh', backgroundColor: 'var(--color-surface)' }} />}>
       <PasswordForm />
     </Suspense>
   )
@@ -55,7 +55,7 @@ function PasswordForm() {
   return (
     <main style={{
       minHeight: '100vh',
-      backgroundColor: '#FFFFFF',
+      backgroundColor: 'var(--color-surface)',
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'center',
@@ -71,7 +71,7 @@ function PasswordForm() {
           fontWeight: 700,
           fontSize: '20px',
           letterSpacing: '-0.02em',
-          color: '#0A0A0A',
+          color: 'var(--color-band)',
           marginBottom: '40px',
         }}>
           Frank Media
@@ -94,7 +94,7 @@ function PasswordForm() {
                 borderRadius: '50%',
                 overflow: 'hidden',
                 border: '2.5px solid #FFFFFF',
-                backgroundColor: '#E8E8ED',
+                backgroundColor: 'var(--color-dim)',
                 marginLeft: i === 0 ? 0 : '-14px',
                 position: 'relative',
                 zIndex: agents.length - i,
@@ -132,9 +132,9 @@ function PasswordForm() {
             style={{
               fontFamily: 'var(--font-display, system-ui, -apple-system, sans-serif)',
               fontSize: '15px',
-              color: '#0A0A0A',
-              backgroundColor: '#F5F5F7',
-              border: error ? '1.5px solid rgba(220,40,40,0.6)' : '1.5px solid rgba(0,0,0,0.08)',
+              color: 'var(--color-band)',
+              backgroundColor: 'var(--color-surface)',
+              border: error ? '1.5px solid rgba(220,40,40,0.6)' : '1.5px solid rgba(255,255,255,0.11)',
               borderRadius: '12px',
               padding: '14px 16px',
               outline: 'none',
@@ -163,7 +163,7 @@ function PasswordForm() {
               fontWeight: 600,
               fontSize: '15px',
               color: '#fff',
-              backgroundColor: '#1A7A35',
+              backgroundColor: 'var(--color-accent)',
               border: 'none',
               borderRadius: '980px',
               padding: '14px',

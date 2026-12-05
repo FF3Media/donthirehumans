@@ -63,10 +63,10 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
         transition={{ duration: 0.3, ease: 'easeOut' }}
         className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
         style={{
-          backgroundColor: scrolled || menuOpen ? 'rgba(255,255,255,0.95)' : 'transparent',
+          backgroundColor: scrolled || menuOpen ? 'rgba(5,8,15,0.92)' : 'transparent',
           backdropFilter: scrolled || menuOpen ? 'saturate(180%) blur(20px)' : 'none',
           WebkitBackdropFilter: scrolled || menuOpen ? 'saturate(180%) blur(20px)' : 'none',
-          borderBottom: scrolled || menuOpen ? '1px solid rgba(0,0,0,0.08)' : '1px solid transparent',
+          borderBottom: scrolled || menuOpen ? '1px solid rgba(255,255,255,0.11)' : '1px solid transparent',
         }}
       >
         <div style={{
@@ -133,8 +133,8 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                       top: 'calc(100% + 12px)',
                       left: '50%',
                       transform: 'translateX(-50%)',
-                      backgroundColor: '#fff',
-                      border: '1px solid rgba(0,0,0,0.1)',
+                      backgroundColor: 'var(--color-surface)',
+                      border: '1px solid rgba(255,255,255,0.14)',
                       borderRadius: '16px',
                       padding: '8px',
                       minWidth: '240px',
@@ -150,11 +150,11 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                         fontFamily: 'var(--font-display)',
                         fontWeight: 600,
                         fontSize: '12px',
-                        color: 'var(--color-accent)',
+                        color: 'var(--color-accent-on-dark)',
                         textDecoration: 'none',
                         letterSpacing: '0.06em',
                         textTransform: 'uppercase',
-                        borderBottom: '1px solid rgba(0,0,0,0.06)',
+                        borderBottom: '1px solid rgba(255,255,255,0.08)',
                         marginBottom: '4px',
                       }}
                     >
@@ -176,7 +176,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                           transition: 'background 150ms',
                           letterSpacing: '-0.01em',
                         }}
-                        onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = 'rgba(0,0,0,0.04)' }}
+                        onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = 'rgba(255,255,255,0.06)' }}
                         onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = 'transparent' }}
                       >
                         {al.label}
@@ -225,8 +225,8 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                       top: 'calc(100% + 12px)',
                       left: '50%',
                       transform: 'translateX(-50%)',
-                      backgroundColor: '#fff',
-                      border: '1px solid rgba(0,0,0,0.1)',
+                      backgroundColor: 'var(--color-surface)',
+                      border: '1px solid rgba(255,255,255,0.14)',
                       borderRadius: '16px',
                       padding: '8px',
                       minWidth: '240px',
@@ -242,11 +242,11 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                         fontFamily: 'var(--font-display)',
                         fontWeight: 600,
                         fontSize: '12px',
-                        color: 'var(--color-accent)',
+                        color: 'var(--color-accent-on-dark)',
                         textDecoration: 'none',
                         letterSpacing: '0.06em',
                         textTransform: 'uppercase',
-                        borderBottom: '1px solid rgba(0,0,0,0.06)',
+                        borderBottom: '1px solid rgba(255,255,255,0.08)',
                         marginBottom: '4px',
                       }}
                     >
@@ -268,7 +268,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                           transition: 'background 150ms',
                           letterSpacing: '-0.01em',
                         }}
-                        onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = 'rgba(0,0,0,0.04)' }}
+                        onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = 'rgba(255,255,255,0.06)' }}
                         onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = 'transparent' }}
                       >
                         {il.label}
@@ -388,7 +388,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
               left: 0,
               right: 0,
               bottom: 0,
-              backgroundColor: '#fff',
+              backgroundColor: 'var(--color-surface)',
               zIndex: 49,
               padding: '32px clamp(20px, 4vw, 40px)',
               display: 'flex',
@@ -411,7 +411,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                 color: 'var(--color-text)',
                 textDecoration: 'none',
                 padding: '12px 0',
-                borderBottom: '1px solid rgba(0,0,0,0.06)',
+                borderBottom: '1px solid rgba(255,255,255,0.08)',
               }}
             >
               Agents
@@ -430,7 +430,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                 color: 'var(--color-text)',
                 textDecoration: 'none',
                 padding: '12px 0',
-                borderBottom: '1px solid rgba(0,0,0,0.06)',
+                borderBottom: '1px solid rgba(255,255,255,0.08)',
               }}
             >
               Industries
@@ -451,7 +451,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
                   color: 'var(--color-text)',
                   textDecoration: 'none',
                   padding: '12px 0',
-                  borderBottom: '1px solid rgba(0,0,0,0.06)',
+                  borderBottom: '1px solid rgba(255,255,255,0.08)',
                 }}
               >
                 {link.label}

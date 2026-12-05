@@ -161,7 +161,7 @@ export default function AboutPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Nav dark />
-      <main style={{ backgroundColor: '#0A0A0A', minHeight: '100vh' }}>
+      <main style={{ backgroundColor: 'var(--color-band)', minHeight: '100vh' }}>
 
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" style={{
@@ -192,7 +192,7 @@ export default function AboutPage() {
             position: 'absolute', top: '50%', left: '50%',
             transform: 'translate(-50%, -50%)',
             width: 'min(700px, 100vw)', height: '500px',
-            background: 'radial-gradient(ellipse, rgba(36,138,61,0.12) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse, rgba(43,140,255,0.12) 0%, transparent 70%)',
             pointerEvents: 'none', zIndex: 0,
           }} />
           <div style={{ position: 'relative', zIndex: 1 }}>
@@ -211,8 +211,8 @@ export default function AboutPage() {
                 width: 'clamp(96px, 12vw, 140px)',
                 height: 'clamp(96px, 12vw, 140px)',
                 borderRadius: '24px', overflow: 'hidden',
-                backgroundColor: '#E8E8ED',
-                border: '2px solid rgba(36,138,61,0.3)',
+                backgroundColor: 'var(--color-dim)',
+                border: '2px solid rgba(43,140,255,0.3)',
                 flexShrink: 0,
               }}>
                 <Image src="/Frank.png" alt="Frank Fitzgerald, founder of Frank Media"
@@ -473,7 +473,7 @@ export default function AboutPage() {
                 <div style={{
                   width: '72px', height: '72px',
                   borderRadius: '16px', overflow: 'hidden',
-                  backgroundColor: '#E8E8ED',
+                  backgroundColor: 'var(--color-dim)',
                   margin: '0 auto 12px',
                   border: `2px solid ${a.color}30`,
                 }}>

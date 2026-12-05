@@ -16,7 +16,7 @@ export default function FinalCTA() {
     <section
       aria-labelledby="final-cta-heading"
       style={{
-        backgroundColor: '#0A0A0A',
+        backgroundColor: 'var(--color-band)',
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',

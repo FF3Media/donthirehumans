@@ -18,8 +18,8 @@ export default function BrandsSection() {
     <section
       aria-label="Brands we've worked with"
       style={{
-        backgroundColor: '#fff',
-        borderTop: '1px solid rgba(0,0,0,0.06)',
+        backgroundColor: 'var(--color-surface)',
+        borderTop: '1px solid rgba(255,255,255,0.08)',
         padding: 'clamp(48px, 6vw, 72px) clamp(24px, 5vw, 80px)',
       }}
     >

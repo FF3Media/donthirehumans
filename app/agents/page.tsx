@@ -32,7 +32,7 @@ export default function AgentsPage() {
   return (
     <>
       <Nav dark />
-      <main style={{ backgroundColor: '#0A0A0A', minHeight: '100vh' }}>
+      <main style={{ backgroundColor: 'var(--color-band)', minHeight: '100vh' }}>
 
         {/* Hero */}
         <section style={{
@@ -48,7 +48,7 @@ export default function AgentsPage() {
             transform: 'translate(-50%, -50%)',
             width: '800px',
             height: '500px',
-            background: 'radial-gradient(ellipse, rgba(36,138,61,0.12) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse, rgba(43,140,255,0.12) 0%, transparent 70%)',
             pointerEvents: 'none',
           }} />
           <div style={{ position: 'relative' }}>
@@ -56,7 +56,7 @@ export default function AgentsPage() {
               fontFamily: 'var(--font-display)',
               fontWeight: 500,
               fontSize: '12px',
-              color: 'var(--color-accent)',
+              color: 'var(--color-accent-on-dark)',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
               marginBottom: '20px',
@@ -73,7 +73,7 @@ export default function AgentsPage() {
               marginBottom: '24px',
             }}>
               Fully managed AI employees<br />
-              <span style={{ color: 'var(--color-accent)' }}>that run your business.</span>
+              <span style={{ color: 'var(--color-accent-on-dark)' }}>that run your business.</span>
             </h1>
             <p style={{
               fontFamily: 'var(--font-display)',
@@ -139,7 +139,7 @@ export default function AgentsPage() {
                     height: '72px',
                     borderRadius: '16px',
                     overflow: 'hidden',
-                    backgroundColor: '#E8E8ED',
+                    backgroundColor: 'var(--color-dim)',
                     flexShrink: 0,
                   }}>
                     <Image

@@ -15,7 +15,7 @@ export default function IndustriesPage() {
   return (
     <>
       <Nav dark />
-      <main style={{ backgroundColor: '#0A0A0A', minHeight: '100vh' }}>
+      <main style={{ backgroundColor: 'var(--color-band)', minHeight: '100vh' }}>
 
         {/* Hero */}
         <section style={{
@@ -28,13 +28,13 @@ export default function IndustriesPage() {
             position: 'absolute', top: '50%', left: '50%',
             transform: 'translate(-50%, -50%)',
             width: '800px', height: '500px',
-            background: 'radial-gradient(ellipse, rgba(36,138,61,0.12) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse, rgba(43,140,255,0.12) 0%, transparent 70%)',
             pointerEvents: 'none',
           }} />
           <div style={{ position: 'relative' }}>
             <p style={{
               fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '12px',
-              color: 'var(--color-accent)', letterSpacing: '0.1em',
+              color: 'var(--color-accent-on-dark)', letterSpacing: '0.1em',
               textTransform: 'uppercase', marginBottom: '20px',
             }}>
               Industries we serve
@@ -46,7 +46,7 @@ export default function IndustriesPage() {
               color: '#fff', marginBottom: '24px',
             }}>
               Built for the<br />
-              <span style={{ color: 'var(--color-accent)' }}>industries we know.</span>
+              <span style={{ color: 'var(--color-accent-on-dark)' }}>industries we know.</span>
             </h1>
             <p style={{
               fontFamily: 'var(--font-display)',

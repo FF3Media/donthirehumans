@@ -31,7 +31,7 @@ export default function HowItWorks() {
       style={{
         backgroundColor: 'var(--color-bg)',
         padding: 'clamp(80px, 10vw, 120px) clamp(24px, 5vw, 80px)',
-        borderTop: '1px solid #222222',
+        borderTop: '1px solid var(--color-line)',
       }}
     >
       <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
@@ -110,7 +110,7 @@ export default function HowItWorks() {
                   style={{
                     fontFamily: 'var(--font-display)',
                     fontSize: '80px',
-                    color: 'var(--color-accent)',
+                    color: 'var(--color-accent-on-dark)',
                     opacity: 0.2,
                     lineHeight: 1,
                     letterSpacing: '0.02em',
@@ -124,7 +124,7 @@ export default function HowItWorks() {
                   style={{
                     fontFamily: 'var(--font-display)',
                     fontSize: '11px',
-                    color: 'var(--color-accent)',
+                    color: 'var(--color-accent-on-dark)',
                     letterSpacing: '0.1em',
                     marginBottom: '8px',
                     textTransform: 'uppercase',

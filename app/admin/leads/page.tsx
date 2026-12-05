@@ -24,11 +24,11 @@ type Lead = {
 }
 
 const STATUS_COLORS: Record<string, string> = {
-  new: '#6E6E73',
-  qualified: '#1A7A35',
+  new: 'var(--color-muted)',
+  qualified: 'var(--color-accent)',
   audit_requested: '#FF9F0A',
   customer: '#0066CC',
-  dead: '#8E8E93',
+  dead: 'var(--color-muted)',
 }
 
 export default function LeadsAdminPage() {
@@ -50,7 +50,7 @@ export default function LeadsAdminPage() {
   return (
     <main style={{
       minHeight: '100vh',
-      backgroundColor: '#0A0A0A',
+      backgroundColor: 'var(--color-band)',
       color: '#fff',
       padding: '40px clamp(20px, 4vw, 48px)',
       fontFamily: 'var(--font-display), -apple-system, sans-serif',
@@ -85,7 +85,7 @@ export default function LeadsAdminPage() {
 
       <div style={{ display: 'grid', gap: '12px' }}>
         {leads?.map((lead) => {
-          const statusColor = STATUS_COLORS[lead.status] || '#6E6E73'
+          const statusColor = STATUS_COLORS[lead.status] || 'var(--color-muted)'
           return (
             <div key={lead.id} style={{
               padding: '20px',
@@ -112,7 +112,7 @@ export default function LeadsAdminPage() {
                     {lead.fit_score && (
                       <span style={{
                         fontSize: '11px',
-                        color: lead.fit_score >= 4 ? '#1A7A35' : lead.fit_score >= 3 ? '#FF9F0A' : '#8E8E93',
+                        color: lead.fit_score >= 4 ? 'var(--color-accent)' : lead.fit_score >= 3 ? '#FF9F0A' : 'var(--color-muted)',
                       }}>
                         Fit {lead.fit_score}/5
                       </span>

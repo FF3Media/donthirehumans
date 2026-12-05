@@ -15,8 +15,8 @@ export default function TrustSection() {
       aria-label="Trust"
       style={{
         backgroundColor: 'var(--color-surface)',
-        borderTop: '1px solid rgba(0,0,0,0.06)',
-        borderBottom: '1px solid rgba(0,0,0,0.06)',
+        borderTop: '1px solid rgba(255,255,255,0.08)',
+        borderBottom: '1px solid rgba(255,255,255,0.08)',
         padding: 'clamp(48px, 6vw, 72px) clamp(24px, 5vw, 80px)',
       }}
     >
@@ -64,7 +64,7 @@ export default function TrustSection() {
         {/* Divider */}
         <div style={{
           height: '1px',
-          backgroundColor: 'rgba(0,0,0,0.07)',
+          backgroundColor: 'rgba(255,255,255,0.1)',
           margin: 'clamp(40px, 5vw, 56px) 0',
         }} />
 
@@ -112,8 +112,8 @@ export default function TrustSection() {
                 letterSpacing: '-0.01em',
                 padding: '7px 16px',
                 borderRadius: '980px',
-                border: '1px solid rgba(0,0,0,0.1)',
-                backgroundColor: '#fff',
+                border: '1px solid rgba(255,255,255,0.14)',
+                backgroundColor: 'var(--color-surface)',
               }}
             >
               {cat}
