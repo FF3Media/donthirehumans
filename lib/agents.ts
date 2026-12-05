@@ -108,7 +108,7 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
       'Shopify and WordPress DTC brands doing $1M to $20M in revenue',
       'B2B SaaS companies with under 50 employees competing on category keywords',
       'Local service businesses fighting for map pack and AI Overview visibility',
-      'Brands paying an SEO agency $5K or more per month with stagnant rankings',
+      'Brands paying an SEO agency with stagnant rankings',
       'Companies whose competitors are being cited in ChatGPT and Perplexity answers',
     ],
     faqs: [
@@ -211,7 +211,7 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
     integrations: ['Klaviyo', 'Shopify', 'WooCommerce', 'Postscript', 'Recharge', 'Yotpo'],
     idealFor: [
       'Shopify and WooCommerce DTC brands doing $500K to $20M in revenue',
-      'Brands paying an email agency $3K or more per month with stagnant revenue',
+      'Brands paying an email agency with stagnant revenue',
       'Stores running only welcome, abandoned cart, and post-purchase flows',
       'Subscription and replenishment brands needing lifecycle email at scale',
       'Founders sending campaigns themselves who have run out of time',
@@ -243,7 +243,7 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
       },
       {
         question: 'How much does an email marketing agency cost?',
-        answer: 'Traditional email agencies for DTC typically charge $3,000 to $10,000 per month and assign a junior strategist who manages 15 to 20 brands. Emmy works exclusively on your account around the clock, and produces significantly more output. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional email agencies for DTC bill for hours and people, and often assign a junior strategist who manages 15 to 20 brands. Emmy works exclusively on your account around the clock, and produces significantly more output. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Do I need to write any of the email copy?',
@@ -269,7 +269,6 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
       'Connects directly to Google Ads, Meta Ads Manager, GA4, and your store data',
       'Daily bid, budget, and creative optimization across every active campaign',
       'Manages Search, Shopping, Performance Max, and Meta in parallel',
-      'No percentage of ad spend',
     ],
     longDescription: `Musa starts with a full audit of your existing paid accounts. He maps out where your budget is going, calculates true ROAS by campaign and ad group, identifies keywords burning spend without converting, and surfaces campaigns working below their ceiling.
 
@@ -326,7 +325,7 @@ On Google, he manages Search, Shopping, and Performance Max. He writes ad copy d
     idealFor: [
       'Shopify and DTC brands spending $5K to $250K per month on paid',
       'B2B and lead-gen businesses running Google Search and LinkedIn ads',
-      'Brands paying an agency 10 to 15 percent of ad spend in management fees',
+      'Brands paying a paid-media agency without clear results',
       'Stores with declining ROAS and no clear diagnosis why',
       'Founders managing ads themselves who have run out of time',
     ],
@@ -361,7 +360,7 @@ On Google, he manages Search, Shopping, and Performance Max. He writes ad copy d
       },
       {
         question: 'How much does a PPC agency cost?',
-        answer: 'Traditional paid agencies charge 10 to 20 percent of ad spend, usually with a $2,500 to $5,000 monthly minimum. On a $20,000 ad budget that is $2,500 to $4,000 in management fees. Musa takes no percentage of ad spend. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional paid agencies bill for hours and people, often with a monthly minimum. Musa is fully managed. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Does Musa create ad creative and copy?',
@@ -440,14 +439,14 @@ He monitors performance daily, doubles down on formats driving engagement, and q
     idealFor: [
       'DTC brands that post inconsistently or go quiet for weeks at a time',
       'B2B SaaS founders who know LinkedIn matters but never post',
-      'Businesses paying a social media manager $3K to $8K per month',
+      'Businesses paying a social media manager or agency for inconsistent output',
       'Brands with one strong organic post that never gets repurposed',
       'Founders running social themselves who have run out of time',
     ],
     faqs: [
       {
         question: 'How much does a social media management agency cost?',
-        answer: 'Traditional social agencies charge $3,000 to $10,000 per month for content across two or three platforms. In-house social media managers cost $60,000 to $90,000 per year plus benefits. Barry covers daily content across four platforms with community management included. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional social agencies bill for hours and people, usually for content across two or three platforms. An in-house social media manager means a salary and benefits. Barry covers daily content across four platforms with community management included. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Can AI manage social media accounts effectively?',
@@ -557,7 +556,7 @@ Michael works across every channel your customers use. Email, live chat, Instagr
     faqs: [
       {
         question: 'How much does an AI customer service agent cost?',
-        answer: 'Traditional customer service teams cost $40,000 to $80,000 per agent per year, and most brands need multiple agents for full coverage. Outsourced BPO is typically $1,500 to $4,000 per month per seat with limited integration depth. Michael comes with full Shopify and WooCommerce integration, every major channel covered, and 24-hour availability. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional customer service teams are billed by the person, and most brands need several people for full coverage. Outsourced call centers bill per seat, with limited integration depth. Michael comes with full Shopify and WooCommerce integration, every major channel covered, and 24-hour availability. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Can AI replace customer service representatives?',
@@ -661,14 +660,14 @@ She coordinates with our SEO agent so every piece is structured to rank. She bri
       'Shopify and WordPress brands with a content gap vs. competitors',
       'B2B SaaS companies needing weekly category-defining content',
       'DTC brands launching new products that need rank-ready copy fast',
-      'Businesses paying freelance writers $2K to $8K per month for inconsistent output',
+      'Businesses paying freelance writers for inconsistent output',
       'Founders writing themselves who have run out of time',
       'Brands invisible in ChatGPT and Google AI Overviews citations',
     ],
     faqs: [
       {
         question: 'How much does a content marketing agency cost?',
-        answer: 'Traditional content agencies charge $3,000 to $15,000 per month for 4 to 12 pieces of content. Freelance writers cost $200 to $800 per blog post for inconsistent output and no strategy. Hannah delivers 20-plus pieces a month, fully optimized for SEO and GEO, in your brand voice. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional content agencies bill for hours and people, usually for a handful of pieces a month. Freelance writers bill per post, often with inconsistent output and no strategy. Hannah delivers 20-plus pieces a month, fully optimized for SEO and GEO, in your brand voice. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'How does AI content marketing actually work?',
@@ -781,7 +780,7 @@ Bruce works in lockstep with Emmy so your email and SMS programs complement each
     faqs: [
       {
         question: 'How much does an SMS marketing agency cost?',
-        answer: 'Traditional SMS agencies charge $2,500 to $10,000 per month plus platform fees, often with multi-month contracts. Freelance SMS strategists run $1,500 to $4,000 per month for limited deliverables. Bruce is fully managed, including platform setup, automations, campaigns, and compliance. Platform fees from Postscript, Klaviyo, or Attentive are billed separately at cost.',
+        answer: 'Traditional SMS agencies bill for hours and people, plus platform fees, often with multi-month contracts. Freelance SMS strategists bill by the hour for limited deliverables. Bruce is fully managed, including platform setup, automations, campaigns, and compliance. Platform fees from Postscript, Klaviyo, or Attentive are billed separately.',
       },
       {
         question: 'Klaviyo SMS vs Postscript vs Attentive, which should I use?',
@@ -890,7 +889,7 @@ When a negative review does arrive, Vera responds publicly and professionally. S
     faqs: [
       {
         question: 'How much does an online reputation management service cost?',
-        answer: 'Traditional reputation management agencies charge $1,500 to $10,000 per month, often with setup fees in the thousands. In-house reputation managers cost $50,000 to $80,000 per year plus tools. Vera covers review monitoring, response, generation, and reporting across every major platform. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional reputation management agencies bill for hours and people, often with setup fees. An in-house reputation manager means a salary plus tools. Vera covers review monitoring, response, generation, and reporting across every major platform. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'How do I get more 5-star Google reviews?',
@@ -1003,7 +1002,7 @@ She runs structured A/B tests simultaneously, tracks statistical significance, a
       },
       {
         question: 'How much does a conversion rate optimization agency cost?',
-        answer: 'Traditional CRO agencies charge $5,000 to $20,000 per month for a few tests per quarter. Specialist CRO consultants cost $200 to $400 per hour. In-house CRO managers cost $90,000 to $130,000 per year. Eve covers continuous funnel diagnosis, hypothesis development, and test execution. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional CRO agencies bill for hours and people, often for a few tests per quarter. Specialist consultants bill by the hour, and an in-house CRO manager means a full salary. Eve covers continuous funnel diagnosis, hypothesis development, and test execution. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'How much traffic do I need for conversion rate optimization to work?',

@@ -41,7 +41,7 @@ export const industries: Industry[] = [
       'Built for Shopify and WooCommerce DTC brands',
       'Covers every channel that moves ecommerce revenue: SEO, email, paid, social, SMS, CRO',
       'Connects directly to Klaviyo, Meta Ads, Google Ads, GA4, Search Console, and your store',
-      'Replaces $15K to $40K per month in agency and freelancer spend',
+      'Replaces a stack of agencies and freelancers with one coordinated team',
       'Fully managed by Frank Media',
     ],
     sections: [
@@ -63,7 +63,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'What does Frank Media replace for an ecommerce brand?',
-        body: `A typical Shopify brand running paid, email, SEO, content, and social is paying somewhere between $15,000 and $40,000 per month across an in-house marketer, a paid agency, an email agency or freelancer, an SEO consultant, a content writer, and ad-hoc creative help. Frank Media replaces most or all of that with a coordinated team. Most brands run a 3 to 5 employee stack, which lands between $3,600 and $6,000 per month all in.`,
+        body: `A typical Shopify brand running paid, email, SEO, content, and social is paying for an in-house marketer, a paid agency, an email agency or freelancer, an SEO consultant, a content writer, and ad-hoc creative help. Each one bills for its own hours and people. Frank Media replaces most or all of that with a coordinated team.`,
       },
       {
         heading: 'How fast do ecommerce brands see results?',
@@ -81,7 +81,7 @@ export const industries: Industry[] = [
       'Customer service automation across email, chat, and Shopify Inbox',
     ],
     painPoints: [
-      'Spending $20K+ per month across agencies and still missing revenue targets',
+      'Paying several agencies and still missing revenue targets',
       'Email program stuck on welcome and abandoned cart, leaving 6-figure revenue on the table',
       'Meta and Google Ads spend rising but ROAS falling',
       'No SEO traffic, invisible in ChatGPT and Google AI Overviews',
@@ -93,7 +93,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does ecommerce marketing cost per month?',
-        answer: 'Traditional ecommerce marketing agencies charge $5,000 to $25,000 per month per channel, with most DTC brands running 3 to 5 agencies in parallel. Total spend typically lands between $15,000 and $40,000 per month before media. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start.',
+        answer: 'Traditional ecommerce marketing agencies bill for hours and people, usually one agency per channel, so most DTC brands end up paying several in parallel. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start.',
       },
       {
         question: 'Does Frank Media work with Shopify Plus?',
@@ -148,7 +148,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'How do I get more roofing leads without buying shared leads from Angi or HomeAdvisor?',
-        body: `Shared leads are sold to four or five roofers at once, so you are paying $50 to $150 to compete on price for a homeowner who is already fielding other calls. The fix is owning your own lead channels. Google Local Services Ads put you at the very top with a "Google Guaranteed" badge and charge per lead, not per click, and those leads are yours alone. Local SEO and the Map Pack generate calls you do not pay per lead for at all. Review velocity makes your listing the obvious choice. Frank Media builds all three so that over time you depend less on shared leads and more on a pipeline you control.`,
+        body: `Shared leads are sold to four or five roofers at once, so you are paying to compete on price for a homeowner who is already fielding other calls. The fix is owning your own lead channels. Google Local Services Ads put you at the very top with a "Google Guaranteed" badge and charge per lead, not per click, and those leads are yours alone. Local SEO and the Map Pack generate calls you do not pay per lead for at all. Review velocity makes your listing the obvious choice. Frank Media builds all three so that over time you depend less on shared leads and more on a pipeline you control.`,
       },
       {
         heading: 'Which marketing channels generate the most roofing leads?',
@@ -177,7 +177,7 @@ export const industries: Industry[] = [
       'Retargeting and Meta for financing offers and brand recall',
     ],
     painPoints: [
-      'Paying $50 to $150 for shared leads that four other roofers also bought',
+      'Paying for shared leads that four other roofers also bought',
       'Feast-or-famine pipeline that dies between storms and peak season',
       'Losing the Map Pack and Local Services Ads to competitors with more reviews',
       'Leads going cold because nobody follows up fast enough',
@@ -189,7 +189,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does roofing marketing cost per month?',
-        answer: 'Traditional roofing marketing agencies charge $2,500 to $10,000 per month plus management fees on ad spend, often with long contracts. Frank Media is fully managed, with no markup on your media spend. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly.',
+        answer: 'Traditional roofing marketing agencies bill for hours and people, often with long contracts. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly.',
       },
       {
         question: 'How do Google Local Services Ads work for roofers?',
@@ -281,7 +281,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does kitchen remodeling marketing cost per month?',
-        answer: 'Traditional remodeling marketing agencies charge $2,500 to $8,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your Google and Meta ad budget sits on your own accounts and is billed directly.',
+        answer: 'Traditional remodeling marketing agencies bill for hours and people. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start. Your Google and Meta ad budget sits on your own accounts and is billed directly.',
       },
       {
         question: 'What is the best way to get high-quality kitchen remodeling leads?',
@@ -373,7 +373,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does marketing for pool builders cost per month?',
-        answer: 'Traditional home-services marketing agencies charge $2,500 to $10,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your ad budget sits on your own accounts and is billed by the platforms directly.',
+        answer: 'Traditional home-services marketing agencies bill for hours and people. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start. Your ad budget sits on your own accounts and is billed by the platforms directly.',
       },
       {
         question: 'What is the best way to get inground pool leads?',
