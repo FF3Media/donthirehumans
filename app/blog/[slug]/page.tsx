@@ -125,7 +125,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
               lineHeight: 1.6,
               marginBottom: '24px',
             }}>
-              Send us your store. Your plan arrives within the hour: 3 places AI would save you time and money.
+              Send us your store. Your plan arrives within 24 hours: 3 places AI would save you time and money.
             </p>
             <a
               href="/contact"

@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     question: 'What does the free AI plan include?',
-    answer: 'One page, emailed within the hour: the 3 places AI would save your store the most time and money, and where to start.',
+    answer: 'One page, emailed within 24 hours: the 3 places AI would save your store the most time and money, and where to start.',
   },
   {
     question: 'How fast will I see results?',

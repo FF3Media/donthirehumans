@@ -10,9 +10,11 @@ export function middleware(req: NextRequest) {
   // Local preview only (next dev): no password. The live site stays gated.
   if (process.env.NODE_ENV === 'development') return NextResponse.next()
 
+  // The public site is open (Frank, Dec 5, 2026: "yes, go ahead with all three",
+  // removing the password so he can share it). Only the admin pages stay gated.
+  if (!pathname.startsWith('/admin')) return NextResponse.next()
+
   // Allow the password page, any API route, Next assets, and public files.
-  // API routes are open so they can stream and return their own JSON errors
-  // rather than being 302'd to an HTML password screen.
   if (
     pathname.startsWith('/password') ||
     pathname.startsWith('/api/') ||

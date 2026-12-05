@@ -9,10 +9,10 @@ import { CALL_PROMISE } from '@/components/CallPromise'
 // The free AI plan form (Frank, Dec 5, 2026: plan first, call second).
 // Spec: Frank Media/website/free-ai-plan.md
 //
-// DEMO ONLY: nothing is sent anywhere. Real sending waits for the plan engine
-// and a verified email sender (Resend). While DEMO_ONLY is true the form never
-// calls the server, and every screen says plainly that nothing was sent.
-const DEMO_ONLY = true
+// Live (Frank, Dec 5, 2026: "yes, go ahead with all three"): every submission is
+// saved and emailed to Frank by /api/leads. Frank sends each plan himself within
+// 24 hours until the plan engine is built.
+const DEMO_ONLY = false
 
 // BOOKING CALENDAR SLOT: paste the Google Calendar appointment booking page
 // link here once Frank picks the Google account. Empty = marked placeholder.
@@ -27,7 +27,7 @@ const SALES_RANGES = [
   { value: '500k-1m', label: '$500K to $1M' },
   { value: '1m+', label: 'Over $1M' },
 ]
-// $75K a month and up get the full plan within the hour and the call calendar.
+// $75K a month and up get the call calendar (once BOOKING_URL is set).
 const FULL_PLAN = new Set(['75k-200k', '200k-500k', '500k-1m', '1m+'])
 
 // Per-agent prefill. Currently: Musa only (from the chat on his page).
@@ -123,6 +123,13 @@ export default function ContactPage() {
     platform: '', revenue: '', competitor: '', timeWaster: '', agentNote: '',
     marketingOptIn: false,
   })
+  const [leadId] = useState(() =>
+    typeof crypto !== 'undefined' && 'randomUUID' in crypto
+      ? crypto.randomUUID()
+      : `${Date.now()}-${Math.random().toString(36).slice(2, 12)}`,
+  )
+  const [sending, setSending] = useState(false)
+  const [error, setError] = useState('')
   const [agentNote, setAgentNote] = useState<{ name: string; role: string; color: string } | null>(null)
 
   // Prefill from ?agent=<slug>&intent=audit (the chat button on Musa's page).
@@ -155,21 +162,41 @@ export default function ContactPage() {
   // optional step) and again at the end with the extra answers.
   // DEMO_ONLY: makes no request. When the plan engine is live, POST `data`
   // here and move on only after the server confirms.
-  async function saveLead(stage: 'store' | 'details', data: typeof form) {
-    if (DEMO_ONLY) return
-    void stage
-    void data
+  async function saveLead(stage: 'store' | 'details', data: typeof form): Promise<boolean> {
+    if (DEMO_ONLY) return true
+    try {
+      const res = await fetch('/api/leads', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...data, id: leadId, stage }),
+      })
+      return res.ok
+    } catch {
+      return false
+    }
   }
 
   async function submitStore(e: React.FormEvent) {
     e.preventDefault()
-    await saveLead('store', form)
+    if (sending) return
+    setSending(true)
+    setError('')
+    const ok = await saveLead('store', form)
+    setSending(false)
+    if (!ok) {
+      setError('We could not send that. Check your connection and try again.')
+      return
+    }
     setStep('more')
   }
 
   async function finish(e?: React.FormEvent) {
     e?.preventDefault()
+    if (sending) return
+    setSending(true)
+    // Step 1 already saved the lead, so the optional answers never block the thank-you screen.
     await saveLead('details', form)
+    setSending(false)
     setStep('done')
   }
 
@@ -238,7 +265,12 @@ export default function ContactPage() {
                     style={{ width: '18px', height: '18px', marginTop: '2px', flexShrink: 0, accentColor: 'var(--color-accent)' }} />
                   <span>Also send me occasional emails from Frank Media. Unsubscribe anytime.</span>
                 </label>
-                <button type="submit" style={primaryButton}>Get my free AI plan</button>
+                {error && (
+                  <p role="alert" style={{ ...lead, fontSize: '14px', color: '#FF8A8A', margin: 0 }}>{error}</p>
+                )}
+                <button type="submit" disabled={sending} style={{ ...primaryButton, opacity: sending ? 0.7 : 1 }}>
+                  {sending ? 'Sending…' : 'Get my free AI plan'}
+                </button>
                 <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
                   No call needed.
                 </p>
@@ -285,7 +317,7 @@ export default function ContactPage() {
                     placeholder="For example: writing product descriptions, answering order emails"
                     value={form.timeWaster} onChange={handleChange} style={{ ...field, resize: 'vertical' }} />
                 </div>
-                <button type="submit" style={primaryButton}>Make my plan sharper</button>
+                <button type="submit" disabled={sending} style={{ ...primaryButton, opacity: sending ? 0.7 : 1 }}>Make my plan sharper</button>
                 <button type="button" onClick={() => finish()} style={{
                   ...primaryButton, marginTop: 0, color: 'var(--color-text)',
                   backgroundColor: 'transparent', border: '1.5px solid rgba(0,0,0,0.18)',
@@ -301,12 +333,12 @@ export default function ContactPage() {
               <DemoNote>nothing was sent. Plans go out once the plan engine and email sender are ready.</DemoNote>
               <div style={{ marginBottom: 'clamp(32px, 4vw, 44px)' }}>
                 <h1 id="step-heading" tabIndex={-1} style={{ ...h1, outline: 'none' }}>
-                  Your plan arrives within the hour.
+                  Frank will send your plan within 24 hours.
                 </h1>
-                <p style={lead}>We&apos;ll email it to {form.email || 'you'}.</p>
+                <p style={lead}>It goes to {form.email || 'your inbox'}.</p>
               </div>
 
-              {fullPlan && (
+              {fullPlan && BOOKING_URL && (
               <div style={{ borderTop: '1px solid rgba(255,255,255,0.14)', paddingTop: 'clamp(28px, 4vw, 40px)' }}>
                 <h2 style={{
                   fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '22px',
