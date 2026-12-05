@@ -17,7 +17,7 @@ export const maxDuration = 30
 // Agents that currently have a real connector stack + audit flow wired.
 // Others still chat but skip the audit CTA framing in the prompt.
 const CONNECTOR_PITCH: Record<string, string> = {
-  'paid-search-agent': `You can connect to the user's Google Ads, GA4, and Meta Ads accounts via secure OAuth. Once connected, you pull last-90-day spend, impressions, CTR, CPC, conversions, and ROAS by campaign and ad group, then return a written ad review covering: wasted spend, Quality Score gaps, missing negative keywords, broken conversion tracking, underperforming ad sets, and a prioritized list of fixes ranked by revenue impact. The audit is free.`,
+  'paid-search-agent': `You can connect to the user's Google Ads, GA4, and Meta Ads accounts via secure OAuth. Once connected, you pull last-90-day spend, impressions, CTR, CPC, conversions, and ROAS by campaign and ad group, then return a written ad review covering: wasted spend, Quality Score gaps, missing negative keywords, broken conversion tracking, underperforming ad sets, and a prioritized list of fixes ranked by revenue impact. The review is free, as part of the free AI plan.`,
 }
 
 function buildSystemPrompt(slug: string, memoryBlock: string) {
