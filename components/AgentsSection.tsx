@@ -74,7 +74,7 @@ const agents = [
     id: 'eve',
     name: 'Eve',
     role: 'Conversion rate optimization',
-    description: 'Eve moves shoppers from first visit to checkout. She finds where they drop off, fixes the journey, and tests what converts, so every ad dollar buys more customers.',
+    description: 'Finds where shoppers drop off, so every ad dollar buys more customers.',
     avatar: '/Evie.png',
     slug: 'cro-agent',
   },
@@ -142,12 +142,16 @@ export default function AgentsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={vp}
               transition={{ duration: 0.6, delay: i * 0.12 }}
+              // Subgrid: avatar, name, role badge and description share rows across each grid row,
+              // so a long badge that wraps on phones doesn't push its neighbor's text out of line.
               style={{
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
+                display: 'grid',
+                gridTemplateRows: 'subgrid',
+                gridRow: 'span 4',
+                rowGap: 0,
+                justifyItems: 'center',
+                alignContent: 'start',
                 textAlign: 'center',
-                gap: '0',
               }}
             >
               {/* Large avatar */}
@@ -195,6 +199,9 @@ export default function AgentsSection() {
                 lineHeight: 1.35,
                 color: 'var(--color-accent)',
                 marginBottom: '12px',
+                alignSelf: 'start',
+                maxWidth: '100%',
+                textWrap: 'balance',
               }}>
                 {agent.role}
               </span>
@@ -209,6 +216,7 @@ export default function AgentsSection() {
                 letterSpacing: '-0.01em',
                 maxWidth: '280px',
                 margin: '0 auto',
+                alignSelf: 'start',
               }}>
                 {agent.description}
               </p>
