@@ -43,7 +43,7 @@ const agents = [
     id: 'clark',
     name: 'Clark',
     role: 'Customer Service Agent',
-    description: 'Clark connects to your Shopify store and answers customer questions about orders, returns and complaints across email, chat and DMs, day and night.',
+    description: 'Clark connects to your Shopify or WooCommerce store and answers customer questions about orders, returns and complaints across email, chat and DMs, day and night.',
     avatar: '/Clark.png',
     slug: 'customer-service-agent',
   },

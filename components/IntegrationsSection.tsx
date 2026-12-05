@@ -49,18 +49,13 @@ type Logo = { name: string; file: string; kind: 'mark' | 'wordmark'; suffix?: st
 const storePlatforms: Logo[] = [
   { name: 'Shopify', file: 'shopify', kind: 'mark' },
   { name: 'WooCommerce', file: 'woocommerce', kind: 'wordmark', h: 26 },
-  { name: 'Adobe Commerce (Magento)', file: 'adobe', kind: 'wordmark', suffix: 'Commerce (Magento)', alt: 'Adobe', h: 21 },
-  { name: 'BigCommerce', file: 'bigcommerce', kind: 'mark' },
+  { name: 'WordPress', file: 'wordpress', kind: 'mark' },
 ]
 const tools: Logo[] = [
   { name: 'Klaviyo', file: 'klaviyo', kind: 'wordmark', h: 22 },
   { name: 'Google Analytics', file: 'googleanalytics', kind: 'mark' },
   { name: 'Google Ads', file: 'googleads', kind: 'mark' },
   { name: 'Meta Ads', file: 'meta', kind: 'mark' },
-  { name: 'Search Console', file: 'googlesearchconsole', kind: 'mark' },
-  { name: 'TikTok Ads', file: 'tiktok', kind: 'mark' },
-  { name: 'Gorgias', file: 'gorgias', kind: 'wordmark', h: 30 },
-  { name: 'Yotpo', file: 'yotpo', kind: 'wordmark' },
 ]
 
 function LogoItem({ logo }: { logo: Logo }) {
@@ -210,7 +205,7 @@ export default function IntegrationsSection() {
           }}
         >
           <LogoRow label="Store platforms" logos={storePlatforms} />
-          <LogoRow label="Marketing and service tools" logos={tools} />
+          <LogoRow label="Marketing tools" logos={tools} />
         </motion.div>
 
         <p style={{

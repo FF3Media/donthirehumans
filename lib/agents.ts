@@ -499,7 +499,7 @@ He monitors performance daily, doubles down on formats driving engagement, and q
       'Coverage across email, live chat, Instagram DMs, Facebook Messenger, and WhatsApp',
       'Starts at $1,200 per month, fully managed by Frank Media. No contracts',
     ],
-    longDescription: `Clark connects to your Shopify store before he handles a single customer. When someone emails about their order, Clark already knows their full purchase history, shipping status, and any previous support interactions. No copy-pasting from dashboards. No "let me look that up" delays. Just accurate, instant answers.
+    longDescription: `Clark connects to your Shopify or WooCommerce store before he handles a single customer. When someone emails about their order, Clark already knows their full purchase history, shipping status, and any previous support interactions. No copy-pasting from dashboards. No "let me look that up" delays. Just accurate, instant answers.
 
 He handles the full volume of support that would otherwise require a dedicated team. Order status inquiries, tracking questions, return requests, exchange processing, product questions, complaints, and general support. Most tickets resolve without any human involvement. For complex cases such as returns outside policy, disputes, or unusual situations, Clark flags them for your review with a complete summary so you can resolve them in under a minute.
 
@@ -507,7 +507,7 @@ Clark works across every channel your customers use. Email, live chat, Instagram
     sections: [
       {
         heading: 'How does an AI customer service agent work?',
-        body: `Clark connects to your Shopify store, your helpdesk, and your communication channels through their official APIs. Before he answers a single ticket, he has full visibility into customer order history, fulfilment status, returns history, and previous support interactions. From there he runs continuously. Inbound messages get triaged, answered, escalated, or resolved end to end. The work happens around the clock with no shift changes, no hand-offs, and no information loss between agents.`,
+        body: `Clark connects to your Shopify or WooCommerce store, your helpdesk, and your communication channels through their official APIs. Before he answers a single ticket, he has full visibility into customer order history, fulfilment status, returns history, and previous support interactions. From there he runs continuously. Inbound messages get triaged, answered, escalated, or resolved end to end. The work happens around the clock with no shift changes, no hand-offs, and no information loss between agents.`,
       },
       {
         heading: 'Can AI handle customer service for Shopify stores?',
@@ -717,7 +717,7 @@ She coordinates with our SEO agent so every piece is structured to rank. She bri
     tagline: 'The highest-engagement channel in marketing, automated end to end.',
     avatar: '/Bruce.png',
     color: '#27AE60',
-    description: 'Meet Bruce. Bruce connects to Postscript, Klaviyo SMS, Attentive, OneSignal, and your Shopify store. He builds compliant opt-in flows, ships behavior-triggered SMS and push, runs promotional campaigns, and recovers carts and lapsed subscribers across text and push. Every message is timed, segmented, and compliance-checked before it sends. He does not sleep. He does not stop.',
+    description: 'Meet Bruce. Bruce connects to Postscript, Klaviyo SMS, Attentive, OneSignal, and your Shopify or WooCommerce store. He builds compliant opt-in flows, ships behavior-triggered SMS and push, runs promotional campaigns, and recovers carts and lapsed subscribers across text and push. Every message is timed, segmented, and compliance-checked before it sends. He does not sleep. He does not stop.',
     updated: '2026-04-23',
     tldr: [
       'AI SMS marketing and web push agent for Shopify and DTC brands',
@@ -937,7 +937,7 @@ When a negative review does arrive, Vera responds publicly and professionally. S
     tagline: 'More revenue from the traffic you already have.',
     avatar: '/Evie.png',
     color: '#F39C12',
-    description: 'Meet Eve. Eve connects directly to Google Analytics 4, your heatmap tool, and your Shopify store. She maps your full conversion funnel, diagnoses exactly where revenue is leaking, runs structured A/B tests to fix it, and ships winners. Compounding lifts at every step. She does not sleep. She does not stop.',
+    description: 'Meet Eve. Eve connects directly to Google Analytics 4, your heatmap tool, and your Shopify or WooCommerce store. She maps your full conversion funnel, diagnoses exactly where revenue is leaking, runs structured A/B tests to fix it, and ships winners. Compounding lifts at every step. She does not sleep. She does not stop.',
     updated: '2026-04-23',
     tldr: [
       'AI conversion rate optimization for Shopify, WooCommerce, and DTC brands',
@@ -954,7 +954,7 @@ She runs structured A/B tests simultaneously, tracks statistical significance, a
     sections: [
       {
         heading: 'How does an AI CRO agent work?',
-        body: `Eve connects to Google Analytics 4, your heatmap and session recording tool, your A/B testing platform, and your Shopify store through their official APIs. From there she runs continuously. Funnel mapping, drop-off diagnosis, hypothesis development, test design, traffic allocation, statistical significance monitoring, and winner implementation are all handled in a single workflow. The work happens around the clock, so winning variants ship the moment significance is reached rather than waiting for next week\'s strategy meeting.`,
+        body: `Eve connects to Google Analytics 4, your heatmap and session recording tool, your A/B testing platform, and your Shopify or WooCommerce store through their official APIs. From there she runs continuously. Funnel mapping, drop-off diagnosis, hypothesis development, test design, traffic allocation, statistical significance monitoring, and winner implementation are all handled in a single workflow. The work happens around the clock, so winning variants ship the moment significance is reached rather than waiting for next week\'s strategy meeting.`,
       },
       {
         heading: 'How does Eve increase my Shopify conversion rate?',
