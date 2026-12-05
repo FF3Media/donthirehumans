@@ -113,8 +113,8 @@ export default function FieldWaves() {
         position: 'absolute', top: 0, left: 0, right: 0, height: '100vh', minHeight: '640px', zIndex: -1,
         pointerEvents: 'none', opacity: 0, transition: 'opacity 1200ms ease',
         // Quiet zone around the headline and button: the field fades out there.
-        WebkitMaskImage: 'radial-gradient(ellipse 55% 42% at 50% 50%, transparent 0%, rgba(0,0,0,.25) 55%, #000 100%)',
-        maskImage: 'radial-gradient(ellipse 55% 42% at 50% 50%, transparent 0%, rgba(0,0,0,.25) 55%, #000 100%)',
+        WebkitMaskImage: 'radial-gradient(ellipse 55% 42% at 50% 50%, transparent 0%, color-mix(in srgb, currentColor 25%, transparent) 55%, currentColor 100%)',
+        maskImage: 'radial-gradient(ellipse 55% 42% at 50% 50%, transparent 0%, color-mix(in srgb, currentColor 25%, transparent) 55%, currentColor 100%)',
       }}
     />
   )
