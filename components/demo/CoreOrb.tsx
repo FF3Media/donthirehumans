@@ -11,7 +11,11 @@ import { useEffect, useRef } from 'react'
 
 const THREE_URL = 'https://unpkg.com/three@0.160.0/build/three.module.js'
 
-export default function CoreOrb() {
+// faces: sample 4 (Frank, Dec 5: "push the team"). The orb Frank liked, pushed further: the real team orbits the core as
+// small portraits, and each finished task travels into the core and makes it glow. The same orb, now visibly your team.
+const FACES = ['/Emmy.png', '/Musa.png', '/Barry.png', '/Chris.png', '/Hannah.png', '/Bruce.png', '/Vera.png'] // the agents in the hero's team row
+
+export default function CoreOrb({ faces = false }: { faces?: boolean }) {
   const ref = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -85,17 +89,24 @@ export default function CoreOrb() {
 
       const zero = new THREE.Vector3()
       const agents = Array.from({ length: 7 }, (_, i) => {
-        const rad = 2.45 + (i % 3) * 0.42
+        const rad = faces ? 3.2 + (i % 3) * 0.55 : 2.45 + (i % 3) * 0.42 // faces orbit wider, out around the words
         const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(rnd(-0.7, 0.7), rnd(0, 3), rnd(-0.5, 0.5)))
         const ring = new THREE.Line(
           new THREE.BufferGeometry().setFromPoints(new THREE.EllipseCurve(0, 0, rad, rad).getPoints(160).map((p: { x: number; y: number }) => new THREE.Vector3(p.x, 0, p.y))),
           new THREE.LineBasicMaterial({ color: 0x2b8cff, transparent: true, opacity: 0.13, blending: ADD }))
         ring.quaternion.copy(q); world.add(ring)
-        const node = sprite(0.55, 1); world.add(node)
+        const node = sprite(faces ? 0.35 : 0.55, 1); world.add(node)
+        let img: HTMLImageElement | null = null
+        if (faces) {
+          img = document.createElement('img')
+          img.src = FACES[i]; img.alt = ''
+          img.style.cssText = 'position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;border:1.5px solid color-mix(in srgb, var(--color-accent-on-dark) 60%, transparent);background:var(--color-dim);will-change:transform,opacity;transition:opacity .6s ease;'
+          wrap.appendChild(img)
+        }
         const lg = new THREE.BufferGeometry().setFromPoints([zero.clone(), zero.clone()])
         const link = new THREE.Line(lg, new THREE.LineBasicMaterial({ color: 0x5aaeff, transparent: true, opacity: 0, blending: ADD })); world.add(link)
         const pulse = sprite(0.28, 0); world.add(pulse)
-        return { r: rad, q, sp: (0.1 + i * 0.012) * (i % 2 ? 1 : -1) * 0.9, ph: (i / 7) * 6.283, node, link, lg, pulse, next: 1.5 + i * 0.55, k: -1 }
+        return { r: rad, q, sp: (0.1 + i * 0.012) * (i % 2 ? 1 : -1) * 0.9, ph: (i / 7) * 6.283, node, link, lg, pulse, next: 1.5 + i * 0.55, k: -1, img }
       })
 
       let W = 1, H = 1, scale = 1
@@ -111,8 +122,20 @@ export default function CoreOrb() {
       size()
       addEventListener('resize', size)
 
+      // The hero's words and button, measured so the faces can fade out of their way.
+      let boxes: { left: number; right: number; top: number; bottom: number; big: boolean; pad: number }[] = []
+      const measure = () => {
+        const o = wrap.getBoundingClientRect()
+        const hero = document.querySelector('section[aria-label="Hero"]')
+        boxes = hero ? Array.from(hero.querySelectorAll('h1, p, a')).map((el) => {
+          const r = el.getBoundingClientRect()
+          return { left: r.left - o.left, right: r.right - o.left, top: r.top - o.top, bottom: r.bottom - o.top, big: el.tagName === 'H1', pad: el.tagName === 'A' ? 110 : 22 }
+        }) : []
+      }
+      measure()
+      const mt = faces ? window.setInterval(measure, 1000) : 0
       let flare = 0, visible = true, raf = 0
-      const v = new THREE.Vector3(), t0 = performance.now()
+      const v = new THREE.Vector3(), wp = new THREE.Vector3(), t0 = performance.now()
       const render = (t: number) => {
         const e = 1 - Math.pow(1 - Math.min(1, t / 2.2), 3)
         world.scale.setScalar(scale * (0.55 + 0.45 * e))
@@ -132,6 +155,18 @@ export default function CoreOrb() {
             if (a.k >= 1) { flare = 1; a.k = -1; a.next = t + rnd(2.5, 6); a.link.material.opacity = 0 }
           }
           a.node.material.opacity = e
+          if (a.img) {
+            a.node.getWorldPosition(wp); const d = wp.distanceTo(camera.position); wp.project(camera)
+            const sx = ((wp.x + 1) / 2) * W, sy = ((1 - wp.y) / 2) * H
+            const behind = d > camera.position.z - world.position.z + 0.4
+            const sc = (W < 900 ? 0.8 : 1) * (behind ? 0.8 : 1) * (a.k >= 0 ? 1.12 : 1)
+            a.img.style.transform = `translate(${sx - 18}px, ${sy - 18}px) scale(${sc})`
+            // Faces never sit on the words: inside the text block they fade almost out.
+            // Behind the big headline a face may show faintly; behind small text or the button it all but disappears.
+            const hit = boxes.find((b) => sx > b.left - b.pad && sx < b.right + b.pad && sy > b.top - b.pad && sy < b.bottom + b.pad)
+            const inText = hit ? (hit.big ? 0.4 : 0.06) : 1
+            a.img.style.opacity = String((behind ? 0.35 : 0.85) * inText * e)
+          }
         }
         renderer.render(scene, camera)
       }
@@ -145,6 +180,7 @@ export default function CoreOrb() {
       wrap.style.opacity = '0.6' // dimmed: a backdrop, never louder than the button
 
       cleanup = () => {
+        agents.forEach((a) => a.img?.remove()); clearInterval(mt)
         cancelAnimationFrame(raf); io.disconnect(); removeEventListener('resize', size)
         renderer.dispose(); renderer.domElement.remove()
       }
@@ -166,7 +202,7 @@ export default function CoreOrb() {
       ref={ref}
       aria-hidden="true"
       className="core-orb"
-      style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '100vh', minHeight: '640px', zIndex: -1, pointerEvents: 'none', opacity: 0, transition: 'opacity 1200ms ease' }}
+      style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '100vh', minHeight: '640px', zIndex: -1, pointerEvents: 'none', overflow: 'hidden', opacity: 0, transition: 'opacity 1200ms ease' }}
     />
   )
 }
