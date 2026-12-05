@@ -59,7 +59,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'How much should an ecommerce brand spend on marketing?',
-        body: `DTC brands typically spend between 15 and 30 percent of revenue on marketing depending on stage and category. Early-stage brands spend more on acquisition. Mature brands shift more toward retention and brand. The bigger problem most brands have is not budget size but allocation. Money goes into channels that look busy rather than channels that compound. Frank Media starts every engagement with a free audit that maps your current spend against expected return per channel, then recommends the employee stack that closes the biggest gap first.`,
+        body: `DTC brands typically spend between 15 and 30 percent of revenue on marketing depending on stage and category. Early-stage brands spend more on acquisition. Mature brands shift more toward retention and brand. The bigger problem most brands have is not budget size but allocation. Money goes into channels that look busy rather than channels that compound. Frank Media starts every engagement with a free AI plan that maps your current spend against expected return per channel, then recommends the employee stack that closes the biggest gap first.`,
       },
       {
         heading: 'What does Frank Media replace for an ecommerce brand?',
@@ -101,7 +101,7 @@ export const industries: Industry[] = [
       },
       {
         question: 'Which agents should an ecommerce brand start with?',
-        answer: 'For most DTC brands the highest-leverage starting stack is the email agent, the paid search agent, and the SEO agent. Email captures revenue from existing traffic, paid drives acquisition, and SEO builds the long-term traffic moat. Brands with strong existing traffic should add the CRO agent. Brands with significant repeat purchase potential should add the SMS agent. The free audit recommends the exact starting stack for your business.',
+        answer: 'For most DTC brands the highest-leverage starting stack is the email agent, the paid search agent, and the SEO agent. Email captures revenue from existing traffic, paid drives acquisition, and SEO builds the long-term traffic moat. Brands with strong existing traffic should add the CRO agent. Brands with significant repeat purchase potential should add the SMS agent. The free AI plan recommends the exact starting stack for your business.',
       },
       {
         question: 'Can Frank Media manage paid ad spend for ecommerce?',
@@ -201,7 +201,7 @@ export const industries: Industry[] = [
       },
       {
         question: 'How long does it take to rank for "roofer near me"?',
-        answer: 'Paid channels like Local Services Ads and Google Search Ads can put you at the top within days. Organic Map Pack ranking for "roofer near me" typically takes two to four months of consistent work on your Google Business Profile, reviews, service-area pages, and local citations. The timeline depends heavily on how competitive your market is and how strong your review profile is. The free audit estimates a realistic timeline for your specific city.',
+        answer: 'Paid channels like Local Services Ads and Google Search Ads can put you at the top within days. Organic Map Pack ranking for "roofer near me" typically takes two to four months of consistent work on your Google Business Profile, reviews, service-area pages, and local citations. The timeline depends heavily on how competitive your market is and how strong your review profile is. The free AI plan estimates a realistic timeline for your specific city.',
       },
       {
         question: 'Can Frank Media track which marketing actually produces roofing jobs?',
@@ -213,7 +213,7 @@ export const industries: Industry[] = [
       },
       {
         question: 'Which agents should a roofing company start with?',
-        answer: 'For most roofers the highest-leverage starting stack is the paid search agent for Local Services Ads and Google Ads, the reputation agent for review generation, and the SEO agent for Map Pack and local ranking. Add the CRO agent if your website is not converting the traffic you already get, and the SMS agent to follow up on estimates fast. The free audit recommends the exact starting stack based on your market and how you currently get leads.',
+        answer: 'For most roofers the highest-leverage starting stack is the paid search agent for Local Services Ads and Google Ads, the reputation agent for review generation, and the SEO agent for Map Pack and local ranking. Add the CRO agent if your website is not converting the traffic you already get, and the SMS agent to follow up on estimates fast. The free AI plan recommends the exact starting stack based on your market and how you currently get leads.',
       },
     ],
   },

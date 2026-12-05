@@ -499,7 +499,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                       color: '#fff',
                       letterSpacing: '-0.01em',
                     }}>
-                      Run my free audit
+                      Get my free AI plan
                     </span>
                     <span style={{
                       fontFamily: 'var(--font-display)',
@@ -507,7 +507,7 @@ export default function AgentChat({ slug, name, role, avatar, color }: Props) {
                       color: 'rgba(255,255,255,0.55)',
                       letterSpacing: '-0.005em',
                     }}>
-                      Connect Google Ads, GA4 & Meta
+                      Includes a review of your Google Ads, GA4 and Meta
                     </span>
                   </div>
                   <span style={{

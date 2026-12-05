@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import CallPromise from '@/components/CallPromise'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
@@ -239,6 +240,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                   Get my free AI plan
                 </Link>
               </div>
+              <CallPromise dark align="left" />
             </div>
 
             {/* Right — avatar + metrics */}
@@ -834,6 +836,7 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
             >
               Get my free AI plan
             </Link>
+            <CallPromise dark />
           </div>
         </section>
 

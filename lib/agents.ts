@@ -127,7 +127,7 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
       },
       {
         question: 'How long does SEO take to work?',
-        answer: 'Michael does not sell timelines. The honest answer is that technical fixes can move rankings within days, on-page optimization usually shows in weeks, and authority building compounds over months. Because Michael does not sleep and does not stop, the cumulative output in any given period is significantly higher than a human team. The free audit shows you exactly where your fastest wins are.',
+        answer: 'Michael does not sell timelines. The honest answer is that technical fixes can move rankings within days, on-page optimization usually shows in weeks, and authority building compounds over months. Because Michael does not sleep and does not stop, the cumulative output in any given period is significantly higher than a human team. The free AI plan shows you exactly where your fastest wins are.',
       },
       {
         question: 'How much does an AI SEO agent cost?',
@@ -221,7 +221,7 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
     faqs: [
       {
         question: 'How do I increase my Klaviyo revenue?',
-        answer: 'The fastest path is fixing the flow architecture. Most brands run three flows when they should run twelve. Adding browse abandonment, replenishment, VIP, winback, and post-purchase education flows typically captures 30 to 50 percent more revenue from the same list. Emmy audits your account, identifies where the gaps are, and builds the missing flows. The free audit shows you exactly which flows would move the needle for your store.',
+        answer: 'The fastest path is fixing the flow architecture. Most brands run three flows when they should run twelve. Adding browse abandonment, replenishment, VIP, winback, and post-purchase education flows typically captures 30 to 50 percent more revenue from the same list. Emmy audits your account, identifies where the gaps are, and builds the missing flows. The free AI plan shows you exactly which flows would move the needle for your store.',
       },
       {
         question: 'What is email-attributed revenue and what is a good benchmark?',

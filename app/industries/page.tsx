@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import CallPromise from '@/components/CallPromise'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
@@ -171,6 +172,7 @@ export default function IndustriesPage() {
           }}>
             Get my free AI plan
           </Link>
+          <CallPromise dark />
         </section>
 
       </main>

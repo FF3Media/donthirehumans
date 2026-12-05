@@ -12,7 +12,7 @@ const BOOKING_URL = ''
 // Per-agent audit prefill copy. Add an entry as each agent's connector
 // stack goes live. Currently: Musa only.
 const AUDIT_PREFILL: Record<string, string> = {
-  'paid-search-agent': "I'd like Musa to run a free paid-media audit. Please connect to my Google Ads, GA4, and Meta Ads accounts and send back the breakdown.",
+  'paid-search-agent': "I'd like Musa to review my paid ads as part of my free AI plan. Please connect to my Google Ads, GA4, and Meta Ads accounts.",
 }
 
 export default function ContactPage() {
@@ -95,7 +95,7 @@ export default function ContactPage() {
                     color: 'var(--color-text)',
                     letterSpacing: '-0.01em',
                   }}>
-                    <strong>{auditAgent.name}</strong> ({auditAgent.role}) will run your audit. Just fill in your details below.
+                    <strong>{auditAgent.name}</strong> ({auditAgent.role}) will review your ad accounts for your free AI plan. Just fill in your details below.
                   </span>
                 </div>
               )}

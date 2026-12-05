@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import CallPromise from '@/components/CallPromise'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
@@ -189,6 +190,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
               Meet the agents
             </Link>
           </div>
+          <CallPromise dark align="left" />
         </section>
 
         <article style={{ maxWidth: '760px', margin: '0 auto', padding: '0 clamp(24px, 5vw, 80px)' }}>
@@ -498,6 +500,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
           }}>
             Get my free AI plan
           </Link>
+          <CallPromise dark />
         </section>
 
       </main>
