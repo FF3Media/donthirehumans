@@ -146,7 +146,7 @@ export default function SolutionSection() {
             MEET YOUR NEW MARKETING DEPARTMENT.
           </h2>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '13px', color: 'var(--color-muted)', lineHeight: 1.7, marginBottom: '8px' }}>
-            Two AI agents. Fully managed. Results in 30 days.
+            Two AI employees. Fully managed. Results in 30 days.
           </p>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-accent)', letterSpacing: '0.08em' }}>
             We handle everything. You approve nothing.

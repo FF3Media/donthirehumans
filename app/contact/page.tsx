@@ -1,14 +1,36 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
+import { getAgentBySlug } from '@/lib/agents'
+
+// Per-agent audit prefill copy. Add an entry as each agent's connector
+// stack goes live. Currently: Musa only.
+const AUDIT_PREFILL: Record<string, string> = {
+  'paid-search-agent': "I'd like Musa to run a free paid-media audit. Please connect to my Google Ads, GA4, and Meta Ads accounts and send back the breakdown.",
+}
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(false)
   const [form, setForm] = useState({ name: '', email: '', brand: '', revenue: '', message: '' })
+  const [auditAgent, setAuditAgent] = useState<{ name: string; role: string; color: string } | null>(null)
+
+  // Prefill from ?agent=<slug>&intent=audit (used by chat audit CTA).
+  // Read from window to avoid the useSearchParams Suspense requirement.
+  useEffect(() => {
+    if (typeof window === 'undefined') return
+    const params = new URLSearchParams(window.location.search)
+    const slug = params.get('agent')
+    const intent = params.get('intent')
+    if (slug && intent === 'audit' && AUDIT_PREFILL[slug]) {
+      const agent = getAgentBySlug(slug)
+      if (agent) setAuditAgent({ name: agent.name, role: agent.role, color: agent.color })
+      setForm((f) => f.message ? f : { ...f, message: AUDIT_PREFILL[slug] })
+    }
+  }, [])
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setForm({ ...form, [e.target.name]: e.target.value })
@@ -51,6 +73,28 @@ export default function ContactPage() {
 
           {!submitted ? (
             <>
+              {auditAgent && (
+                <div style={{
+                  display: 'flex', alignItems: 'center', gap: '12px',
+                  padding: '14px 16px', marginBottom: '24px',
+                  borderRadius: '14px',
+                  backgroundColor: `${auditAgent.color}10`,
+                  border: `1px solid ${auditAgent.color}40`,
+                }}>
+                  <span style={{
+                    width: '8px', height: '8px', borderRadius: '50%',
+                    backgroundColor: auditAgent.color, flexShrink: 0,
+                  }} />
+                  <span style={{
+                    fontFamily: 'var(--font-display)',
+                    fontSize: '13px',
+                    color: 'var(--color-text)',
+                    letterSpacing: '-0.01em',
+                  }}>
+                    <strong>{auditAgent.name}</strong> ({auditAgent.role}) will run your audit. Just fill in your details below.
+                  </span>
+                </div>
+              )}
               <div style={{ marginBottom: 'clamp(32px, 4vw, 48px)' }}>
                 <p style={{
                   fontFamily: 'var(--font-display)',
@@ -82,7 +126,7 @@ export default function ContactPage() {
                   lineHeight: 1.6,
                   letterSpacing: '-0.01em',
                 }}>
-                  Fill this in and we&apos;ll be in touch right away with a tailored breakdown of where AI agents can drive the most impact for your brand.
+                  Fill this in and we&apos;ll be in touch right away with a tailored breakdown of where AI employees can drive the most impact for your brand.
                 </p>
               </div>
 

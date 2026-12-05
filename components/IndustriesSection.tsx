@@ -10,19 +10,19 @@ const industries = [
     label: 'Real Estate',
     heading: 'Close more deals.',
     headingAccent: 'Zero overhead.',
-    subtext: 'AI agents that handle your leads, listings, and client communication around the clock.',
+    subtext: 'AI employees that handle your leads, listings, and client communication around the clock.',
     agents: [
       {
-        name: 'Maya',
+        name: 'John',
         role: 'Lead Nurture Agent',
-        description: 'Maya follows up with every inbound lead instantly. She qualifies, nurtures, and books viewings while you focus on closing.',
-        avatar: '/Maya.png',
+        description: 'John follows up with every inbound lead instantly. He qualifies, nurtures, and books viewings while you focus on closing.',
+        avatar: '/John.png',
       },
       {
-        name: 'Leo',
+        name: 'Michelle',
         role: 'Listing Agent',
-        description: 'Leo writes compelling listing descriptions, optimises for search, and keeps your property pages performing 24/7.',
-        avatar: '/Leo.png',
+        description: 'Michelle writes compelling listing descriptions, optimizes for search, and keeps your property pages performing 24/7.',
+        avatar: '/Michelle.png',
       },
       {
         name: 'Nina',
@@ -37,13 +37,13 @@ const industries = [
     label: 'Skilled Trades',
     heading: 'More jobs booked.',
     headingAccent: 'Zero missed calls.',
-    subtext: 'AI agents built for plumbers, electricians, HVAC, and contractors. Never lose a job to a missed inquiry again.',
+    subtext: 'AI employees built for plumbers, electricians, HVAC, and contractors. Never lose a job to a missed inquiry again.',
     agents: [
       {
-        name: 'Dex',
+        name: 'Richard',
         role: 'Receptionist & Booking Agent',
-        description: 'Dex answers every call, text, and form submission instantly. He qualifies the job, gives an estimate range, and books it straight into your calendar. No missed leads. Ever.',
-        avatar: '/Clark.png',
+        description: 'Richard answers every call, text, and form submission instantly. He qualifies the job, gives an estimate range, and books it straight into your calendar. No missed leads. Ever.',
+        avatar: '/Richard.png',
       },
       {
         name: 'Vera',
@@ -52,10 +52,10 @@ const industries = [
         avatar: '/Vera.png',
       },
       {
-        name: 'Rex',
+        name: 'Chris',
         role: 'Follow-up & Retention Agent',
-        description: 'Rex keeps past customers warm with seasonal reminders, service check-ins, and upsell offers. More repeat jobs, more referrals, more revenue from the customers you already have.',
-        avatar: '/Barry.png',
+        description: 'Chris keeps past customers warm with seasonal reminders, service check-ins, and upsell offers. More repeat jobs, more referrals, more revenue from the customers you already have.',
+        avatar: '/Chris.png',
       },
     ],
   },
@@ -69,13 +69,13 @@ const industries = [
       {
         name: 'Emmy',
         role: 'Email Marketing Agent',
-        description: 'Emmy builds, sends, and optimises your entire email programme. From welcome flows to win-back campaigns. Revenue while you sleep.',
+        description: 'Emmy builds, sends, and optimizes your entire email program. From welcome flows to win-back campaigns. Revenue while you sleep.',
         avatar: '/Emmy.png',
       },
       {
-        name: 'Frank',
+        name: 'Michael',
         role: 'SEO & GEO Agent',
-        description: 'Frank dominates traditional search and AI search. Ranking on Google while getting your brand cited in ChatGPT and Perplexity.',
+        description: 'Michael dominates traditional search and AI search. Ranking on Google while getting your brand cited in ChatGPT and Perplexity.',
         avatar: '/Frank.png',
       },
       {

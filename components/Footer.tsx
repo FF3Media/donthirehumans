@@ -91,8 +91,6 @@ export default function Footer() {
               COMPANY
             </div>
             {[
-              { label: 'How It Works', href: '/#how-it-works' },
-              { label: 'Pricing', href: '/#pricing' },
               { label: 'Blog', href: '/blog' },
               { label: 'Book an Audit', href: '/contact' },
             ].map((item) => (
@@ -166,7 +164,7 @@ export default function Footer() {
               lineHeight: 1.7,
             }}
           >
-            © 2026 Frank Media. No humans were employed in the making of this website.
+            © 2026 Frank Media.
           </p>
         </div>
       </div>

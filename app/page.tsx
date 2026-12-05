@@ -7,11 +7,7 @@ import ReviewsSection from '@/components/ReviewsSection'
 import AgentsSection from '@/components/AgentsSection'
 import IndustriesSection from '@/components/IndustriesSection'
 import UrgencySection from '@/components/UrgencySection'
-import ComparisonSection from '@/components/ComparisonSection'
-import StatSection from '@/components/StatSection'
-import ProofSection from '@/components/ProofSection'
-import HowItWorks from '@/components/HowItWorks'
-import Pricing from '@/components/Pricing'
+import IntegrationsSection from '@/components/IntegrationsSection'
 import FinalCTA from '@/components/FinalCTA'
 import Footer from '@/components/Footer'
 
@@ -25,11 +21,7 @@ export default function Home() {
       <IndustriesSection />
       <AgentsSection />
       <BrandsSection />
-      <StatSection />
-      <ComparisonSection />
-      <ProofSection />
-      <HowItWorks />
-      <Pricing />
+      <IntegrationsSection />
       <FinalCTA />
       <Footer />
     </main>

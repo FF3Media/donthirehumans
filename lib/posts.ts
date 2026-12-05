@@ -148,13 +148,13 @@ export const posts: Post[] = [
 
 <p>This isn't a criticism of agencies. It's the economics of the model. At $10,000/month, with agency overhead and margin, you can afford about 15–20 hours of actual work per month. That's the math.</p>
 
-<h2>What AI agents actually cost</h2>
+<h2>What AI employees actually cost</h2>
 
 <p>Frank Media's email agent: $1,200/month. That's it. It runs your email operation — flows, campaigns, segmentation, reporting — 24 hours a day. It doesn't bill for hours. It doesn't go on vacation. It doesn't quit.</p>
 
 <p>The Growth Bundle (email + SEO + GEO): $2,500/month. Full execution across your two most important owned channels, fully managed.</p>
 
-<p>The question isn't whether AI agents are as good as a great agency. The question is whether they're better than what you're actually getting — a stretched junior team working from templates, costing you $8,000–$25,000 a month, plus your time, plus the ramp, plus the turnover.</p>
+<p>The question isn't whether AI employees are as good as a great agency. The question is whether they're better than what you're actually getting — a stretched junior team working from templates, costing you $8,000–$25,000 a month, plus your time, plus the ramp, plus the turnover.</p>
 
 <p>For most brands at $1M–$10M ARR, the answer is yes.</p>
 
@@ -167,13 +167,13 @@ export const posts: Post[] = [
   },
   {
     slug: '5-signs-your-dtc-brand-is-ready-for-ai-agents',
-    title: '5 Signs Your DTC Brand Is Ready for AI Agents',
+    title: '5 Signs Your DTC Brand Is Ready for AI Employees',
     date: 'March 27, 2026',
     category: 'AI Strategy',
-    excerpt: 'AI agents aren\'t right for every brand at every stage. Here\'s how to know if you\'re in the window where they create a real competitive edge.',
+    excerpt: 'AI employees aren\'t right for every brand at every stage. Here\'s how to know if you\'re in the window where they create a real competitive edge.',
     readTime: '4 min read',
     content: `
-<p>AI agents aren't a magic fix. They work extraordinarily well for brands in a specific zone — and less well outside of it. Here's how to know if you're in that zone.</p>
+<p>AI employees aren't a magic fix. They work extraordinarily well for brands in a specific zone — and less well outside of it. Here's how to know if you're in that zone.</p>
 
 <h2>1. You're doing $500K+ in annual revenue</h2>
 
@@ -183,7 +183,7 @@ export const posts: Post[] = [
 
 <h2>2. You have a real product and genuine customers</h2>
 
-<p>AI agents amplify what's already working. They can't create demand for a product that people don't want, and they can't manufacture authentic customer sentiment. If your product has real customers who actually love it, agents can systematically capture more of the value you're already generating. If the fundamentals aren't there, no amount of email optimization will fix it.</p>
+<p>AI employees amplify what's already working. They can't create demand for a product that people don't want, and they can't manufacture authentic customer sentiment. If your product has real customers who actually love it, agents can systematically capture more of the value you're already generating. If the fundamentals aren't there, no amount of email optimization will fix it.</p>
 
 <h2>3. You're paying for execution you're not getting</h2>
 
@@ -195,7 +195,7 @@ export const posts: Post[] = [
 
 <h2>5. You're thinking in years, not sprints</h2>
 
-<p>The biggest returns from AI agents come from compounding. An email flow that runs for 18 months generates more revenue than one that runs for 3 months — obviously. SEO content published consistently for a year builds domain authority that paid traffic can't buy.</p>
+<p>The biggest returns from AI employees come from compounding. An email flow that runs for 18 months generates more revenue than one that runs for 3 months — obviously. SEO content published consistently for a year builds domain authority that paid traffic can't buy.</p>
 
 <p>Brands that think in campaigns and sprints don't get the full value. Brands that think in systems and compounding do. If you're willing to commit to a channel for 12+ months and let it build, agents are exceptionally powerful.</p>
 

@@ -102,6 +102,16 @@ body::before {
   color: var(--color-text);
 }
 
+/* Agent hub card hover states */
+.agent-hub-card:hover {
+  border-color: rgba(255,255,255,0.2) !important;
+  background-color: rgba(255,255,255,0.07) !important;
+}
+.agent-back:hover {
+  color: rgba(255,255,255,0.8) !important;
+  border-color: rgba(255,255,255,0.18) !important;
+}
+
 /* Focus states */
 a:focus-visible,
 button:focus-visible {
@@ -120,4 +130,20 @@ button:focus-visible {
   .step-connector-line {
     display: none !important;
   }
+}
+
+/* Hide native details marker (Safari/WebKit) — we render a custom + indicator */
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details > summary {
+  list-style: none;
+}
+details[open] > summary > span[aria-hidden="true"] {
+  transform: rotate(45deg);
+  display: inline-block;
+}
+details > summary > span[aria-hidden="true"] {
+  transition: transform 200ms ease;
+  display: inline-block;
 }

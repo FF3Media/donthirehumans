@@ -3,9 +3,39 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
-export default function Nav() {
+// Ordered by category search demand
+const agentLinks = [
+  { label: 'SEO & GEO', href: '/agents/seo-agent' },
+  { label: 'Email Marketing', href: '/agents/email-agent' },
+  { label: 'Content Marketing', href: '/agents/content-agent' },
+  { label: 'Paid Search', href: '/agents/paid-search-agent' },
+  { label: 'Social Media', href: '/agents/social-agent' },
+  { label: 'Reputation Management', href: '/agents/reputation-agent' },
+  { label: 'Customer Service', href: '/agents/customer-service-agent' },
+  { label: 'CRO', href: '/agents/cro-agent' },
+  { label: 'SMS & Push', href: '/agents/sms-agent' },
+]
+
+// Ordered by combined keyword cluster MSV (industry + marketing/agency)
+const industryLinks = [
+  { label: 'Ecommerce & DTC', href: '/industries/ecommerce' },
+  { label: 'Home Services & Trades', href: '/industries/home-services' },
+  { label: 'Healthcare & Medical', href: '/industries/healthcare' },
+  { label: 'Real Estate', href: '/industries/real-estate' },
+  { label: 'Law Firms & Legal', href: '/industries/legal' },
+  { label: 'Dental & Orthodontics', href: '/industries/dental' },
+]
+
+export default function Nav({ dark = false }: { dark?: boolean }) {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const [agentsOpen, setAgentsOpen] = useState(false)
+  const [industriesOpen, setIndustriesOpen] = useState(false)
+
+  // On dark pages: unscrolled = white text, scrolled = dark text (white bg)
+  // On light pages: always dark text
+  const textColor = (dark && !scrolled && !menuOpen) ? '#fff' : 'var(--color-text)'
+  const hamburgerColor = (dark && !scrolled && !menuOpen) ? '#fff' : 'var(--color-text)'
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20)
@@ -21,9 +51,8 @@ export default function Nav() {
   }, [menuOpen])
 
   const navLinks = [
+    { label: 'About', href: '/about' },
     { label: 'Blog', href: '/blog' },
-    { label: 'How It Works', href: '/#how-it-works' },
-    { label: 'Pricing', href: '/#pricing' },
   ]
 
   return (
@@ -54,10 +83,11 @@ export default function Nav() {
             style={{
               fontFamily: 'var(--font-display)',
               fontSize: '20px',
-              color: 'var(--color-text)',
+              color: textColor,
               letterSpacing: '-0.02em',
               fontWeight: 700,
               textDecoration: 'none',
+              transition: 'color 200ms ease',
             }}
           >
             Frank Media
@@ -65,6 +95,190 @@ export default function Nav() {
 
           {/* Desktop links */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '32px' }} className="nav-desktop">
+            {/* Agents dropdown */}
+            <div
+              style={{ position: 'relative' }}
+              onMouseEnter={() => setAgentsOpen(true)}
+              onMouseLeave={() => setAgentsOpen(false)}
+            >
+              <a
+                href="/agents"
+                style={{
+                  fontFamily: 'var(--font-display)',
+                  fontWeight: 500,
+                  fontSize: '14px',
+                  letterSpacing: '-0.01em',
+                  color: textColor,
+                  textDecoration: 'none',
+                  transition: 'opacity 200ms, color 200ms ease',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                }}
+                onMouseEnter={(e) => { e.currentTarget.style.opacity = '0.55' }}
+                onMouseLeave={(e) => { e.currentTarget.style.opacity = '1' }}
+              >
+                Agents
+                <span style={{ fontSize: '10px', opacity: 0.5, marginTop: '1px' }}>▾</span>
+              </a>
+              <AnimatePresence>
+                {agentsOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 8 }}
+                    transition={{ duration: 0.15 }}
+                    style={{
+                      position: 'absolute',
+                      top: 'calc(100% + 12px)',
+                      left: '50%',
+                      transform: 'translateX(-50%)',
+                      backgroundColor: '#fff',
+                      border: '1px solid rgba(0,0,0,0.1)',
+                      borderRadius: '16px',
+                      padding: '8px',
+                      minWidth: '240px',
+                      boxShadow: '0 8px 32px rgba(0,0,0,0.12)',
+                      zIndex: 100,
+                    }}
+                  >
+                    <a
+                      href="/agents"
+                      style={{
+                        display: 'block',
+                        padding: '8px 12px',
+                        fontFamily: 'var(--font-display)',
+                        fontWeight: 600,
+                        fontSize: '12px',
+                        color: 'var(--color-accent)',
+                        textDecoration: 'none',
+                        letterSpacing: '0.06em',
+                        textTransform: 'uppercase',
+                        borderBottom: '1px solid rgba(0,0,0,0.06)',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      All Agents →
+                    </a>
+                    {agentLinks.map((al) => (
+                      <a
+                        key={al.href}
+                        href={al.href}
+                        style={{
+                          display: 'block',
+                          padding: '8px 12px',
+                          fontFamily: 'var(--font-display)',
+                          fontWeight: 400,
+                          fontSize: '13px',
+                          color: 'var(--color-text)',
+                          textDecoration: 'none',
+                          borderRadius: '8px',
+                          transition: 'background 150ms',
+                          letterSpacing: '-0.01em',
+                        }}
+                        onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = 'rgba(0,0,0,0.04)' }}
+                        onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = 'transparent' }}
+                      >
+                        {al.label}
+                      </a>
+                    ))}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            {/* Industries dropdown */}
+            <div
+              style={{ position: 'relative' }}
+              onMouseEnter={() => setIndustriesOpen(true)}
+              onMouseLeave={() => setIndustriesOpen(false)}
+            >
+              <a
+                href="/industries"
+                style={{
+                  fontFamily: 'var(--font-display)',
+                  fontWeight: 500,
+                  fontSize: '14px',
+                  letterSpacing: '-0.01em',
+                  color: textColor,
+                  textDecoration: 'none',
+                  transition: 'opacity 200ms, color 200ms ease',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                }}
+                onMouseEnter={(e) => { e.currentTarget.style.opacity = '0.55' }}
+                onMouseLeave={(e) => { e.currentTarget.style.opacity = '1' }}
+              >
+                Industries
+                <span style={{ fontSize: '10px', opacity: 0.5, marginTop: '1px' }}>▾</span>
+              </a>
+              <AnimatePresence>
+                {industriesOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 8 }}
+                    transition={{ duration: 0.15 }}
+                    style={{
+                      position: 'absolute',
+                      top: 'calc(100% + 12px)',
+                      left: '50%',
+                      transform: 'translateX(-50%)',
+                      backgroundColor: '#fff',
+                      border: '1px solid rgba(0,0,0,0.1)',
+                      borderRadius: '16px',
+                      padding: '8px',
+                      minWidth: '240px',
+                      boxShadow: '0 8px 32px rgba(0,0,0,0.12)',
+                      zIndex: 100,
+                    }}
+                  >
+                    <a
+                      href="/industries"
+                      style={{
+                        display: 'block',
+                        padding: '8px 12px',
+                        fontFamily: 'var(--font-display)',
+                        fontWeight: 600,
+                        fontSize: '12px',
+                        color: 'var(--color-accent)',
+                        textDecoration: 'none',
+                        letterSpacing: '0.06em',
+                        textTransform: 'uppercase',
+                        borderBottom: '1px solid rgba(0,0,0,0.06)',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      All Industries →
+                    </a>
+                    {industryLinks.map((il) => (
+                      <a
+                        key={il.href}
+                        href={il.href}
+                        style={{
+                          display: 'block',
+                          padding: '8px 12px',
+                          fontFamily: 'var(--font-display)',
+                          fontWeight: 400,
+                          fontSize: '13px',
+                          color: 'var(--color-text)',
+                          textDecoration: 'none',
+                          borderRadius: '8px',
+                          transition: 'background 150ms',
+                          letterSpacing: '-0.01em',
+                        }}
+                        onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = 'rgba(0,0,0,0.04)' }}
+                        onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = 'transparent' }}
+                      >
+                        {il.label}
+                      </a>
+                    ))}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
             {navLinks.map(link => (
               <a
                 key={link.label}
@@ -74,9 +288,9 @@ export default function Nav() {
                   fontWeight: 500,
                   fontSize: '14px',
                   letterSpacing: '-0.01em',
-                  color: 'var(--color-text)',
+                  color: textColor,
                   textDecoration: 'none',
-                  transition: 'opacity 200ms',
+                  transition: 'opacity 200ms, color 200ms ease',
                 }}
                 onMouseEnter={(e) => { e.currentTarget.style.opacity = '0.55' }}
                 onMouseLeave={(e) => { e.currentTarget.style.opacity = '1' }}
@@ -109,23 +323,8 @@ export default function Nav() {
             </a>
           </div>
 
-          {/* Mobile right side — CTA + hamburger */}
+          {/* Mobile right side — hamburger */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }} className="nav-mobile">
-            <a
-              href="/contact"
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 500,
-                fontSize: '13px',
-                color: '#fff',
-                backgroundColor: 'var(--color-accent)',
-                padding: '8px 16px',
-                borderRadius: '980px',
-                textDecoration: 'none',
-              }}
-            >
-              Book Audit
-            </a>
             {/* Hamburger */}
             <button
               onClick={() => setMenuOpen(!menuOpen)}
@@ -143,15 +342,15 @@ export default function Nav() {
             >
               <motion.span
                 animate={menuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }}
-                style={{ display: 'block', height: '2px', backgroundColor: 'var(--color-text)', borderRadius: '2px', transformOrigin: 'center' }}
+                style={{ display: 'block', height: '2px', backgroundColor: hamburgerColor, borderRadius: '2px', transformOrigin: 'center', transition: 'background-color 200ms ease' }}
               />
               <motion.span
                 animate={menuOpen ? { opacity: 0 } : { opacity: 1 }}
-                style={{ display: 'block', height: '2px', backgroundColor: 'var(--color-text)', borderRadius: '2px' }}
+                style={{ display: 'block', height: '2px', backgroundColor: hamburgerColor, borderRadius: '2px', transition: 'background-color 200ms ease' }}
               />
               <motion.span
                 animate={menuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }}
-                style={{ display: 'block', height: '2px', backgroundColor: 'var(--color-text)', borderRadius: '2px', transformOrigin: 'center' }}
+                style={{ display: 'block', height: '2px', backgroundColor: hamburgerColor, borderRadius: '2px', transformOrigin: 'center', transition: 'background-color 200ms ease' }}
               />
             </button>
           </div>
@@ -181,13 +380,51 @@ export default function Nav() {
             }}
             className="nav-mobile"
           >
+            <motion.a
+              href="/agents"
+              initial={{ opacity: 0, x: -12 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0 }}
+              onClick={() => setMenuOpen(false)}
+              style={{
+                fontFamily: 'var(--font-display)',
+                fontWeight: 700,
+                fontSize: '28px',
+                letterSpacing: '-0.03em',
+                color: 'var(--color-text)',
+                textDecoration: 'none',
+                padding: '12px 0',
+                borderBottom: '1px solid rgba(0,0,0,0.06)',
+              }}
+            >
+              Agents
+            </motion.a>
+            <motion.a
+              href="/industries"
+              initial={{ opacity: 0, x: -12 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.05 }}
+              onClick={() => setMenuOpen(false)}
+              style={{
+                fontFamily: 'var(--font-display)',
+                fontWeight: 700,
+                fontSize: '28px',
+                letterSpacing: '-0.03em',
+                color: 'var(--color-text)',
+                textDecoration: 'none',
+                padding: '12px 0',
+                borderBottom: '1px solid rgba(0,0,0,0.06)',
+              }}
+            >
+              Industries
+            </motion.a>
             {navLinks.map((link, i) => (
               <motion.a
                 key={link.label}
                 href={link.href}
                 initial={{ opacity: 0, x: -12 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: i * 0.06 }}
+                transition={{ delay: (i + 1) * 0.06 }}
                 onClick={() => setMenuOpen(false)}
                 style={{
                   fontFamily: 'var(--font-display)',
@@ -207,7 +444,7 @@ export default function Nav() {
               href="/contact"
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
+              transition={{ delay: 0.3 }}
               onClick={() => setMenuOpen(false)}
               style={{
                 display: 'inline-block',

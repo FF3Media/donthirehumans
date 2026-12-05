@@ -46,7 +46,7 @@ export default function Hero() {
 
       {/* Headline */}
       <h1 style={{ margin: 0, maxWidth: '960px', position: 'relative', zIndex: 2 }}>
-        {['AI Agents that power', 'your business.'].map((line, i) => (
+        {['AI Employees that power', 'your business.'].map((line, i) => (
           <motion.div
             key={line}
             initial={{ opacity: 0, y: 40 }}
@@ -208,7 +208,7 @@ export default function Hero() {
           letterSpacing: '-0.01em',
           margin: 0,
         }}>
-          9 agents. Fully managed. Starts at{' '}
+          Fully managed agents. Starts at{' '}
           <span style={{ color: 'var(--color-text)', fontWeight: 600 }}>$1,200/mo</span>
         </p>
       </motion.div>

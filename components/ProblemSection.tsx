@@ -7,7 +7,7 @@ const vp = { once: true, margin: '-100px' as const }
 const threats = [
   {
     stat: '85%',
-    label: 'of Fortune 500 companies will have deployed AI agents by end of 2026',
+    label: 'of Fortune 500 companies will have deployed AI employees by end of 2026',
     source: 'Gartner, 2025',
   },
   {
@@ -23,7 +23,7 @@ const threats = [
 ]
 
 const bullets = [
-  'Your competitor down the street just replaced their 5-person marketing team with 3 AI agents. Their costs dropped 80%.',
+  'Your competitor down the street just replaced their 5-person marketing team with 3 AI employees. Their costs dropped 80%.',
   'They\'re publishing 10× more content, sending better emails, and ranking for keywords you haven\'t touched.',
   'They\'re reinvesting those savings into paid acquisition — outspending you on every channel.',
   'AI doesn\'t sleep. Doesn\'t call in sick. Doesn\'t go on vacation. It just executes.',
@@ -71,7 +71,7 @@ export default function ProblemSection() {
             <span style={{ color: 'var(--color-accent)' }}>Lethally Lean.</span>
           </h2>
           <p style={{ fontFamily: 'var(--font-display)', fontSize: '14px', color: 'var(--color-muted)', lineHeight: 1.75, maxWidth: '580px' }}>
-            Business is changing faster than any point in history. The brands that adopt AI agents now will dominate their categories. The ones that don&apos;t will be priced out.
+            Business is changing faster than any point in history. The brands that adopt AI employees now will dominate their categories. The ones that don&apos;t will be priced out.
           </p>
         </motion.div>
 

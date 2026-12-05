@@ -17,7 +17,7 @@ function OptionA() {
       <div style={{ position:'absolute', width:'400px', height:'400px', borderRadius:'50%', background:'radial-gradient(circle, rgba(36,138,61,0.12) 0%, transparent 70%)', bottom:'-80px', right:'-20px', animation:'blobB 10s ease-in-out infinite' }} />
       <div style={{ position:'absolute', width:'350px', height:'350px', borderRadius:'50%', background:'radial-gradient(circle, rgba(100,200,120,0.1) 0%, transparent 70%)', top:'50px', right:'30%', animation:'blobC 12s ease-in-out infinite' }} />
       <div style={{ position:'relative', textAlign:'center' }}>
-        <p style={{ fontFamily:'system-ui', fontWeight:800, fontSize:'42px', letterSpacing:'-0.04em', color:'#1D1D1F', margin:0, lineHeight:1 }}>AI Agents that power</p>
+        <p style={{ fontFamily:'system-ui', fontWeight:800, fontSize:'42px', letterSpacing:'-0.04em', color:'#1D1D1F', margin:0, lineHeight:1 }}>AI Employees that power</p>
         <p style={{ fontFamily:'system-ui', fontWeight:800, fontSize:'42px', letterSpacing:'-0.04em', color:'#1A7A35', margin:0, lineHeight:1 }}>your business.</p>
         <p style={{ fontFamily:'system-ui', fontSize:'16px', color:'#6E6E73', marginTop:'12px' }}>Zero salaries.</p>
       </div>
@@ -54,7 +54,7 @@ function OptionB() {
         <FloatingAgent key={i} x={p.x} y={p.y} delay={i * 0.3} color={agentColors[i]} label={agentLabels[i]} />
       ))}
       <div style={{ position: 'relative', textAlign: 'center', zIndex: 2 }}>
-        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#1D1D1F', margin: 0, lineHeight: 1 }}>AI Agents that power</p>
+        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#1D1D1F', margin: 0, lineHeight: 1 }}>AI Employees that power</p>
         <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#1A7A35', margin: 0, lineHeight: 1 }}>your business.</p>
         <p style={{ fontFamily: 'system-ui', fontSize: '16px', color: '#6E6E73', marginTop: '12px' }}>Zero salaries.</p>
       </div>
@@ -119,7 +119,7 @@ function OptionC() {
     <div style={{ position: 'relative', height: '420px', overflow: 'hidden', backgroundColor: '#0A0A0A', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
       <canvas ref={canvasRef} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }} />
       <div style={{ position: 'relative', textAlign: 'center', zIndex: 2 }}>
-        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#fff', margin: 0, lineHeight: 1 }}>AI Agents that power</p>
+        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#fff', margin: 0, lineHeight: 1 }}>AI Employees that power</p>
         <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#1A7A35', margin: 0, lineHeight: 1 }}>your business.</p>
         <p style={{ fontFamily: 'system-ui', fontSize: '16px', color: 'rgba(255,255,255,0.45)', marginTop: '12px' }}>Zero salaries.</p>
       </div>
@@ -141,7 +141,7 @@ function OptionD() {
       <div style={{ position:'absolute', width:'150px', height:'150px', borderRadius:'50%', background:'radial-gradient(circle, rgba(36,138,61,0.4), transparent 70%)', filter:'blur(20px)', bottom:'20%', left:'25%', animation:'orb3 7s ease-in-out infinite' }} />
       <div style={{ position:'absolute', inset:0, background:'radial-gradient(ellipse at center, transparent 30%, rgba(10,10,10,0.7) 80%)' }} />
       <div style={{ position: 'relative', textAlign: 'center', zIndex: 2 }}>
-        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#fff', margin: 0, lineHeight: 1 }}>AI Agents that power</p>
+        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#fff', margin: 0, lineHeight: 1 }}>AI Employees that power</p>
         <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#1A7A35', margin: 0, lineHeight: 1 }}>your business.</p>
         <p style={{ fontFamily: 'system-ui', fontSize: '16px', color: 'rgba(255,255,255,0.45)', marginTop: '12px' }}>Zero salaries.</p>
       </div>
@@ -157,7 +157,7 @@ function OptionE() {
         src="https://videos.pexels.com/video-files/3129671/3129671-uhd_2560_1440_25fps.mp4" />
       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.6))' }} />
       <div style={{ position: 'relative', textAlign: 'center', zIndex: 2 }}>
-        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#fff', margin: 0, lineHeight: 1 }}>AI Agents that power</p>
+        <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#fff', margin: 0, lineHeight: 1 }}>AI Employees that power</p>
         <p style={{ fontFamily: 'system-ui', fontWeight: 800, fontSize: '42px', letterSpacing: '-0.04em', color: '#1A7A35', margin: 0, lineHeight: 1 }}>your business.</p>
         <p style={{ fontFamily: 'system-ui', fontSize: '16px', color: 'rgba(255,255,255,0.6)', marginTop: '12px' }}>Zero salaries.</p>
       </div>
@@ -167,7 +167,7 @@ function OptionE() {
 
 /* ─── Page ─── */
 const options = [
-  { label: 'A', title: 'Animated Gradient Mesh', desc: 'Soft colour blobs, light mode, Apple-style', component: <OptionA /> },
+  { label: 'A', title: 'Animated Gradient Mesh', desc: 'Soft color blobs, light mode, Apple-style', component: <OptionA /> },
   { label: 'B', title: 'Floating Pixel Agents', desc: 'Your agents drifting in the background', component: <OptionB /> },
   { label: 'C', title: 'Particle Network', desc: 'Neural-network dots, dark mode, techy/AI', component: <OptionC /> },
   { label: 'D', title: 'Glowing Orbs', desc: 'Blurred 3D-style orbs, dark & premium', component: <OptionD /> },

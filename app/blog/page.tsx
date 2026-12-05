@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Blog | Frank Media',
-  description: "Insights on AI agents, email marketing, SEO, and what's actually working for DTC brands right now.",
+  description: "Insights on AI employees, email marketing, SEO, and what's actually working for DTC brands right now.",
 }
 
 export default function BlogPage() {
@@ -55,7 +55,7 @@ export default function BlogPage() {
               lineHeight: 1.6,
               maxWidth: '480px',
             }}>
-              Insights on AI agents, email, SEO, and what DTC brands are doing differently right now.
+              Insights on AI employees, email, SEO, and what DTC brands are doing differently right now.
             </p>
           </div>
 

@@ -8,66 +8,75 @@ const vp = { once: true, margin: '-80px' as const }
 const agents = [
   {
     id: 'frank',
-    name: 'Frank',
+    name: 'Michael',
     role: 'SEO & GEO Agent',
-    description: 'Frank dominates traditional search and AI search. He gets you ranking on Google while simultaneously getting your brand cited inside ChatGPT, Perplexity, and Google\'s AI Overviews.',
+    description: 'Michael connects to your site, runs a full technical audit, identifies your competitor keyword gaps, and executes — publishing optimized content weekly and building your presence in Google and AI search.',
     avatar: '/Frank.png',
+    slug: 'seo-agent',
   },
   {
     id: 'emmy',
     name: 'Emmy',
     role: 'Email Marketing Agent',
-    description: 'Emmy builds, sends, and optimises your entire email programme. From welcome flows to win-back campaigns. She studies your data, segments your list, writes the copy, and drives revenue while you sleep.',
+    description: 'Emmy connects to Klaviyo and Shopify, audits your full email program, and builds what\'s missing — twelve flows running, weekly campaigns live, revenue compounding from a list you already have.',
     avatar: '/Emmy.png',
+    slug: 'email-agent',
   },
   {
     id: 'musa',
     name: 'Musa',
     role: 'Paid Search Agent',
-    description: 'Musa runs your paid search across Google and Meta. He builds the campaigns, writes the ads, manages the bids, and scales what works. No agency fees. No account managers. Just results.',
+    description: 'Musa audits your Google and Meta accounts, eliminates wasted spend, rebuilds campaigns that convert, and scales winners daily — without the agency fee.',
     avatar: '/Musa.png',
+    slug: 'paid-search-agent',
   },
   {
     id: 'barry',
     name: 'Barry',
     role: 'Social Media Agent',
-    description: 'Barry keeps your brand active and consistent across every platform. He writes the captions, schedules the posts, engages with comments, and grows your audience while you focus on the business.',
+    description: 'Barry creates platform-native content across Instagram, TikTok, LinkedIn, and X — and publishes it daily. No scheduling gaps, no off-brand posts, no chasing someone to hit send.',
     avatar: '/Barry.png',
+    slug: 'social-agent',
   },
   {
     id: 'clark',
     name: 'Clark',
     role: 'Customer Service Agent',
-    description: 'Clark handles every inquiry, return, and support ticket instantly. He knows your products, your policies, and your brand voice. Every customer gets a fast, friendly answer. 24/7, without exception.',
+    description: 'Clark connects to your Shopify store and answers every customer inquiry in seconds — orders, returns, complaints — across email, chat, and DMs. 24/7, no tickets left open.',
     avatar: '/Clark.png',
+    slug: 'customer-service-agent',
   },
   {
     id: 'hannah',
     name: 'Hannah',
-    role: 'Content & Copy Agent',
-    description: 'Hannah writes everything your brand needs to say. Product descriptions, blog posts, ad copy, landing pages. Consistent brand voice, every time, at a pace no human writer can match.',
+    role: 'Content Agent',
+    description: 'Hannah writes every piece of content your brand needs — blog posts, product descriptions, landing pages, ad briefs — consistently, in your voice, faster than any freelancer.',
     avatar: '/Hannah.png',
+    slug: 'content-agent',
   },
   {
     id: 'bruce',
     name: 'Bruce',
-    role: 'SMS Marketing Agent',
-    description: 'Bruce runs your SMS channel from top to bottom. Abandoned cart flows, campaign blasts, VIP sequences. He writes the texts, times the sends, and drives the kind of revenue most brands leave on the table.',
+    role: 'SMS & Push Agent',
+    description: 'Bruce builds your SMS program from scratch — compliant opt-ins, abandoned cart recovery, promotional blasts, and win-back sequences. 98% open rates. Fully automated.',
     avatar: '/Bruce.png',
+    slug: 'sms-agent',
   },
   {
     id: 'vera',
     name: 'Vera',
     role: 'Reputation Management Agent',
-    description: 'Vera monitors every review across Google, Trustpilot, and your site. She responds, flags issues, follows up after purchases, and keeps your brand reputation spotless.',
+    description: 'Vera monitors every review platform, follows up after every purchase to generate 5-star reviews, and responds to every negative one professionally before it costs you customers.',
     avatar: '/Vera.png',
+    slug: 'reputation-agent',
   },
   {
     id: 'eve',
     name: 'Eve',
-    role: 'Conversion Rate Agent',
-    description: 'Eve studies your store data, identifies where customers drop off, and fixes it. A/B tests, landing page optimisation, checkout improvements. More revenue from the traffic you already have.',
+    role: 'CRO Agent',
+    description: 'Eve maps your full conversion funnel, pinpoints where revenue is leaking, and runs structured A/B tests to fix it — more sales from the traffic you\'re already paying for.',
     avatar: '/Evie.png',
+    slug: 'cro-agent',
   },
 ]
 
@@ -130,7 +139,7 @@ export default function AgentsSection() {
             margin: '0 auto',
             letterSpacing: '-0.01em',
           }}>
-            Fully managed by Frank Media. We build them, run them, and optimise them. You just get the results.
+            Fully managed by Frank Media. We build them, run them, and optimize them. You just get the results.
           </p>
         </motion.div>
 
@@ -223,7 +232,7 @@ export default function AgentsSection() {
 
               {/* CTA */}
               <motion.a
-                href="#pricing"
+                href={`/agents/${agent.slug}`}
                 whileHover={{ scale: 1.02 }}
                 style={{
                   marginTop: '28px',
@@ -244,7 +253,7 @@ export default function AgentsSection() {
                 onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.opacity = '0.85' }}
                 onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.opacity = '1' }}
               >
-                Hire {agent.name} →
+                Chat with {agent.name} →
               </motion.a>
             </motion.div>
           ))}
