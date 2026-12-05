@@ -104,7 +104,7 @@ export default function UrgencySection() {
             maxWidth: '640px',
             margin: '0 auto',
           }}>
-            The leaders already run leaner with AI. Most brands haven&apos;t started yet, and that&apos;s the opening.
+            The leaders already run leaner with AI. Most brands haven&apos;t started yet. That&apos;s your opening.
           </p>
         </motion.div>
 
