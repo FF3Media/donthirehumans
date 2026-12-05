@@ -108,7 +108,7 @@ export default function ContactPage() {
   const [step, setStep] = useState<Step>('store')
   const [form, setForm] = useState({
     website: '', name: '', email: '',
-    platform: '', revenue: '', competitor: '', timeWaster: '',
+    platform: '', revenue: '', competitor: '', timeWaster: '', agentNote: '',
   })
   const [agentNote, setAgentNote] = useState<{ name: string; role: string; color: string } | null>(null)
 
@@ -119,7 +119,7 @@ export default function ContactPage() {
     if (slug && params.get('intent') === 'audit' && AGENT_PREFILL[slug]) {
       const agent = getAgentBySlug(slug)
       if (agent) setAgentNote({ name: agent.name, role: agent.role, color: agent.color })
-      setForm((f) => (f.timeWaster ? f : { ...f, timeWaster: AGENT_PREFILL[slug] }))
+      setForm((f) => ({ ...f, agentNote: AGENT_PREFILL[slug] }))
     }
   }, [])
 
@@ -134,10 +134,25 @@ export default function ContactPage() {
     setForm({ ...form, [e.target.name]: e.target.value })
   }
 
-  function finish(e?: React.FormEvent) {
+  // Saves the lead. Called at step 1 (so nobody is lost if they leave on the
+  // optional step) and again at the end with the extra answers.
+  // DEMO_ONLY: makes no request. When the plan engine is live, POST `data`
+  // here and move on only after the server confirms.
+  async function saveLead(stage: 'store' | 'details', data: typeof form) {
+    if (DEMO_ONLY) return
+    void stage
+    void data
+  }
+
+  async function submitStore(e: React.FormEvent) {
+    e.preventDefault()
+    await saveLead('store', form)
+    setStep('more')
+  }
+
+  async function finish(e?: React.FormEvent) {
     e?.preventDefault()
-    // DEMO_ONLY: no request is made. When the plan engine is live, send `form`
-    // here and show the thank-you only after the server confirms.
+    await saveLead('details', form)
     setStep('done')
   }
 
@@ -174,7 +189,7 @@ export default function ContactPage() {
               )}
 
               <form
-                onSubmit={(e) => { e.preventDefault(); setStep('more') }}
+                onSubmit={submitStore}
                 style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}
               >
                 <div>
@@ -245,7 +260,7 @@ export default function ContactPage() {
                     placeholder="For example: writing product descriptions, answering order emails"
                     value={form.timeWaster} onChange={handleChange} style={{ ...field, resize: 'vertical' }} />
                 </div>
-                <button type="submit" style={primaryButton}>Finish</button>
+                <button type="submit" style={primaryButton}>Make my plan sharper</button>
                 <button type="button" onClick={() => finish()} style={{
                   ...primaryButton, marginTop: 0, color: 'var(--color-text)',
                   backgroundColor: 'transparent', border: '1.5px solid rgba(0,0,0,0.18)',

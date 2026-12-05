@@ -8,6 +8,7 @@ import CallPromise from '@/components/CallPromise'
 // Each label restates the source's own sentence; no blogs or resellers.
 
 type Stat = {
+  prefix?: string
   value: string
   label: string
   sourceLabel: string
@@ -24,8 +25,9 @@ const stats: Stat[] = [
   },
   {
     // "About one-third say AI saves their team 10 to 14 hours per week, and another third say it saves them over 15 hours."
+    prefix: 'About',
     value: '2 in 3',
-    label: 'marketing teams say AI saves them 10 or more hours a week (about a third say 10 to 14, another third over 15)',
+    label: 'marketing teams say AI saves them 10 or more hours a week',
     sourceLabel: 'HubSpot, 2026 State of Marketing',
     sourceHref: 'https://blog.hubspot.com/marketing/hubspot-blog-marketing-industry-trends-report',
   },
@@ -144,6 +146,9 @@ export default function UrgencySection() {
                 color: 'var(--color-accent-on-dark)',
                 lineHeight: 1,
               }}>
+                {stat.prefix && (
+                  <span style={{ fontSize: '0.42em', fontWeight: 700, letterSpacing: '-0.01em', marginRight: '0.3em' }}>{stat.prefix}</span>
+                )}
                 {stat.value}
               </div>
               <div style={{

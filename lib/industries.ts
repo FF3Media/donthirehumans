@@ -51,7 +51,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'Which marketing channels matter most for Shopify and DTC brands?',
-        body: `Email and SMS retention typically drive 25 to 40 percent of revenue in mature DTC brands and require the least new spend. Paid social and paid search drive most new customer acquisition. SEO and content build long-term defensible traffic that compounds. Reviews and reputation drive conversion across every other channel because customers check before they buy. CRO multiplies the value of every visitor you have already paid to acquire. The right starting stack depends on where you are losing the most money today, which is exactly what the free audit identifies.`,
+        body: `Email and SMS retention typically drive 25 to 40 percent of revenue in mature DTC brands and require the least new spend. Paid social and paid search drive most new customer acquisition. SEO and content build long-term defensible traffic that compounds. Reviews and reputation drive conversion across every other channel because customers check before they buy. CRO multiplies the value of every visitor you have already paid to acquire. The right starting stack depends on where you are losing the most money today, which is exactly what your free AI plan points out.`,
       },
       {
         heading: 'How does Frank Media integrate with Shopify?',
@@ -59,7 +59,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'How much should an ecommerce brand spend on marketing?',
-        body: `DTC brands typically spend between 15 and 30 percent of revenue on marketing depending on stage and category. Early-stage brands spend more on acquisition. Mature brands shift more toward retention and brand. The bigger problem most brands have is not budget size but allocation. Money goes into channels that look busy rather than channels that compound. Frank Media starts every engagement with a free AI plan that maps your current spend against expected return per channel, then recommends the employee stack that closes the biggest gap first.`,
+        body: `DTC brands typically spend between 15 and 30 percent of revenue on marketing depending on stage and category. Early-stage brands spend more on acquisition. Mature brands shift more toward retention and brand. The bigger problem most brands have is not budget size but allocation. Money goes into channels that look busy rather than channels that compound. Frank Media starts every engagement with a free AI plan: a one-page look at your store that names the 3 places AI would save you the most time and money.`,
       },
       {
         heading: 'What does Frank Media replace for an ecommerce brand?',
@@ -152,7 +152,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'Which marketing channels generate the most roofing leads?',
-        body: `For most roofers the order is: Google Local Services Ads first, because they are pay-per-lead and sit above everything else. Then Google Search Ads for "roof replacement" and "roof repair" intent. Then the Map Pack and local SEO, which compound into free calls over time. Reviews sit underneath all of it because they decide conversion on every channel. Retargeting and Meta work for financing offers and staying top of mind during the consideration window. The right starting mix depends on your market and how saturated LSA is locally, which is exactly what the free audit maps.`,
+        body: `For most roofers the order is: Google Local Services Ads first, because they are pay-per-lead and sit above everything else. Then Google Search Ads for "roof replacement" and "roof repair" intent. Then the Map Pack and local SEO, which compound into free calls over time. Reviews sit underneath all of it because they decide conversion on every channel. Retargeting and Meta work for financing offers and staying top of mind during the consideration window. The right starting mix depends on your market and how saturated LSA is locally, which is exactly what your free AI plan points out.`,
       },
       {
         heading: 'How important are reviews for a roofing company?',
@@ -244,7 +244,7 @@ export const industries: Industry[] = [
       },
       {
         heading: 'Which channels bring in the highest-quality remodeling leads?',
-        body: `Google Search Ads capture homeowners actively searching "kitchen remodel" and "kitchen renovation cost" in your area, which is the highest-intent traffic available. Local SEO and your Google Business Profile compound into free, high-trust leads over time. Houzz and Instagram matter because remodeling is visual and homeowners browse for inspiration before they commit. Reviews on Google and Houzz decide who wins the bid. Email nurture keeps you alive through the long decision cycle. The strongest starting mix depends on your average project size and market, which the free audit maps out.`,
+        body: `Google Search Ads capture homeowners actively searching "kitchen remodel" and "kitchen renovation cost" in your area, which is the highest-intent traffic available. Local SEO and your Google Business Profile compound into free, high-trust leads over time. Houzz and Instagram matter because remodeling is visual and homeowners browse for inspiration before they commit. Reviews on Google and Houzz decide who wins the bid. Email nurture keeps you alive through the long decision cycle. The strongest starting mix depends on your average project size and market, which your free AI plan points out.`,
       },
       {
         heading: 'Why does my portfolio matter so much for remodeling marketing?',
