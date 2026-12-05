@@ -17,6 +17,8 @@ export function middleware(req: NextRequest) {
     pathname.startsWith('/password') ||
     // Temporary public color preview (Frank, Dec 5: "Don't put it behind a password"). Delete after he picks.
     pathname.startsWith('/demo/pink') ||
+    pathname.startsWith('/demo/field') ||
+    pathname.startsWith('/demo/core') ||
     pathname.startsWith('/api/') ||
     pathname.startsWith('/_next') ||
     pathname.startsWith('/favicon') ||
