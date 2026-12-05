@@ -6,7 +6,7 @@ import { useState } from 'react'
 const callSteps = [
   'Our agents check your store: conversion, search, emails, ads and reviews',
   'Within the hour you get a one-page plan: 3 places AI would save you time and money',
-  'Want to walk through it? Book a 15-minute call. No pressure, no follow-up spam.',
+  'Use the plan yourself, or let our agents do the work. No pressure, no follow-up spam.',
 ]
 
 export default function FinalCTA() {

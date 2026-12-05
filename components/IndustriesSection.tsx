@@ -14,9 +14,9 @@ const industries = [
     headingAccent: 'fashion & apparel.',
     subtext: 'Fashion moves on new drops, so you need content and ads that keep pace, and a store that turns browsers into buyers.',
     agents: [
-      { name: 'Barry', role: 'Social Media Agent', description: 'Turns every new drop into daily posts for Instagram and TikTok.', avatar: '/Barry.png' },
-      { name: 'Musa', role: 'Paid Search Agent', description: 'Runs your Google and Meta ads, pausing what loses money and backing your best sellers.', avatar: '/Musa.png' },
-      { name: 'Eve', role: 'Conversion Agent', description: 'Tests product pages and checkout so more browsers become buyers.', avatar: '/Evie.png' },
+      { name: 'Barry', role: 'Social Media', description: 'Turns every new drop into daily posts for Instagram and TikTok.', avatar: '/Barry.png' },
+      { name: 'Musa', role: 'Paid Search', description: 'Runs your Google and Meta ads, pausing what loses money and backing your best sellers.', avatar: '/Musa.png' },
+      { name: 'Eve', role: 'Conversion', description: 'Tests product pages and checkout so more browsers become buyers.', avatar: '/Evie.png' },
     ],
   },
   {
@@ -26,9 +26,9 @@ const industries = [
     headingAccent: 'beauty & skincare.',
     subtext: 'Beauty buyers trust reviews and come back to reorder, so reviews and repeat-purchase emails matter most.',
     agents: [
-      { name: 'Emmy', role: 'Email Marketing Agent', description: 'Sends reorder reminders and routine tips so customers come back.', avatar: '/Emmy.png' },
-      { name: 'Vera', role: 'Reviews Agent', description: 'Asks every buyer for a review and replies to each one.', avatar: '/Vera.png' },
-      { name: 'Barry', role: 'Social Media Agent', description: 'Posts tutorials and product videos on Instagram and TikTok.', avatar: '/Barry.png' },
+      { name: 'Emmy', role: 'Email Marketing', description: 'Sends reorder reminders and routine tips so customers come back.', avatar: '/Emmy.png' },
+      { name: 'Vera', role: 'Reviews', description: 'Asks every buyer for a review and replies to each one.', avatar: '/Vera.png' },
+      { name: 'Barry', role: 'Social Media', description: 'Posts tutorials and product videos on Instagram and TikTok.', avatar: '/Barry.png' },
     ],
   },
   {
@@ -38,9 +38,9 @@ const industries = [
     headingAccent: 'health & supplements.',
     subtext: 'Supplement buyers research before they buy and reorder on a schedule, so search, fast answers and reorder emails carry the business.',
     agents: [
-      { name: 'Michael', role: 'SEO & GEO Agent', description: 'Gets your products found when people research ingredients and benefits.', avatar: '/Frank.png' },
-      { name: 'Emmy', role: 'Email Marketing Agent', description: 'Runs subscription and reorder emails so customers never run out.', avatar: '/Emmy.png' },
-      { name: 'Clark', role: 'Customer Service Agent', description: 'Answers questions about ingredients, shipping and orders, day and night.', avatar: '/Clark.png' },
+      { name: 'Michael', role: 'SEO & GEO', description: 'Gets your products found when people research ingredients and benefits.', avatar: '/Chris.png' },
+      { name: 'Emmy', role: 'Email Marketing', description: 'Runs subscription and reorder emails so customers never run out.', avatar: '/Emmy.png' },
+      { name: 'Clark', role: 'Customer Service', description: 'Answers questions about ingredients, shipping and orders, day and night.', avatar: '/Clark.png' },
     ],
   },
   {
@@ -50,9 +50,9 @@ const industries = [
     headingAccent: 'home & furniture.',
     subtext: 'Big purchases take weeks of research, so you need to show up in search and answer every question before buyers commit.',
     agents: [
-      { name: 'Michael', role: 'SEO & GEO Agent', description: 'Gets your products found in Google and AI search while buyers research.', avatar: '/Frank.png' },
-      { name: 'Musa', role: 'Paid Search Agent', description: 'Runs Google Shopping and Meta ads and moves budget to what sells.', avatar: '/Musa.png' },
-      { name: 'Clark', role: 'Customer Service Agent', description: 'Answers questions on sizes, materials and delivery before buyers commit.', avatar: '/Clark.png' },
+      { name: 'Michael', role: 'SEO & GEO', description: 'Gets your products found in Google and AI search while buyers research.', avatar: '/Chris.png' },
+      { name: 'Musa', role: 'Paid Search', description: 'Runs Google Shopping and Meta ads and moves budget to what sells.', avatar: '/Musa.png' },
+      { name: 'Clark', role: 'Customer Service', description: 'Answers questions on sizes, materials and delivery before buyers commit.', avatar: '/Clark.png' },
     ],
   },
   {
@@ -62,9 +62,9 @@ const industries = [
     headingAccent: 'food & beverage.',
     subtext: 'Food and drink are repeat buys, so the texts, emails and reviews that bring people back are where the money is.',
     agents: [
-      { name: 'Bruce', role: 'SMS & Push Agent', description: 'Texts restock alerts and offers to people who already buy from you.', avatar: '/Bruce.png' },
-      { name: 'Emmy', role: 'Email Marketing Agent', description: 'Sends welcome, reorder and win-back emails automatically.', avatar: '/Emmy.png' },
-      { name: 'Vera', role: 'Reviews Agent', description: 'Collects a review after every order and replies to each one.', avatar: '/Vera.png' },
+      { name: 'Bruce', role: 'SMS & Push', description: 'Texts restock alerts and offers to people who already buy from you.', avatar: '/Bruce.png' },
+      { name: 'Emmy', role: 'Email Marketing', description: 'Sends welcome, reorder and win-back emails automatically.', avatar: '/Emmy.png' },
+      { name: 'Vera', role: 'Reviews', description: 'Collects a review after every order and replies to each one.', avatar: '/Vera.png' },
     ],
   },
 ]

@@ -9,15 +9,15 @@ const agents = [
   {
     id: 'frank',
     name: 'Michael',
-    role: 'SEO & GEO Agent',
+    role: 'SEO & GEO',
     description: "Fixes your site's SEO and publishes content for Google and AI search.",
-    avatar: '/Frank.png',
+    avatar: '/Chris.png',
     slug: 'seo-agent',
   },
   {
     id: 'emmy',
     name: 'Emmy',
-    role: 'Email Marketing Agent',
+    role: 'Email Marketing',
     description: 'Builds the email flows and campaigns your list is missing.',
     avatar: '/Emmy.png',
     slug: 'email-agent',
@@ -25,7 +25,7 @@ const agents = [
   {
     id: 'musa',
     name: 'Musa',
-    role: 'Paid Search Agent',
+    role: 'Paid Search',
     description: 'Cuts wasted Google and Meta ad spend and backs what works.',
     avatar: '/Musa.png',
     slug: 'paid-search-agent',
@@ -33,7 +33,7 @@ const agents = [
   {
     id: 'barry',
     name: 'Barry',
-    role: 'Social Media Agent',
+    role: 'Social Media',
     description: 'Posts on-brand content to your social channels every day.',
     avatar: '/Barry.png',
     slug: 'social-agent',
@@ -41,7 +41,7 @@ const agents = [
   {
     id: 'clark',
     name: 'Clark',
-    role: 'Customer Service Agent',
+    role: 'Customer Service',
     description: 'Answers order, return and complaint questions, day and night.',
     avatar: '/Clark.png',
     slug: 'customer-service-agent',
@@ -49,7 +49,7 @@ const agents = [
   {
     id: 'hannah',
     name: 'Hannah',
-    role: 'Content Agent',
+    role: 'Content',
     description: 'Writes blog posts, product pages and ad briefs in your voice.',
     avatar: '/Hannah.png',
     slug: 'content-agent',
@@ -57,7 +57,7 @@ const agents = [
   {
     id: 'bruce',
     name: 'Bruce',
-    role: 'SMS & Push Agent',
+    role: 'SMS & Push',
     description: 'Runs your texts: opt-ins, abandoned carts and win-backs.',
     avatar: '/Bruce.png',
     slug: 'sms-agent',
@@ -65,7 +65,7 @@ const agents = [
   {
     id: 'vera',
     name: 'Vera',
-    role: 'Reputation Management Agent',
+    role: 'Reviews',
     description: 'Asks every buyer for a review and replies to each one.',
     avatar: '/Vera.png',
     slug: 'reputation-agent',
@@ -73,7 +73,7 @@ const agents = [
   {
     id: 'eve',
     name: 'Eve',
-    role: 'CRO Agent',
+    role: 'Conversion',
     description: 'Finds where shoppers drop off and tests fixes to win them back.',
     avatar: '/Evie.png',
     slug: 'cro-agent',

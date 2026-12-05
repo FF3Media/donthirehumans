@@ -26,7 +26,7 @@ export const agents: Agent[] = [
     name: 'Michael',
     role: 'SEO & GEO Agent',
     tagline: 'Rank Higher, Rank Faster.',
-    avatar: '/Frank.png',
+    avatar: '/Chris.png',
     color: '#248A3D',
     description: 'Meet Michael. Michael combines the expertise of working on a large number of products in a number of niches. He brings all of that objective experience to your product, dealing only in data. Michael connects directly to your website and your data. He runs a complete technical, on-page, and off-page audit, identifies every keyword gap your competitors are exploiting, and gets to work. He does not sleep. He does not stop.',
     longDescription: `Search has changed. Your customers are no longer just typing into Google. They are asking ChatGPT to recommend a vendor. They are asking Gemini to compare two products. They are asking Claude to shortlist three options. They are reading Google's AI Overviews and Perplexity answers before a single blue link gets clicked. The brands cited in those AI answers are winning the customer before a competitor even shows up. Michael's first job is to make sure that brand is yours.

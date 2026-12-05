@@ -2,45 +2,49 @@
 
 import { motion } from 'framer-motion'
 
-// Real, citable stats from primary sources only (Frank, Dec 5, 2026: McKinsey,
-// Salesforce, Shopify, Google/Meta official research, Gartner, HubSpot).
-// Each label restates the source's own sentence; no blogs or resellers.
+// Leaders running lean with AI (Frank, Dec 5, 2026: "Yeah, go with the 3.").
+// Quotes and links: Frank Media/website/_shared/lean-stats-candidates.md. Primary sources only.
+// Framing: the leaders are pulling away; never claim every company does this.
 
+type Source = { label: string; title: string; href: string }
 type Stat = {
-  prefix?: string
   value: string
+  // Second fact shown beside the number (Shopify: two facts side by side, no cause implied).
+  aside?: string[]
   label: string
-  sourceLabel: string
-  sourceTitle: string
-  sourceHref: string
+  sources: Source[]
 }
 
 const stats: Stat[] = [
   {
-    // "88 percent report regular AI use in at least one business function, compared with 78 percent a year ago."
-    value: '88%',
-    label: 'of companies use AI in at least one function, up from 78% last year',
-    sourceLabel: 'McKinsey, Nov 2025',
-    sourceTitle: 'McKinsey, The State of AI in 2025',
-    sourceHref: 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025',
+    // 10-K: "As of December 31, 2025, Shopify had approximately 7,600 employees worldwide." (2024: ~8,100.) Revenue up 30%.
+    // Memo: "Before asking for more Headcount and resources, teams must demonstrate why they cannot get what they want done using AI."
+    // The 10-K does not say AI caused the drop: show the facts side by side, nothing more.
+    value: '+30%',
+    aside: ['revenue,', '500 fewer people'],
+    label: 'Shopify\u2019s rule: before hiring anyone, prove AI can\u2019t do the job.',
+    sources: [
+      { label: 'Shopify 10-K', title: 'Shopify 2025 annual report (10-K), filed Feb 11, 2026', href: 'https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm' },
+      { label: 'CEO memo', title: 'Tobi L\u00fctke, "Reflexive AI usage is now a baseline expectation at Shopify," Apr 7, 2025', href: 'https://x.com/tobi/status/1909251946235437514' },
+    ],
   },
   {
-    // "About one-third say AI saves their team 10 to 14 hours per week, and another third say it saves them over 15 hours."
-    prefix: 'About',
-    value: '2 in 3',
-    label: 'marketing teams say AI saves them 10 or more hours a week',
-    sourceLabel: 'HubSpot, 2026 report',
-    sourceTitle: 'HubSpot, 2026 State of Marketing',
-    sourceHref: 'https://blog.hubspot.com/marketing/hubspot-blog-marketing-industry-trends-report',
+    // "Klarna continues to transform its cost structure through AI-enabled productivity. Revenue per employee reached
+    // $1.24 million, up 3.6 times since 2022 as headcount declined 49%..."
+    value: '$1.24M',
+    label: 'revenue per Klarna employee, up 3.6x since 2022 as headcount fell 49%',
+    sources: [
+      { label: 'Klarna, Feb 2026', title: 'Klarna Group plc, Q4 2025 results, Feb 19, 2026', href: 'https://s205.q4cdn.com/644747736/files/doc_earnings/2025/q4/earnings-result/Q4-25-Klarna-Group-plc-Press-Release.pdf' },
+    ],
   },
   {
-    // "...for every dollar spent with our AI-enabled Advantage+ products, advertisers generate on average $4.52 in revenue
-    // for their businesses, an increase of 22% compared to business as usual campaigns."
-    value: '$4.52',
-    label: 'in revenue per $1 on Meta\u2019s AI-run ads, 22% more than standard ads',
-    sourceLabel: 'Meta, Apr 2025',
-    sourceTitle: 'Meta, Advantage+ explained, April 2025',
-    sourceHref: 'https://business.meta.com/news/meta-advantage-explained-in-two-minutes/',
+    // "Forty percent of respondents from large organizations (those with annual revenues of more than $1 billion)
+    // report scaling AI agents, up from 27 percent last year."
+    value: '40%',
+    label: 'of $1B+ companies are scaling AI agents, up from 27% a year earlier',
+    sources: [
+      { label: 'McKinsey, Aug 2026', title: 'McKinsey, The state of AI in 2026, Aug 25, 2026', href: 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai' },
+    ],
   },
 ]
 
@@ -100,7 +104,7 @@ export default function UrgencySection() {
             maxWidth: '640px',
             margin: '0 auto',
           }}>
-            While you carry headcount, salaries, and turnover, the brand next to you ships more campaigns with fewer people. The numbers aren&apos;t close.
+            The leaders already run leaner with AI. Most brands haven&apos;t started yet, and that&apos;s the opening.
           </p>
         </motion.div>
 
@@ -128,18 +132,30 @@ export default function UrgencySection() {
                 gap: '12px',
               }}
             >
-              <div style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 800,
-                fontSize: 'clamp(40px, 4.5vw, 56px)',
-                letterSpacing: '-0.04em',
-                color: 'var(--color-accent-on-dark)',
-                lineHeight: 1,
-              }}>
-                {stat.prefix && (
-                  <span style={{ fontSize: '0.36em', fontWeight: 600, letterSpacing: '-0.01em', marginRight: '0.3em', color: 'rgba(255,255,255,0.7)' }}>{stat.prefix}</span>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minHeight: 'clamp(40px, 4.5vw, 56px)' }}>
+                <span style={{
+                  fontFamily: 'var(--font-display)',
+                  fontWeight: 800,
+                  fontSize: 'clamp(40px, 4.5vw, 56px)',
+                  letterSpacing: '-0.04em',
+                  color: 'var(--color-accent-on-dark)',
+                  lineHeight: 1,
+                  whiteSpace: 'nowrap',
+                }}>
+                  {stat.value}
+                </span>
+                {stat.aside && (
+                  <span style={{
+                    fontFamily: 'var(--font-display)',
+                    fontWeight: 600,
+                    fontSize: '15px',
+                    lineHeight: 1.3,
+                    color: 'rgba(255,255,255,0.85)',
+                    letterSpacing: '-0.01em',
+                  }}>
+                    {stat.aside.map((line) => <span key={line} style={{ display: 'block', whiteSpace: 'nowrap' }}>{line}</span>)}
+                  </span>
                 )}
-                {stat.value}
               </div>
               <div style={{
                 fontFamily: 'var(--font-display)',
@@ -152,25 +168,27 @@ export default function UrgencySection() {
               }}>
                 {stat.label}
               </div>
-              <a
-                href={stat.sourceHref}
-                title={stat.sourceTitle}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  fontFamily: 'var(--font-display)',
-                  fontSize: '13px',
-                  color: 'rgba(255,255,255,0.6)',
-                  letterSpacing: '0.01em',
-                  textDecoration: 'none',
-                  whiteSpace: 'nowrap',
-                  borderTop: '1px solid rgba(255,255,255,0.06)',
-                  paddingTop: '12px',
-                  marginTop: 'auto',
-                }}
-              >
-                Source: {stat.sourceLabel} ↗
-              </a>
+              <div style={{
+                fontFamily: 'var(--font-display)',
+                fontSize: '13px',
+                color: 'rgba(255,255,255,0.6)',
+                letterSpacing: '0.01em',
+                whiteSpace: 'nowrap',
+                borderTop: '1px solid rgba(255,255,255,0.06)',
+                paddingTop: '12px',
+                marginTop: 'auto',
+              }}>
+                Source:{' '}
+                {stat.sources.map((src, j) => (
+                  <span key={src.href}>
+                    {j > 0 && ' \u00b7 '}
+                    <a href={src.href} target="_blank" rel="noopener noreferrer" title={src.title}
+                      style={{ color: 'inherit', textDecoration: 'none' }}>
+                      {src.label} ↗
+                    </a>
+                  </span>
+                ))}
+              </div>
             </motion.div>
           ))}
         </div>
