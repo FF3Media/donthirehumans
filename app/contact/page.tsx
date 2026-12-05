@@ -287,7 +287,7 @@ export default function ContactPage() {
               <DemoNote>nothing was sent. Plans go out once the plan engine and email sender are ready.</DemoNote>
               <div style={{ marginBottom: 'clamp(32px, 4vw, 44px)' }}>
                 <h1 id="step-heading" tabIndex={-1} style={{ ...h1, outline: 'none' }}>
-                  {fullPlan ? 'Your plan arrives within the hour.' : 'Your plan is on its way.'}
+                  Your plan arrives within the hour.
                 </h1>
                 <p style={lead}>We&apos;ll email it to {form.email || 'you'}.</p>
               </div>

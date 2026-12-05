@@ -1,172 +1,60 @@
 'use client'
 
+// Footer: current pages only, body-size text (Frank, Dec 5, 2026 design review).
+const links = [
+  { label: 'Agents', href: '/agents' },
+  { label: 'Industries', href: '/industries' },
+  { label: 'About', href: '/about' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'Get my free AI plan', href: '/contact' },
+]
+
+const text = {
+  fontFamily: 'var(--font-display)',
+  fontSize: '15px',
+  letterSpacing: '-0.01em',
+  color: 'var(--color-muted)',
+  textDecoration: 'none',
+} as const
+
 export default function Footer() {
   return (
     <footer
       aria-label="Site footer"
       style={{
         backgroundColor: 'var(--color-bg)',
-        borderTop: '1px solid #222222',
-        padding: 'clamp(48px, 6vw, 80px) clamp(24px, 5vw, 80px) clamp(32px, 4vw, 48px)',
+        padding: 'clamp(48px, 6vw, 64px) clamp(24px, 5vw, 80px) clamp(32px, 4vw, 40px)',
       }}
     >
-      <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
-        {/* Columns */}
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))',
-            gap: 'clamp(32px, 4vw, 48px)',
-            marginBottom: 'clamp(32px, 4vw, 48px)',
-          }}
-        >
-          {/* Col 1 — Brand */}
-          <div>
-            <div
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '13px',
-                color: 'var(--color-accent)',
-                letterSpacing: '0.08em',
-                marginBottom: '6px',
-              }}
-            >
-              FRANK MEDIA
-            </div>
-            <div
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '11px',
-                color: 'var(--color-muted)',
-                letterSpacing: '0.05em',
-              }}
-            >
-              frankmedia.co
-            </div>
+      <div style={{
+        maxWidth: '1200px',
+        margin: '0 auto',
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'space-between',
+        alignItems: 'flex-start',
+        gap: '32px',
+      }}>
+        <div>
+          <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '18px', letterSpacing: '-0.02em', color: 'var(--color-text)', marginBottom: '6px' }}>
+            Frank Media
           </div>
-
-          {/* Col 2 — Services */}
-          <div>
-            <div
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '11px',
-                color: 'var(--color-muted)',
-                letterSpacing: '0.1em',
-                textTransform: 'uppercase',
-                marginBottom: '16px',
-              }}
-            >
-              SERVICES
-            </div>
-            {['Email Agent', 'SEO + GEO Agent', 'Growth Bundle'].map((item) => (
-              <div
-                key={item}
-                style={{
-                  fontFamily: 'var(--font-display)',
-                  fontSize: '11px',
-                  color: 'var(--color-text)',
-                  letterSpacing: '0.05em',
-                  marginBottom: '8px',
-                  lineHeight: 1.6,
-                }}
-              >
-                {item}
-              </div>
-            ))}
-          </div>
-
-          {/* Col 3 — Company */}
-          <div>
-            <div
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '11px',
-                color: 'var(--color-muted)',
-                letterSpacing: '0.1em',
-                textTransform: 'uppercase',
-                marginBottom: '16px',
-              }}
-            >
-              COMPANY
-            </div>
-            {[
-              { label: 'Blog', href: '/blog' },
-              { label: 'Get my free AI plan', href: '/contact' },
-            ].map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                style={{
-                  display: 'block',
-                  fontFamily: 'var(--font-display)',
-                  fontSize: '11px',
-                  color: 'var(--color-text)',
-                  letterSpacing: '0.05em',
-                  marginBottom: '8px',
-                  lineHeight: 1.6,
-                  textDecoration: 'none',
-                  transition: 'color 200ms',
-                }}
-                onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--color-accent)' }}
-                onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--color-text)' }}
-              >
-                {item.label}
-              </a>
-            ))}
-          </div>
-
-          {/* Col 4 — Location */}
-          <div>
-            <div
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '11px',
-                color: 'var(--color-muted)',
-                letterSpacing: '0.1em',
-                textTransform: 'uppercase',
-                marginBottom: '16px',
-              }}
-            >
-              LOCATION
-            </div>
-            {['Ottawa, Canada', 'Serving DTC brands globally'].map((item) => (
-              <div
-                key={item}
-                style={{
-                  fontFamily: 'var(--font-display)',
-                  fontSize: '11px',
-                  color: 'var(--color-text)',
-                  letterSpacing: '0.05em',
-                  marginBottom: '8px',
-                  lineHeight: 1.6,
-                }}
-              >
-                {item}
-              </div>
-            ))}
-          </div>
+          <div style={text}>AI teams for e-commerce brands. Ottawa, Canada.</div>
         </div>
 
-        {/* Bottom bar */}
-        <div
-          style={{
-            borderTop: '1px solid #222222',
-            paddingTop: '24px',
-          }}
-        >
-          <p
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontSize: '12px',
-              color: 'var(--color-muted)',
-              letterSpacing: '0.05em',
-              lineHeight: 1.7,
-            }}
-          >
-            © 2026 Frank Media.
-          </p>
-        </div>
+        <nav aria-label="Footer">
+          <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 28px', listStyle: 'none', padding: 0, margin: 0 }}>
+            {links.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} style={text}>{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+
+      <div style={{ ...text, fontSize: '14px', maxWidth: '1200px', margin: '32px auto 0' }}>
+        © 2026 Frank Media.
       </div>
     </footer>
   )

@@ -14,10 +14,11 @@ export default function Home() {
     <main>
       <Nav />
       <Hero />
+      {/* Backgrounds alternate: white, dark, white, dark, grey, dark, white footer (Frank, Dec 5, 2026) */}
       <UrgencySection />
       <IndustriesSection />
-      <AgentsSection />
       <IntegrationsSection />
+      <AgentsSection />
       <FinalCTA />
       <Footer />
     </main>

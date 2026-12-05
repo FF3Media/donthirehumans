@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import Image from 'next/image'
-import CallPromise from '@/components/CallPromise'
+import CallPromise, { HERO_PROMISE } from '@/components/CallPromise'
 
 // Example activity only: shows what each agent does, not a client result.
 const agents = [
@@ -79,6 +79,7 @@ export default function Hero() {
               fontSize: 'clamp(48px, 7vw, 100px)',
               lineHeight: 1.0,
               letterSpacing: '-0.04em',
+              textWrap: 'balance',
               color: i === 1 ? 'var(--color-accent)' : 'var(--color-text)',
             }}
           >
@@ -147,7 +148,7 @@ export default function Hero() {
         >
           Get my free AI plan
         </a>
-        <CallPromise />
+        <CallPromise text={HERO_PROMISE} />
       </motion.div>
 
       {/* Overlapping avatar row */}
@@ -204,6 +205,7 @@ export default function Hero() {
                   alt=""
                   width={44}
                   height={44}
+                  priority
                   style={{ width: '100%', height: '100%', objectFit: 'cover', imageRendering: 'pixelated' }}
                 />
               </button>

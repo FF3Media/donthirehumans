@@ -324,6 +324,24 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
 
           {/* Mobile right side — hamburger */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }} className="nav-mobile">
+            {/* Phone header button: the page is long, keep the one action in reach */}
+            <a
+              href="/contact"
+              style={{
+                fontFamily: 'var(--font-display)',
+                fontWeight: 500,
+                fontSize: '13px',
+                letterSpacing: '-0.01em',
+                color: '#fff',
+                backgroundColor: 'var(--color-accent)',
+                padding: '8px 14px',
+                borderRadius: '980px',
+                textDecoration: 'none',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              Get my free AI plan
+            </a>
             {/* Hamburger */}
             <button
               onClick={() => setMenuOpen(!menuOpen)}
@@ -467,7 +485,7 @@ export default function Nav({ dark = false }: { dark?: boolean }) {
 
       <style>{`
         .nav-desktop { display: flex; }
-        .nav-mobile { display: none; }
+        .nav-mobile { display: none !important; }
         @media (max-width: 680px) {
           .nav-desktop { display: none !important; }
           .nav-mobile { display: flex !important; }

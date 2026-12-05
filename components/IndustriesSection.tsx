@@ -77,158 +77,119 @@ export default function IndustriesSection() {
     <section
       aria-label="Industries"
       style={{
-        backgroundColor: '#0A0A0A',
-        padding: 'clamp(80px, 10vw, 120px) clamp(24px, 5vw, 80px)',
+        backgroundColor: 'var(--color-bg)',
+        padding: 'clamp(72px, 8vw, 96px) clamp(24px, 5vw, 80px)',
         position: 'relative',
-        overflow: 'hidden',
       }}
     >
-      {/* Subtle glow */}
-      <div style={{
-        position: 'absolute',
-        top: '30%',
-        left: '50%',
-        transform: 'translate(-50%, -50%)',
-        width: '800px',
-        height: '500px',
-        background: 'radial-gradient(ellipse, rgba(36,138,61,0.1) 0%, transparent 70%)',
-        pointerEvents: 'none',
-      }} />
-
       <div style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative' }}>
 
-        {/* Section label */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          style={{ textAlign: 'center', marginBottom: '32px' }}
-        >
-          <p style={{
+        {/* Heading changes with the tab */}
+        <div style={{ textAlign: 'center', marginBottom: 'clamp(28px, 3vw, 36px)' }}>
+          <h2 style={{
             fontFamily: 'var(--font-display)',
-            fontWeight: 500,
-            fontSize: '12px',
-            color: 'var(--color-accent-on-dark)',
-            letterSpacing: '0.1em',
-            textTransform: 'uppercase',
-            marginBottom: '12px',
+            fontWeight: 800,
+            fontSize: 'clamp(36px, 5.5vw, 72px)',
+            letterSpacing: '-0.04em',
+            lineHeight: 1.05,
+            color: 'var(--color-text)',
           }}>
-            Built for your business
-          </p>
-          <p style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '14px',
-            color: 'rgba(255,255,255,0.65)',
-            letterSpacing: '-0.01em',
-          }}>
-            Pick your type of store
-          </p>
-        </motion.div>
+            {current.heading}{' '}
+            <span style={{ color: 'var(--color-accent)' }}>{current.headingAccent}</span>
+          </h2>
+        </div>
 
-        {/* Tab switcher */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          style={{
-            display: 'flex',
-            justifyContent: 'center',
-            gap: '0',
-            marginBottom: 'clamp(48px, 6vw, 72px)',
-            flexWrap: 'wrap',
-            backgroundColor: 'rgba(255,255,255,0.06)',
-            borderRadius: '14px',
-            padding: '5px',
-            width: 'fit-content',
-            margin: '0 auto clamp(48px, 6vw, 72px)',
-            border: '1px solid rgba(255,255,255,0.1)',
-          }}
-        >
-          {industries.map(ind => (
-            <button
-              key={ind.id}
-              onClick={() => setActive(ind.id)}
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: active === ind.id ? 600 : 500,
-                fontSize: '15px',
-                letterSpacing: '-0.01em',
-                padding: '12px 28px',
-                borderRadius: '10px',
-                border: 'none',
-                backgroundColor: active === ind.id ? 'var(--color-accent)' : 'transparent',
-                color: active === ind.id ? '#fff' : 'rgba(255,255,255,0.65)',
-                cursor: 'pointer',
-                transition: 'all 200ms ease',
-                whiteSpace: 'nowrap',
-              }}
-              onMouseEnter={(e) => {
-                if (active !== ind.id) (e.currentTarget as HTMLElement).style.color = '#fff'
-              }}
-              onMouseLeave={(e) => {
-                if (active !== ind.id) (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,0.65)'
-              }}
-            >
-              {ind.label}
-            </button>
-          ))}
-        </motion.div>
+        {/* Tab switcher: one row; scrolls sideways on phones */}
+        <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 'clamp(28px, 3vw, 36px)' }}>
+          <div
+            role="tablist"
+            className="store-tabs"
+            aria-label="Pick your type of store"
+            style={{
+              display: 'flex',
+              flexWrap: 'nowrap',
+              overflowX: 'auto',
+              maxWidth: '100%',
+              backgroundColor: 'rgba(0,0,0,0.04)',
+              borderRadius: '14px',
+              padding: '5px',
+              border: '1px solid rgba(0,0,0,0.08)',
+              WebkitOverflowScrolling: 'touch',
+              scrollbarWidth: 'none',
+            }}
+          >
+            {industries.map(ind => (
+              <button
+                key={ind.id}
+                role="tab"
+                aria-selected={active === ind.id}
+                onClick={() => setActive(ind.id)}
+                style={{
+                  fontFamily: 'var(--font-display)',
+                  fontWeight: active === ind.id ? 600 : 500,
+                  fontSize: '15px',
+                  letterSpacing: '-0.01em',
+                  padding: 'clamp(10px, 1vw, 12px) clamp(16px, 2vw, 28px)',
+                  borderRadius: '10px',
+                  border: 'none',
+                  backgroundColor: active === ind.id ? 'var(--color-accent)' : 'transparent',
+                  color: active === ind.id ? '#fff' : 'var(--color-muted)',
+                  cursor: 'pointer',
+                  transition: 'background-color 200ms ease, color 200ms ease',
+                  whiteSpace: 'nowrap',
+                  flexShrink: 0,
+                }}
+              >
+                {ind.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Phones: fade the right edge so the hidden tabs read as scrollable */}
+        <style>{`
+          .store-tabs::-webkit-scrollbar { display: none; }
+          @media (max-width: 680px) {
+            .store-tabs { -webkit-mask-image: linear-gradient(to right, #000 80%, transparent); mask-image: linear-gradient(to right, #000 80%, transparent); }
+          }
+        `}</style>
 
         {/* Content panel */}
         <AnimatePresence mode="wait">
           <motion.div
             key={active}
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.35 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.3 }}
           >
-            {/* Heading */}
-            <div style={{ textAlign: 'center', marginBottom: 'clamp(40px, 5vw, 64px)' }}>
-              <h2 style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 800,
-                fontSize: 'clamp(32px, 5vw, 64px)',
-                letterSpacing: '-0.04em',
-                lineHeight: 1.05,
-                color: '#fff',
-                marginBottom: '16px',
-              }}>
-                {current.heading}{' '}
-                <span style={{ color: 'var(--color-accent-on-dark)' }}>{current.headingAccent}</span>
-              </h2>
-              <p style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 400,
-                fontSize: 'clamp(15px, 1.5vw, 18px)',
-                color: 'rgba(255,255,255,0.5)',
-                lineHeight: 1.6,
-                letterSpacing: '-0.01em',
-                maxWidth: '520px',
-                margin: '0 auto',
-              }}>
-                {current.subtext}
-              </p>
-            </div>
+            <p style={{
+              fontFamily: 'var(--font-display)',
+              fontWeight: 400,
+              fontSize: 'clamp(16px, 1.5vw, 18px)',
+              color: 'var(--color-muted)',
+              lineHeight: 1.6,
+              letterSpacing: '-0.01em',
+              maxWidth: '560px',
+              margin: '0 auto clamp(36px, 4vw, 48px)',
+              textAlign: 'center',
+            }}>
+              {current.subtext}
+            </p>
 
             {/* Agent cards */}
             <div style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
-              gap: 'clamp(20px, 3vw, 36px)',
+              gap: 'clamp(16px, 2vw, 24px)',
             }}>
-              {current.agents.map((agent, i) => (
-                <motion.div
+              {current.agents.map((agent) => (
+                <div
                   key={agent.name}
-                  initial={{ opacity: 0, y: 24 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, delay: i * 0.1 }}
                   style={{
-                    backgroundColor: 'rgba(255,255,255,0.05)',
+                    backgroundColor: 'var(--color-surface)',
                     borderRadius: '24px',
-                    border: '1px solid rgba(255,255,255,0.08)',
+                    border: '1px solid rgba(0,0,0,0.06)',
                     padding: 'clamp(24px, 3vw, 36px)',
                     display: 'flex',
                     flexDirection: 'column',
@@ -236,10 +197,9 @@ export default function IndustriesSection() {
                     textAlign: 'center',
                   }}
                 >
-                  {/* Avatar */}
                   <div style={{
-                    width: 'clamp(100px, 14vw, 140px)',
-                    height: 'clamp(100px, 14vw, 140px)',
+                    width: 'clamp(100px, 12vw, 128px)',
+                    height: 'clamp(100px, 12vw, 128px)',
                     borderRadius: '20px',
                     overflow: 'hidden',
                     backgroundColor: '#E8E8ED',
@@ -255,53 +215,45 @@ export default function IndustriesSection() {
                     />
                   </div>
 
-                  {/* Name */}
                   <h3 style={{
                     fontFamily: 'var(--font-display)',
                     fontWeight: 700,
-                    fontSize: 'clamp(22px, 2.5vw, 30px)',
-                    color: '#fff',
+                    fontSize: 'clamp(22px, 2.2vw, 28px)',
+                    color: 'var(--color-text)',
                     letterSpacing: '-0.02em',
-                    margin: '0 0 6px',
+                    margin: '0 0 8px',
                   }}>
                     {agent.name}
                   </h3>
 
-                  {/* Role pill */}
-                  <div style={{
+                  <span style={{
                     display: 'inline-block',
-                    padding: '4px 14px',
+                    padding: '4px 12px',
                     borderRadius: '980px',
-                    backgroundColor: 'rgba(36,138,61,0.1)',
+                    backgroundColor: 'rgba(26,122,53,0.08)',
+                    fontFamily: 'var(--font-display)',
+                    fontSize: '13px',
+                    fontWeight: 500,
+                    color: 'var(--color-accent)',
                     marginBottom: '14px',
                   }}>
-                    <span style={{
-                      fontFamily: 'var(--font-display)',
-                      fontSize: '11px',
-                      color: 'var(--color-accent-on-dark)',
-                      letterSpacing: '0.06em',
-                      textTransform: 'uppercase',
-                    }}>
-                      {agent.role}
-                    </span>
-                  </div>
+                    {agent.role}
+                  </span>
 
-                  {/* Description */}
                   <p style={{
                     fontFamily: 'var(--font-display)',
                     fontWeight: 400,
-                    fontSize: 'clamp(13px, 1.2vw, 15px)',
-                    color: 'rgba(255,255,255,0.45)',
-                    lineHeight: 1.65,
+                    fontSize: '15px',
+                    color: 'var(--color-muted)',
+                    lineHeight: 1.55,
                     letterSpacing: '-0.01em',
-                    flex: 1,
+                    maxWidth: '280px',
                   }}>
                     {agent.description}
                   </p>
-                </motion.div>
+                </div>
               ))}
             </div>
-
           </motion.div>
         </AnimatePresence>
 

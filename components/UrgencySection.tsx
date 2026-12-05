@@ -1,7 +1,6 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import CallPromise from '@/components/CallPromise'
 
 // Real, citable stats from primary sources only (Frank, Dec 5, 2026: McKinsey,
 // Salesforce, Shopify, Google/Meta official research, Gartner, HubSpot).
@@ -12,6 +11,7 @@ type Stat = {
   value: string
   label: string
   sourceLabel: string
+  sourceTitle: string
   sourceHref: string
 }
 
@@ -19,8 +19,9 @@ const stats: Stat[] = [
   {
     // "88 percent report regular AI use in at least one business function, compared with 78 percent a year ago."
     value: '88%',
-    label: 'of organizations now use AI regularly in at least one part of the business, up from 78% a year earlier',
-    sourceLabel: 'McKinsey, The State of AI, Nov 2025',
+    label: 'of companies use AI in at least one function, up from 78% last year',
+    sourceLabel: 'McKinsey, Nov 2025',
+    sourceTitle: 'McKinsey, The State of AI in 2025',
     sourceHref: 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025',
   },
   {
@@ -28,15 +29,17 @@ const stats: Stat[] = [
     prefix: 'About',
     value: '2 in 3',
     label: 'marketing teams say AI saves them 10 or more hours a week',
-    sourceLabel: 'HubSpot, 2026 State of Marketing',
+    sourceLabel: 'HubSpot, 2026 report',
+    sourceTitle: 'HubSpot, 2026 State of Marketing',
     sourceHref: 'https://blog.hubspot.com/marketing/hubspot-blog-marketing-industry-trends-report',
   },
   {
     // "...for every dollar spent with our AI-enabled Advantage+ products, advertisers generate on average $4.52 in revenue
     // for their businesses, an increase of 22% compared to business as usual campaigns."
     value: '$4.52',
-    label: 'in revenue for every $1 spent on Meta\u2019s AI-run Advantage+ ads, 22% more than standard campaigns (Meta\u2019s own studies)',
+    label: 'in revenue per $1 on Meta\u2019s AI-run ads, 22% more than standard ads',
     sourceLabel: 'Meta, Apr 2025',
+    sourceTitle: 'Meta, Advantage+ explained, April 2025',
     sourceHref: 'https://business.meta.com/news/meta-advantage-explained-in-two-minutes/',
   },
 ]
@@ -47,7 +50,7 @@ export default function UrgencySection() {
       aria-label="Urgency"
       style={{
         backgroundColor: '#0A0A0A',
-        padding: 'clamp(80px, 10vw, 120px) clamp(24px, 5vw, 80px)',
+        padding: 'clamp(72px, 8vw, 96px) clamp(24px, 5vw, 80px)',
         position: 'relative',
         overflow: 'hidden',
       }}
@@ -64,7 +67,7 @@ export default function UrgencySection() {
         pointerEvents: 'none',
       }} />
 
-      <div style={{ maxWidth: '960px', margin: '0 auto', position: 'relative' }}>
+      <div style={{ maxWidth: '1080px', margin: '0 auto', position: 'relative' }}>
 
         {/* Eyebrow + heading */}
         <motion.div
@@ -74,23 +77,10 @@ export default function UrgencySection() {
           transition={{ duration: 0.5 }}
           style={{ textAlign: 'center', marginBottom: 'clamp(40px, 5vw, 56px)' }}
         >
-          <span style={{
-            display: 'inline-block',
-            fontFamily: 'var(--font-display)',
-            fontWeight: 500,
-            fontSize: '12px',
-            color: 'var(--color-accent-on-dark)',
-            letterSpacing: '0.1em',
-            textTransform: 'uppercase',
-            marginBottom: '24px',
-          }}>
-            The shift is already happening
-          </span>
-
           <h2 style={{
             fontFamily: 'var(--font-display)',
             fontWeight: 800,
-            fontSize: 'clamp(36px, 6vw, 80px)',
+            fontSize: 'clamp(36px, 5.5vw, 72px)',
             letterSpacing: '-0.04em',
             lineHeight: 1,
             color: '#fff',
@@ -117,7 +107,7 @@ export default function UrgencySection() {
         {/* Stats */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
           gap: 'clamp(16px, 2vw, 24px)',
           marginBottom: 'clamp(32px, 4vw, 48px)',
         }}>
@@ -147,7 +137,7 @@ export default function UrgencySection() {
                 lineHeight: 1,
               }}>
                 {stat.prefix && (
-                  <span style={{ fontSize: '0.42em', fontWeight: 700, letterSpacing: '-0.01em', marginRight: '0.3em' }}>{stat.prefix}</span>
+                  <span style={{ fontSize: '0.36em', fontWeight: 600, letterSpacing: '-0.01em', marginRight: '0.3em', color: 'rgba(255,255,255,0.7)' }}>{stat.prefix}</span>
                 )}
                 {stat.value}
               </div>
@@ -158,12 +148,13 @@ export default function UrgencySection() {
                 color: 'rgba(255,255,255,0.7)',
                 letterSpacing: '-0.01em',
                 lineHeight: 1.45,
-                flex: 1,
+                minHeight: '2.9em',
               }}>
                 {stat.label}
               </div>
               <a
                 href={stat.sourceHref}
+                title={stat.sourceTitle}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -172,9 +163,10 @@ export default function UrgencySection() {
                   color: 'rgba(255,255,255,0.6)',
                   letterSpacing: '0.01em',
                   textDecoration: 'none',
+                  whiteSpace: 'nowrap',
                   borderTop: '1px solid rgba(255,255,255,0.06)',
                   paddingTop: '12px',
-                  marginTop: '4px',
+                  marginTop: 'auto',
                 }}
               >
                 Source: {stat.sourceLabel} ↗
@@ -209,7 +201,6 @@ export default function UrgencySection() {
           >
             Get my free AI plan
           </a>
-          <CallPromise dark />
         </motion.div>
 
       </div>

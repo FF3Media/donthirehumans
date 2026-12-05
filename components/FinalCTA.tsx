@@ -2,7 +2,6 @@
 
 import { motion } from 'framer-motion'
 import { useState } from 'react'
-import CallPromise from '@/components/CallPromise'
 
 const callSteps = [
   'Our agents check your store: conversion, search, emails, ads and reviews',
@@ -17,15 +16,13 @@ export default function FinalCTA() {
     <section
       aria-labelledby="final-cta-heading"
       style={{
-        minHeight: '100vh',
-        backgroundColor: 'var(--color-bg)',
+        backgroundColor: '#0A0A0A',
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: 'clamp(80px, 10vw, 120px) clamp(24px, 5vw, 80px)',
+        padding: 'clamp(72px, 8vw, 96px) clamp(24px, 5vw, 80px)',
         textAlign: 'center',
-        borderTop: '1px solid #222222',
       }}
     >
       <motion.div
@@ -39,13 +36,13 @@ export default function FinalCTA() {
           id="final-cta-heading"
           style={{
             fontFamily: 'var(--font-display)',
-            fontWeight: 700,
-            fontSize: 'clamp(40px, 6vw, 84px)',
-            letterSpacing: '-0.035em',
-            color: 'var(--color-text)',
+            fontWeight: 800,
+            fontSize: 'clamp(36px, 5.5vw, 72px)',
+            letterSpacing: '-0.04em',
+            color: '#fff',
             lineHeight: 1.02,
             margin: 0,
-            maxWidth: '960px',
+            maxWidth: '1060px',
             textWrap: 'balance',
           }}
         >
@@ -57,7 +54,7 @@ export default function FinalCTA() {
           style={{
             fontFamily: 'var(--font-display)',
             fontSize: '18px',
-            color: 'var(--color-muted)',
+            color: 'rgba(255,255,255,0.6)',
             maxWidth: '520px',
             lineHeight: 1.6,
             margin: 0,
@@ -77,8 +74,8 @@ export default function FinalCTA() {
               transition={{ duration: 0.4, delay: 0.2 + i * 0.08 }}
               style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}
             >
-              <span style={{ color: 'var(--color-accent)', fontFamily: 'var(--font-display)', fontSize: '16px', flexShrink: 0, marginTop: '1px' }}>✓</span>
-              <span style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: 'var(--color-text)', lineHeight: 1.6 }}>{item}</span>
+              <span style={{ color: 'var(--color-accent-on-dark)', fontFamily: 'var(--font-display)', fontSize: '16px', flexShrink: 0, marginTop: '1px' }}>✓</span>
+              <span style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: 'rgba(255,255,255,0.85)', lineHeight: 1.6 }}>{item}</span>
             </motion.div>
           ))}
         </div>
@@ -108,9 +105,6 @@ export default function FinalCTA() {
           Get my free AI plan
         </a>
 
-        <div style={{ marginTop: '-8px' }}>
-          <CallPromise />
-        </div>
       </motion.div>
     </section>
   )
