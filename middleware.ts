@@ -15,6 +15,8 @@ export function middleware(req: NextRequest) {
   // rather than being 302'd to an HTML password screen.
   if (
     pathname.startsWith('/password') ||
+    // Temporary public color preview (Frank, Dec 5: "Don't put it behind a password"). Delete after he picks.
+    pathname.startsWith('/demo/pink') ||
     pathname.startsWith('/api/') ||
     pathname.startsWith('/_next') ||
     pathname.startsWith('/favicon') ||
