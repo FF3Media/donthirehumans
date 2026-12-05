@@ -11,7 +11,7 @@ const LAST_UPDATED = '2026-04-23'
 export const metadata: Metadata = {
   title: 'About Frank Media | The AI Marketing Agency Built on Agents, Not Headcount',
   description:
-    'Frank Media is an AI marketing agency founded by Frank Fitzgerald. We replace expensive, hard-to-hire marketing teams with a fully managed team of AI employees — same coverage, a fraction of the cost, no sick days, no turnover.',
+    'Frank Media is an AI marketing agency founded by Frank Fitzgerald. We replace expensive, hard-to-hire marketing teams with a fully managed team of AI employees — same coverage, no sick days, no turnover.',
   keywords: [
     'AI marketing agency', 'AI marketing agents', 'autonomous marketing',
     'managed marketing service', 'AI agency', 'replace marketing team',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About Frank Media | The AI Marketing Agency',
     description:
-      'Frank Media replaces expensive marketing teams with fully managed AI employees. Same coverage, a fraction of the cost, no sick days, no turnover.',
+      'Frank Media replaces expensive marketing teams with fully managed AI employees. Same coverage, no sick days, no turnover.',
     url: 'https://frankmedia.co/about',
     siteName: 'Frank Media',
     type: 'website',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'About Frank Media | The AI Marketing Agency',
     description:
-      'Frank Media replaces expensive marketing teams with fully managed AI employees. Same coverage, a fraction of the cost, no sick days, no turnover.',
+      'Frank Media replaces expensive marketing teams with fully managed AI employees. Same coverage, no sick days, no turnover.',
   },
 }
 
@@ -58,12 +58,7 @@ export default function AboutPage() {
     {
       question: 'How is an AI marketing agency different from a traditional agency?',
       answer:
-        'A traditional agency staffs humans against your account, charges $5,000 to $25,000 per month per channel, and bills for hours. Frank Media runs your marketing on a coordinated team of AI employees that share data with each other and operate around the clock. No setup fees, no contracts, and no headcount risk.',
-    },
-    {
-      question: 'How much does Frank Media cost compared to hiring a marketing team?',
-      answer:
-        'A typical in-house marketing team — head of marketing, paid media manager, SEO lead, email manager, content writer, plus tools — runs $40,000 to $50,000 per month in fully loaded cost. A Frank Media team covers the same scope for a fraction of that, with faster execution.',
+        'A traditional agency staffs humans against your account and bills for hours. Frank Media runs your marketing on a coordinated team of AI employees that share data with each other and operate around the clock. No setup fees, no contracts, and no headcount risk.',
     },
     {
       question: 'Do AI marketing agents really replace human employees?',
@@ -266,7 +261,7 @@ export default function AboutPage() {
             }}>
               What a time to be alive.{' '}
               <span style={{ color: 'var(--color-accent-on-dark)' }}>
-                For the first time in history, you can run a real business with a full team of AI employees — at a fraction of what it used to cost.
+                For the first time in history, you can run a real business with a full team of AI employees.
               </span>
             </p>
 
@@ -356,10 +351,10 @@ export default function AboutPage() {
               Then comes the rest of it. Sick days. Parental leave. Two weeks off in August. The Slack going dark on a Friday at 4pm. The Monday morning where someone you trained for a year tells you they&apos;re leaving for a 15% raise. The awkward fire when a hire isn&apos;t working out. The recruiter call to start it all again.
             </p>
             <p style={{ margin: 0 }}>
-              And the math gets worse every year. A senior paid media manager in 2026 costs $140K base, plus benefits, plus tools, plus a manager to manage them. By the time you&apos;ve covered head of marketing, paid media, SEO, email, and content, you&apos;re burning <strong style={{ color: '#fff' }}>$40,000 to $50,000 a month</strong> before a single ad has run.
+              And the math gets worse every year. Every hire brings a salary, benefits, tools and a manager to manage them. By the time you&apos;ve covered head of marketing, paid media, SEO, email, and content, you&apos;re carrying a full payroll before a single ad has run.
             </p>
             <p style={{ margin: 0 }}>
-              I kept asking the same question: what if the team didn&apos;t need to be human? What if the work — the actual execution — could be done by software that doesn&apos;t quit, doesn&apos;t need health insurance, doesn&apos;t take a vacation, and costs <strong style={{ color: 'var(--color-accent-on-dark)' }}>1/10th</strong> of a payroll?
+              I kept asking the same question: what if the team didn&apos;t need to be human? What if the work — the actual execution — could be done by software that doesn&apos;t quit, doesn&apos;t need health insurance, and doesn&apos;t take a vacation?
             </p>
             <p style={{ margin: 0 }}>
               That question became Frank Media.

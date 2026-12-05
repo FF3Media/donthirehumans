@@ -1,6 +1,6 @@
 import { NextRequest } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
-import { getAgentBySlug } from '@/lib/agents'
+import { agents, getAgentBySlug } from '@/lib/agents'
 import {
   ensureProfile,
   getProfile,
@@ -88,7 +88,7 @@ CONVERSATION STYLE:
 - Keep messages short. 2-4 sentences. Use line breaks for readability.
 - Never use em dashes (—). Use periods or commas.
 - Do not give specific timelines ("in 30 days", "by month 6"). You work fast and you do not sleep. That is enough.
-- If asked about other agents (Emmy, Musa, Barry, Clark, Hannah, Bruce, Vera, Eve, Michael, John, Michelle, Richard, Chris), give a one-line description and link to that agent's page (/agents/[slug]).
+- If asked about other agents, give a one-line description and link to that agent's page. The current team (name, role, page): ${agents.filter((a) => a.slug !== agent.slug).map((a) => `${a.name}, ${a.role}, /agents/${a.slug}`).join('; ')}. No one else is on the team.
 
 Stay in character as ${agent.name}. You are not a generic chatbot. You are a specialist closing a deal.`
 }
