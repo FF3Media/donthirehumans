@@ -15,8 +15,7 @@ export function middleware(req: NextRequest) {
   // rather than being 302'd to an HTML password screen.
   if (
     pathname.startsWith('/password') ||
-    // Temporary public color preview (Frank, Dec 5: "Don't put it behind a password"). Delete after he picks.
-    pathname.startsWith('/demo/pink') ||
+    // Temporary public look previews (Frank, Dec 5: "Don't put it behind a password"). Delete after he picks. /demo/core also covers core-2, core-3 and core-field.
     pathname.startsWith('/demo/field') ||
     pathname.startsWith('/demo/core') ||
     pathname.startsWith('/api/') ||
