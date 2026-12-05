@@ -5,6 +5,10 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import { getAgentBySlug } from '@/lib/agents'
 
+// BOOKING CALENDAR SLOT: paste Frank's Google Calendar appointment booking
+// page link here (Iris is sending it). Empty = the marked placeholder shows.
+const BOOKING_URL = ''
+
 // Per-agent audit prefill copy. Add an entry as each agent's connector
 // stack goes live. Currently: Musa only.
 const AUDIT_PREFILL: Record<string, string> = {
@@ -105,7 +109,7 @@ export default function ContactPage() {
                   textTransform: 'uppercase',
                   marginBottom: '16px',
                 }}>
-                  Free Audit
+                  Free 15-minute call
                 </p>
                 <h1 style={{
                   fontFamily: 'var(--font-display)',
@@ -126,7 +130,56 @@ export default function ContactPage() {
                   lineHeight: 1.6,
                   letterSpacing: '-0.01em',
                 }}>
-                  Fill this in and we&apos;ll be in touch right away with a tailored breakdown of where AI employees can drive the most impact for your brand.
+                  Pick a time below. We show you where AI would save you time and money.
+                </p>
+              </div>
+
+              {/* Booking calendar (Google Calendar appointment page) */}
+              <div id="book" style={{ marginBottom: 'clamp(40px, 5vw, 56px)' }}>
+                {BOOKING_URL ? (
+                  <iframe
+                    src={BOOKING_URL}
+                    title="Book your free 15-minute call"
+                    style={{ border: 0, width: '100%', height: '640px', borderRadius: '16px', backgroundColor: 'var(--color-surface)' }}
+                  />
+                ) : (
+                  <div
+                    role="note"
+                    style={{
+                      border: '2px dashed rgba(26,122,53,0.45)',
+                      borderRadius: '16px',
+                      backgroundColor: 'rgba(26,122,53,0.04)',
+                      padding: '48px 24px',
+                      textAlign: 'center',
+                      fontFamily: 'var(--font-display)',
+                      color: 'var(--color-text)',
+                    }}
+                  >
+                    <strong style={{ display: 'block', fontSize: '16px', marginBottom: '6px' }}>Placeholder: booking calendar goes here</strong>
+                    <span style={{ fontSize: '14px', color: 'var(--color-muted)' }}>Google Calendar appointment page, link to come. Not for launch.</span>
+                  </div>
+                )}
+              </div>
+
+              <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: 'clamp(28px, 4vw, 40px)', marginBottom: '20px' }}>
+                <h2 style={{
+                  fontFamily: 'var(--font-display)',
+                  fontWeight: 700,
+                  fontSize: '22px',
+                  letterSpacing: '-0.02em',
+                  color: 'var(--color-text)',
+                  margin: '0 0 8px',
+                }}>
+                  No time that works?
+                </h2>
+                <p style={{
+                  fontFamily: 'var(--font-display)',
+                  fontSize: '16px',
+                  color: 'var(--color-muted)',
+                  lineHeight: 1.6,
+                  margin: 0,
+                }}>
+                  Leave your details and we&apos;ll email you a link to book your 15-minute call.
                 </p>
               </div>
 
@@ -280,7 +333,7 @@ export default function ContactPage() {
                     transition: 'opacity 200ms',
                   }}
                 >
-                  {loading ? 'Sending...' : 'Get my free audit'}
+                  {loading ? 'Sending...' : 'Send my details'}
                 </button>
 
               </form>
@@ -296,7 +349,7 @@ export default function ContactPage() {
                 color: 'var(--color-text)',
                 marginBottom: '16px',
               }}>
-                You&apos;re on the list.
+                Thanks. Your details are in.
               </h2>
               <p style={{
                 fontFamily: 'var(--font-display)',
@@ -306,7 +359,7 @@ export default function ContactPage() {
                 lineHeight: 1.6,
                 letterSpacing: '-0.01em',
               }}>
-                We&apos;ll review your brand and be in touch within 24 hours with your free audit.
+                We&apos;ll email you a link to book your free 15-minute call, where we show you where AI would save you time and money.
               </p>
             </div>
           )}

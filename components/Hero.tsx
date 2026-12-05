@@ -3,6 +3,8 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import Image from 'next/image'
+import Link from 'next/link'
+import CallPromise from '@/components/CallPromise'
 
 // Example activity only: shows what each agent does, not a client result.
 const agents = [
@@ -64,7 +66,7 @@ export default function Hero() {
       }} />
 
       {/* Headline */}
-      <h1 style={{ margin: 0, maxWidth: '960px', position: 'relative', zIndex: 2 }}>
+      <h1 style={{ margin: 0, maxWidth: '1160px', position: 'relative', zIndex: 2 }}>
         {['We build AI teams', 'that grow your business.'].map((line, i) => (
           <motion.div
             key={line}
@@ -108,6 +110,21 @@ export default function Hero() {
           <strong style={{ color: 'var(--color-text)', fontWeight: 700 }}>8-figure business across 30+&nbsp;websites</strong>.
           Now we build yours.
         </p>
+        <p style={{
+          fontFamily: 'var(--font-display)',
+          fontSize: '15px',
+          lineHeight: 1.5,
+          color: 'var(--color-muted)',
+          letterSpacing: '-0.01em',
+          margin: '14px auto 0',
+          maxWidth: '560px',
+          textWrap: 'balance',
+        }}>
+          Built by Frank Fitzgerald, an operator who runs marketing and sales teams.{' '}
+          <Link href="/about" style={{ color: 'var(--color-accent)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
+            Meet Frank
+          </Link>
+        </p>
       </motion.div>
 
       {/* CTA row */}
@@ -118,10 +135,8 @@ export default function Hero() {
         style={{
           marginTop: 'clamp(28px, 4vw, 44px)',
           display: 'flex',
+          flexDirection: 'column',
           alignItems: 'center',
-          flexWrap: 'wrap',
-          gap: '12px',
-          justifyContent: 'center',
           position: 'relative',
           zIndex: 2,
         }}
@@ -148,6 +163,7 @@ export default function Hero() {
         >
           Book Free Audit
         </a>
+        <CallPromise />
       </motion.div>
 
       {/* Overlapping avatar row */}

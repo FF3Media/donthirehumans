@@ -2,11 +2,12 @@
 
 import { motion } from 'framer-motion'
 import { useState } from 'react'
+import CallPromise from '@/components/CallPromise'
 
 const auditItems = [
   'We review your current email flows and identify revenue gaps',
   'We audit your SEO and AI search (GEO) visibility vs. competitors',
-  'We show you exactly what an agent would do — with specifics, not slides',
+  'We show you exactly what an agent would do, with specifics, not slides',
   'You decide if you want to move forward. No pressure. No follow-up spam.',
 ]
 
@@ -56,13 +57,14 @@ export default function FinalCTA() {
         <p
           style={{
             fontFamily: 'var(--font-display)',
-            fontSize: '14px',
+            fontSize: '18px',
             color: 'var(--color-muted)',
-            maxWidth: '480px',
-            lineHeight: 1.7,
+            maxWidth: '520px',
+            lineHeight: 1.6,
+            margin: 0,
           }}
         >
-          Book a free 15-minute audit. Here&apos;s exactly what happens on the call:
+          Pick a time for a free 15-minute call. Here&apos;s exactly what happens on it:
         </p>
 
         {/* Audit breakdown */}
@@ -76,8 +78,8 @@ export default function FinalCTA() {
               transition={{ duration: 0.4, delay: 0.2 + i * 0.08 }}
               style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}
             >
-              <span style={{ color: 'var(--color-accent)', fontFamily: 'var(--font-display)', fontSize: '12px', flexShrink: 0, marginTop: '2px' }}>→</span>
-              <span style={{ fontFamily: 'var(--font-display)', fontSize: '12px', color: 'var(--color-text)', lineHeight: 1.65 }}>{item}</span>
+              <span style={{ color: 'var(--color-accent)', fontFamily: 'var(--font-display)', fontSize: '16px', flexShrink: 0, marginTop: '1px' }}>✓</span>
+              <span style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: 'var(--color-text)', lineHeight: 1.6 }}>{item}</span>
             </motion.div>
           ))}
         </div>
@@ -108,16 +110,9 @@ export default function FinalCTA() {
           Book Free Audit
         </a>
 
-        <p
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '11px',
-            color: 'var(--color-muted)',
-            letterSpacing: '0.05em',
-          }}
-        >
-          Booked by an AI. Audited by an AI. Delivered by an AI.
-        </p>
+        <div style={{ marginTop: '-8px' }}>
+          <CallPromise />
+        </div>
       </motion.div>
     </section>
   )

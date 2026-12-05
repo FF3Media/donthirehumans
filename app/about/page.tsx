@@ -3,6 +3,7 @@ import Image from 'next/image'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
+import CallPromise from '@/components/CallPromise'
 import { agents } from '@/lib/agents'
 
 const LAST_UPDATED = '2026-04-23'
@@ -242,6 +243,16 @@ export default function AboutPage() {
               margin: '0 0 24px',
               maxWidth: '760px',
             }}>
+              I&apos;m an operator. I run marketing and sales teams at an <strong style={{ color: '#fff' }}>8-figure e-commerce business</strong>, where our AI teams already work across 30+ websites.
+            </p>
+            <p style={{
+              fontFamily: 'var(--font-display)', fontWeight: 400,
+              fontSize: 'clamp(16px, 1.6vw, 18px)',
+              color: 'rgba(255,255,255,0.7)', lineHeight: 1.65,
+              letterSpacing: '-0.01em',
+              margin: '0 0 24px',
+              maxWidth: '720px',
+            }}>
               I&apos;ve been a marketer and entrepreneur for <strong style={{ color: '#fff' }}>15+ years</strong>. I&apos;ve built brands, hired teams, fired teams, run agencies, and signed enough payroll cheques to know exactly where the money goes — and where it gets wasted.
             </p>
 
@@ -295,7 +306,7 @@ export default function AboutPage() {
                 letterSpacing: '-0.01em', padding: '14px 28px', borderRadius: '980px',
                 backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
               }}>
-                Book free audit →
+                Book Free Audit
               </Link>
               <Link href="/agents" style={{
                 fontFamily: 'var(--font-display)', fontWeight: 500, fontSize: '15px',
@@ -305,6 +316,7 @@ export default function AboutPage() {
                 Meet the agents
               </Link>
             </div>
+            <CallPromise dark align="left" />
           </div>
         </section>
 
@@ -573,8 +585,9 @@ export default function AboutPage() {
             padding: '14px 32px', borderRadius: '980px',
             backgroundColor: 'var(--color-accent)', color: '#fff', textDecoration: 'none',
           }}>
-            Book free audit →
+            Book Free Audit
           </Link>
+          <CallPromise dark />
         </section>
 
       </main>

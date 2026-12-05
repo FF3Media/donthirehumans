@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
+import CallPromise from '@/components/CallPromise'
 
 const vp = { once: true, margin: '-80px' as const }
 
@@ -262,15 +263,7 @@ export default function AgentsSection() {
           >
             Book Free Audit
           </a>
-          <p style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '12px',
-            color: 'var(--color-muted)',
-            marginTop: '12px',
-            letterSpacing: '-0.01em',
-          }}>
-            Every agent fully managed. You do nothing.
-          </p>
+          <CallPromise />
         </motion.div>
       </div>
     </section>

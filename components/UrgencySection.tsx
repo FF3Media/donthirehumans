@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import CallPromise from '@/components/CallPromise'
 
 // Real, citable stats. Every number links to a primary source so a skeptical
 // CMO can verify it. Bias toward 2024–2026 figures from outlets a buyer
@@ -229,6 +230,7 @@ export default function UrgencySection() {
           >
             Book Free Audit
           </a>
+          <CallPromise dark />
         </motion.div>
 
       </div>
