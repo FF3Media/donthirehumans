@@ -230,7 +230,7 @@ export default function ContactPage() {
                 </div>
                 <button type="submit" style={primaryButton}>Get my free AI plan</button>
                 <p style={{ ...lead, fontSize: '14px', textAlign: 'center' }}>
-                  No call needed. You can book one later if you want.
+                  No call needed.
                 </p>
               </form>
             </>

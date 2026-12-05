@@ -63,7 +63,7 @@ export default function AboutPage() {
     {
       question: 'How much does Frank Media cost compared to hiring a marketing team?',
       answer:
-        'A typical in-house marketing team — head of marketing, paid media manager, SEO lead, email manager, content writer, plus tools — runs $40,000 to $50,000 per month in fully loaded cost. A 4-employee Frank Media stack covering the same scope is $4,800 per month. That is roughly a 90% reduction with the same coverage and faster execution.',
+        'A typical in-house marketing team — head of marketing, paid media manager, SEO lead, email manager, content writer, plus tools — runs $40,000 to $50,000 per month in fully loaded cost. A Frank Media team covers the same scope for a fraction of that, with faster execution.',
     },
     {
       question: 'Do AI marketing agents really replace human employees?',
