@@ -67,7 +67,7 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
       'Connects directly to Google Search Console, GA4, and Google Business Profile',
       'Wins citations in ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews',
       'Continuous technical, on-page, off-page, and gap analysis. No sleep, no weekends',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     sections: [
       {
@@ -130,7 +130,7 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
       },
       {
         question: 'How much does an AI SEO agent cost?',
-        answer: 'Clark is fully managed by the Frank Media team. No setup fees. No contracts. Pricing depends on which agents you run alongside him, and your free AI plan shows where to start. For comparison, a traditional SEO agency typically gives you a fraction of one strategist who is splitting time across 15 to 25 other clients.',
+        answer: 'Clark is fully managed by the Frank Media team. Pricing depends on which agents you run alongside him, and your free AI plan shows where to start. For comparison, a traditional SEO agency typically gives you a fraction of one strategist who is splitting time across 15 to 25 other clients.',
       },
       {
         question: 'What does it mean that Clark connects to my data?',
@@ -160,7 +160,7 @@ He does not wait for a weekly check-in. He does not take weekends. He is monitor
       'Connects directly to Klaviyo, Shopify, WooCommerce, and your store data',
       'Builds and optimizes all twelve revenue-generating flows, not just three',
       'Runs weekly campaign cadence with A/B tested subject lines and segmentation',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Emmy starts by auditing what you already have. She connects to your Klaviyo account, maps every existing flow, pulls performance data across open rates, click rates, and revenue per recipient, and identifies exactly where the money is leaking.
 
@@ -243,7 +243,7 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
       },
       {
         question: 'How much does an email marketing agency cost?',
-        answer: 'Traditional email agencies for DTC typically charge $3,000 to $10,000 per month and assign a junior strategist who manages 15 to 20 brands. Emmy works exclusively on your account around the clock, and produces significantly more output. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional email agencies for DTC typically charge $3,000 to $10,000 per month and assign a junior strategist who manages 15 to 20 brands. Emmy works exclusively on your account around the clock, and produces significantly more output. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Do I need to write any of the email copy?',
@@ -269,7 +269,7 @@ On campaigns, Emmy handles the full weekly cadence from subject line ideation an
       'Connects directly to Google Ads, Meta Ads Manager, GA4, and your store data',
       'Daily bid, budget, and creative optimization across every active campaign',
       'Manages Search, Shopping, Performance Max, and Meta in parallel',
-      'No percentage of ad spend. No contracts',
+      'No percentage of ad spend',
     ],
     longDescription: `Musa starts with a full audit of your existing paid accounts. He maps out where your budget is going, calculates true ROAS by campaign and ad group, identifies keywords burning spend without converting, and surfaces campaigns working below their ceiling.
 
@@ -361,7 +361,7 @@ On Google, he manages Search, Shopping, and Performance Max. He writes ad copy d
       },
       {
         question: 'How much does a PPC agency cost?',
-        answer: 'Traditional paid agencies charge 10 to 20 percent of ad spend, usually with a $2,500 to $5,000 monthly minimum. On a $20,000 ad budget that is $2,500 to $4,000 in management fees. Musa takes no percentage of ad spend and has no contract. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional paid agencies charge 10 to 20 percent of ad spend, usually with a $2,500 to $5,000 monthly minimum. On a $20,000 ad budget that is $2,500 to $4,000 in management fees. Musa takes no percentage of ad spend. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Does Musa create ad creative and copy?',
@@ -383,7 +383,7 @@ On Google, he manages Search, Shopping, and Performance Max. He writes ad copy d
       'Connects directly to your social accounts, scheduling tools, and analytics',
       'Daily platform-native content. No copy-paste captions across channels',
       'Community management on comments, mentions, and tags included',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Barry starts by reviewing your existing social presence. What you have posted, what performed, what fell flat, and what your competitors are doing that you are not. He maps out a platform-specific content strategy for each channel based on what actually drives engagement, not what looks good in a deck.
 
@@ -447,7 +447,7 @@ He monitors performance daily, doubles down on formats driving engagement, and q
     faqs: [
       {
         question: 'How much does a social media management agency cost?',
-        answer: 'Traditional social agencies charge $3,000 to $10,000 per month for content across two or three platforms. In-house social media managers cost $60,000 to $90,000 per year plus benefits. Barry covers daily content across four platforms with community management included. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional social agencies charge $3,000 to $10,000 per month for content across two or three platforms. In-house social media managers cost $60,000 to $90,000 per year plus benefits. Barry covers daily content across four platforms with community management included. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Can AI manage social media accounts effectively?',
@@ -493,7 +493,7 @@ He monitors performance daily, doubles down on formats driving engagement, and q
       'Connects directly to Shopify, WooCommerce, Gorgias, Zendesk, and your communication channels',
       'Handles order status, returns, exchanges, refunds, and product questions end to end',
       'Coverage across email, live chat, Instagram DMs, Facebook Messenger, and WhatsApp',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Michael connects to your Shopify or WooCommerce store before he handles a single customer. When someone emails about their order, Michael already knows their full purchase history, shipping status, and any previous support interactions. No copy-pasting from dashboards. No "let me look that up" delays. Just accurate, instant answers.
 
@@ -557,7 +557,7 @@ Michael works across every channel your customers use. Email, live chat, Instagr
     faqs: [
       {
         question: 'How much does an AI customer service agent cost?',
-        answer: 'Traditional customer service teams cost $40,000 to $80,000 per agent per year, and most brands need multiple agents for full coverage. Outsourced BPO is typically $1,500 to $4,000 per month per seat with limited integration depth. Michael comes with full Shopify and WooCommerce integration, every major channel covered, and 24-hour availability. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional customer service teams cost $40,000 to $80,000 per agent per year, and most brands need multiple agents for full coverage. Outsourced BPO is typically $1,500 to $4,000 per month per seat with limited integration depth. Michael comes with full Shopify and WooCommerce integration, every major channel covered, and 24-hour availability. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'Can AI replace customer service representatives?',
@@ -603,7 +603,7 @@ Michael works across every channel your customers use. Email, live chat, Instagr
       'Connects directly to Shopify, WordPress, Webflow, Notion, and your CMS',
       'Every piece optimized for Google SEO and GEO citations in ChatGPT, Gemini, and Claude',
       'Produces 20+ pieces per month in your brand voice, ready to publish',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Hannah starts by ingesting your brand. Voice guidelines, product catalog, existing content, customer reviews, and the competitive landscape. She reviews what you have, identifies where the gaps are, and builds a content calendar designed to serve both your search rankings and your customer journey.
 
@@ -668,7 +668,7 @@ She coordinates with our SEO agent so every piece is structured to rank. She bri
     faqs: [
       {
         question: 'How much does a content marketing agency cost?',
-        answer: 'Traditional content agencies charge $3,000 to $15,000 per month for 4 to 12 pieces of content. Freelance writers cost $200 to $800 per blog post for inconsistent output and no strategy. Hannah delivers 20-plus pieces a month, fully optimized for SEO and GEO, in your brand voice. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional content agencies charge $3,000 to $15,000 per month for 4 to 12 pieces of content. Freelance writers cost $200 to $800 per blog post for inconsistent output and no strategy. Hannah delivers 20-plus pieces a month, fully optimized for SEO and GEO, in your brand voice. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'How does AI content marketing actually work?',
@@ -718,7 +718,7 @@ She coordinates with our SEO agent so every piece is structured to rank. She bri
       'Connects directly to Postscript, Klaviyo SMS, Attentive, OneSignal, and Shopify',
       'Compliant opt-in flows, behavior-triggered automations, and promotional campaigns',
       'TCPA, CTIA, and carrier-compliant from day one. Opt-outs processed in real time',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Bruce starts with the infrastructure most brands get wrong. Compliant opt-in flows, double opt-in where required, keyword responses, quiet hours, carrier guidelines, and consent record-keeping. Deliverability and legal exposure are handled correctly from day one rather than retrofitted after a complaint.
 
@@ -781,7 +781,7 @@ Bruce works in lockstep with Emmy so your email and SMS programs complement each
     faqs: [
       {
         question: 'How much does an SMS marketing agency cost?',
-        answer: 'Traditional SMS agencies charge $2,500 to $10,000 per month plus platform fees, often with multi-month contracts. Freelance SMS strategists run $1,500 to $4,000 per month for limited deliverables. Bruce is fully managed, including platform setup, automations, campaigns, and compliance. Platform fees from Postscript, Klaviyo, or Attentive are billed separately at cost. No setup fees. No contracts.',
+        answer: 'Traditional SMS agencies charge $2,500 to $10,000 per month plus platform fees, often with multi-month contracts. Freelance SMS strategists run $1,500 to $4,000 per month for limited deliverables. Bruce is fully managed, including platform setup, automations, campaigns, and compliance. Platform fees from Postscript, Klaviyo, or Attentive are billed separately at cost.',
       },
       {
         question: 'Klaviyo SMS vs Postscript vs Attentive, which should I use?',
@@ -827,7 +827,7 @@ Bruce works in lockstep with Emmy so your email and SMS programs complement each
       'Connects directly to Google Business Profile, your review platforms, and Shopify',
       'Drives more 5-star reviews via post-purchase email and SMS sequences',
       'Responds to every negative review within hours, in your brand voice',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Vera connects to your review platforms, your Shopify order flow, and your social channels. From day one she monitors every new review across Google, Trustpilot, Yelp, G2, and wherever else your customers leave feedback, and responds to every negative one within hours.
 
@@ -890,7 +890,7 @@ When a negative review does arrive, Vera responds publicly and professionally. S
     faqs: [
       {
         question: 'How much does an online reputation management service cost?',
-        answer: 'Traditional reputation management agencies charge $1,500 to $10,000 per month, often with setup fees in the thousands. In-house reputation managers cost $50,000 to $80,000 per year plus tools. Vera covers review monitoring, response, generation, and reporting across every major platform. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional reputation management agencies charge $1,500 to $10,000 per month, often with setup fees in the thousands. In-house reputation managers cost $50,000 to $80,000 per year plus tools. Vera covers review monitoring, response, generation, and reporting across every major platform. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'How do I get more 5-star Google reviews?',
@@ -936,7 +936,7 @@ When a negative review does arrive, Vera responds publicly and professionally. S
       'Connects directly to GA4, Hotjar, Shopify, and your A/B testing platform',
       'Maps your full funnel and runs continuous tests on the highest-leverage points',
       'Mobile vs desktop, product page, cart, and checkout optimization',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     longDescription: `Eve starts by building a complete map of your customer journey. She connects to Google Analytics 4, your heatmap tool, and Shopify to pull session data, drop-off rates, and conversion metrics at every step. Landing page, product page, collection page, cart, checkout, and post-purchase.
 
@@ -1003,7 +1003,7 @@ She runs structured A/B tests simultaneously, tracks statistical significance, a
       },
       {
         question: 'How much does a conversion rate optimization agency cost?',
-        answer: 'Traditional CRO agencies charge $5,000 to $20,000 per month for a few tests per quarter. Specialist CRO consultants cost $200 to $400 per hour. In-house CRO managers cost $90,000 to $130,000 per year. Eve covers continuous funnel diagnosis, hypothesis development, and test execution. No setup fees. No contracts. Pricing depends on which agents you run, and your free AI plan shows where to start.',
+        answer: 'Traditional CRO agencies charge $5,000 to $20,000 per month for a few tests per quarter. Specialist CRO consultants cost $200 to $400 per hour. In-house CRO managers cost $90,000 to $130,000 per year. Eve covers continuous funnel diagnosis, hypothesis development, and test execution. Pricing depends on which agents you run, and your free AI plan shows where to start.',
       },
       {
         question: 'How much traffic do I need for conversion rate optimization to work?',

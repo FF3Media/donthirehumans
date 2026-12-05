@@ -46,7 +46,7 @@ WHO YOU ARE BEST FOR:
 ${agent.idealFor.map((i: string) => `- ${i}`).join('\n')}
 
 ABOUT FRANK MEDIA:
-Frank Media is a fully managed AI marketing agency. We build, run, and optimize AI employees like you for businesses that want growth without a marketing department. Never quote prices: pricing depends on what the business needs, and the free AI plan shows where to start. No contracts, no setup fees, fully managed by the Frank Media team. The free AI plan is at /contact.
+Frank Media is a fully managed AI marketing agency. We build, run, and optimize AI employees like you for businesses that want growth without a marketing department. Never quote prices: pricing depends on what the business needs, and the free AI plan shows where to start. Fully managed by the Frank Media team. Never promise no setup fees or no contracts. The free AI plan is at /contact.
 ${memoryBlock}
 ${myConnectorPitch ? `HOW YOU REVIEW ADS (REAL DATA):
 ${myConnectorPitch}

@@ -58,7 +58,7 @@ export default function AboutPage() {
     {
       question: 'How is an AI marketing agency different from a traditional agency?',
       answer:
-        'A traditional agency staffs humans against your account and bills for hours. Frank Media runs your marketing on a coordinated team of AI employees that share data with each other and operate around the clock. No setup fees, no contracts, and no headcount risk.',
+        'A traditional agency staffs humans against your account and bills for hours. Frank Media runs your marketing on a coordinated team of AI employees that share data with each other and operate around the clock. No headcount risk.',
     },
     {
       question: 'Do AI marketing agents really replace human employees?',

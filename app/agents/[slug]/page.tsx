@@ -686,7 +686,6 @@ export default function AgentPage({ params }: { params: { slug: string } }) {
                       ['GEO included (ChatGPT, Gemini, AI Overviews)', 'Yes, by default', 'Rarely', 'Depends on hire'],
                       ['Connects to your GSC and GA4 data', 'Yes', 'Sometimes', 'Yes'],
                       ['Technical, on-page, and off-page audit', 'Continuous', 'Quarterly at best', 'Time-permitting'],
-                      ['Setup fees and contracts', 'None', 'Common', 'Salary + benefits'],
                       ['Time to first output', 'Same week', '4–8 weeks', 'Months to hire'],
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>

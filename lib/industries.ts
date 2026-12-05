@@ -42,7 +42,7 @@ export const industries: Industry[] = [
       'Covers every channel that moves ecommerce revenue: SEO, email, paid, social, SMS, CRO',
       'Connects directly to Klaviyo, Meta Ads, Google Ads, GA4, Search Console, and your store',
       'Replaces $15K to $40K per month in agency and freelancer spend',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     sections: [
       {
@@ -93,7 +93,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does ecommerce marketing cost per month?',
-        answer: 'Traditional ecommerce marketing agencies charge $5,000 to $25,000 per month per channel, with most DTC brands running 3 to 5 agencies in parallel. Total spend typically lands between $15,000 and $40,000 per month before media. Frank Media is fully managed, with no setup fees and no contracts. Pricing depends on which channels you need, and your free AI plan shows where to start.',
+        answer: 'Traditional ecommerce marketing agencies charge $5,000 to $25,000 per month per channel, with most DTC brands running 3 to 5 agencies in parallel. Total spend typically lands between $15,000 and $40,000 per month before media. Frank Media is fully managed. Pricing depends on which channels you need, and your free AI plan shows where to start.',
       },
       {
         question: 'Does Frank Media work with Shopify Plus?',
@@ -139,7 +139,7 @@ export const industries: Industry[] = [
       'Wins the Google Map Pack and Local Services Ads instead of buying shared Angi leads',
       'Connects to CallRail, AccuLynx, JobNimbus, and Google Business Profile to track real jobs, not just clicks',
       'Keeps the pipeline full year-round so you are not stuck in feast-or-famine',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     sections: [
       {
@@ -189,7 +189,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does roofing marketing cost per month?',
-        answer: 'Traditional roofing marketing agencies charge $2,500 to $10,000 per month plus management fees on ad spend, often with long contracts. Frank Media is fully managed, with no markup on your media spend. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly. No setup fees. No contracts.',
+        answer: 'Traditional roofing marketing agencies charge $2,500 to $10,000 per month plus management fees on ad spend, often with long contracts. Frank Media is fully managed, with no markup on your media spend. Pricing depends on which channels you need, and your free AI plan shows where to start. Your LSA and Google Ads budget sits on your own accounts and is billed by Google directly.',
       },
       {
         question: 'How do Google Local Services Ads work for roofers?',
@@ -231,7 +231,7 @@ export const industries: Industry[] = [
       'Optimizes for lead quality, not just volume, so estimators stop chasing no-budget tire-kickers',
       'Builds a portfolio and review presence that wins bids against cheaper competitors',
       'Nurtures the long, months-long remodeling sales cycle with email and retargeting',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     sections: [
       {
@@ -281,7 +281,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does kitchen remodeling marketing cost per month?',
-        answer: 'Traditional remodeling marketing agencies charge $2,500 to $8,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your Google and Meta ad budget sits on your own accounts and is billed directly. No setup fees. No contracts.',
+        answer: 'Traditional remodeling marketing agencies charge $2,500 to $8,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your Google and Meta ad budget sits on your own accounts and is billed directly.',
       },
       {
         question: 'What is the best way to get high-quality kitchen remodeling leads?',
@@ -323,7 +323,7 @@ export const industries: Industry[] = [
       'Manages seasonal demand so you book next season instead of going quiet',
       'Qualifies $50K to $150K+ leads before they reach your design consultation',
       'Turns finished builds into visual proof across Instagram, Google, and your site',
-      'Fully managed by Frank Media. No contracts',
+      'Fully managed by Frank Media',
     ],
     sections: [
       {
@@ -373,7 +373,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         question: 'How much does marketing for pool builders cost per month?',
-        answer: 'Traditional home-services marketing agencies charge $2,500 to $10,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your ad budget sits on your own accounts and is billed by the platforms directly. No setup fees. No contracts.',
+        answer: 'Traditional home-services marketing agencies charge $2,500 to $10,000 per month plus a percentage of ad spend. Frank Media is fully managed, with no markup on media. Pricing depends on which channels you need, and your free AI plan shows where to start. Your ad budget sits on your own accounts and is billed by the platforms directly.',
       },
       {
         question: 'What is the best way to get inground pool leads?',

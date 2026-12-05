@@ -19,11 +19,11 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: "AI Employees that power your business. | Frank Media",
   description:
-    'AI marketing agents that replace your entire marketing department. Email and SEO agents for DTC brands. Fully managed. No contracts.',
+    'AI marketing agents that replace your entire marketing department. Email and SEO agents for DTC brands. Fully managed.',
   openGraph: {
     title: "AI Employees that power your business. | Frank Media",
     description:
-      'AI marketing agents that replace your entire marketing department. Email and SEO agents for DTC brands. Fully managed. No contracts.',
+      'AI marketing agents that replace your entire marketing department. Email and SEO agents for DTC brands. Fully managed.',
     url: 'https://frankmedia.co',
     siteName: 'Frank Media',
     locale: 'en_US',
