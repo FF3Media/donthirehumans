@@ -27,7 +27,7 @@ export const posts: Post[] = [
 
 <p><strong>Browse abandonment.</strong> Someone looked at a product page and left without adding to cart. They're warm. They're interested. Most brands ignore them entirely because "they didn't even add to cart." That's backwards — this is your earliest signal of intent, and it's recoverable.</p>
 
-<p><strong>Winback sequences.</strong> You have customers who bought 6, 9, 12 months ago and went quiet. A three-email winback sequence — with the right timing, the right offer, and the right copy — routinely recovers 8–12% of dormant buyers. That's revenue sitting completely untouched.</p>
+<p><strong>Winback sequences.</strong> You have customers who bought 6, 9, 12 months ago and went quiet. A three-email winback sequence — with the right timing, the right offer, and the right copy — can win back a real share of dormant buyers. That's revenue sitting completely untouched.</p>
 
 <p><strong>VIP escalation flows.</strong> When a customer hits a spend threshold or buys three times, does anything happen? For most brands, no. VIP flows create loyalty, increase LTV, and reduce churn. They take a few hours to set up and they run forever.</p>
 
@@ -51,14 +51,6 @@ export const posts: Post[] = [
 </ul>
 
 <p>When you track these, you stop optimizing vanity metrics and start finding where the money is actually going missing.</p>
-
-<h2>What this looks like in practice</h2>
-
-<p>A DTC apparel brand at $4.2M ARR came to us with 18% email-attributed revenue. That's about average for a brand their size. They had a welcome flow, an abandoned cart flow, and a post-purchase sequence. All fine. All basic.</p>
-
-<p>In 60 days, we rebuilt their abandoned cart copy, added a browse abandonment flow, deployed a 90-day winback campaign to their dormant list, and rewrote their post-purchase sequence with an actual education arc. No new subscribers acquired.</p>
-
-<p>Email-attributed revenue went to 41%. Same list. Just better architecture and copy.</p>
 
 <p>The opportunity was always there. It just needed someone — or something — to actually execute on it.</p>
     `,
@@ -101,19 +93,13 @@ export const posts: Post[] = [
 <li><strong>Publish consistently.</strong> Freshness is a ranking factor. One blog post per week, written to answer real questions your customers ask, compounds significantly over 6–12 months.</li>
 </ol>
 
-<h2>What the data shows</h2>
-
-<p>A supplement brand at $2.8M ARR had strong Google rankings but zero AI search presence. Their competitors were appearing in ChatGPT recommendations for their core category keywords. They were invisible.</p>
-
-<p>After 90 days of GEO-focused content and technical optimization, they had 47 new keyword rankings in Google and — more importantly — appeared in ChatGPT and Perplexity answers for 12 high-intent queries. Their competitors had zero AI search presence.</p>
-
-<p>That advantage compounds. Every month they publish new content, every month they get more citations, every month their AI search footprint grows. The brands that start now will be very difficult to displace in 18 months.</p>
+<p>That advantage compounds. Every month a brand publishes new content, it earns more citations, and its AI search footprint grows. The brands that start now will be very difficult to displace in 18 months.</p>
 
 <h2>The window is open right now</h2>
 
 <p>GEO is where SEO was in 2008. The brands that move now will own this channel. The brands that wait will spend the next five years trying to catch up.</p>
 
-<p>The good news: the barrier is content quality and consistency, not budget. You don't need a $10,000/month agency to win this. You need a systematic content operation that understands what AI search engines reward.</p>
+<p>The good news: the barrier is content quality and consistency, not budget. You don't need a big agency retainer to win this. You need a systematic content operation that understands what AI search engines reward.</p>
     `,
   },
   {
@@ -124,35 +110,35 @@ export const posts: Post[] = [
     excerpt: 'The retainer is the smallest number on the invoice. Here\'s what brands actually spend when you add up the full picture — and what they\'re getting for it.',
     readTime: '4 min read',
     content: `
-<p>You're paying $8,000 a month. Maybe $12,000. Maybe more. And you tell yourself it's worth it because marketing is complicated and someone has to handle it.</p>
+<p>You're paying an agency every month. And you tell yourself it's worth it because marketing is complicated and someone has to handle it.</p>
 
 <p>But the retainer is the smallest number. Here's the real math.</p>
 
 <h2>What you're actually paying</h2>
 
-<p><strong>The retainer.</strong> $8,000–$25,000/month depending on the agency and scope. This is what you see on the invoice.</p>
+<p><strong>The retainer.</strong> The monthly fee, set by the agency and the scope. This is what you see on the invoice.</p>
 
-<p><strong>Your time.</strong> Every agency relationship requires a client-side owner. Weekly calls, brief reviews, approval cycles, feedback loops. For most founders, this runs 4–8 hours per week. At a conservative value of $200/hour for a founder's time, that's $3,200–$6,400/month in opportunity cost. Invisible, but real.</p>
+<p><strong>Your time.</strong> Every agency relationship requires a client-side owner. Weekly calls, brief reviews, approval cycles, feedback loops. For most founders, this takes hours every week. That's time you could spend running the business. Invisible, but real.</p>
 
 <p><strong>The ramp.</strong> A new agency takes 60–90 days to understand your brand, build their processes, and start producing work at full capacity. You're paying full rate during this period. You're not getting full output.</p>
 
-<p><strong>The turnover tax.</strong> The person who pitched you isn't the person doing your work. When that person leaves — and they will leave, agency turnover runs 30–40% annually — you lose institutional knowledge and restart the ramp. The average brand switches agencies every 18–24 months. Each switch costs you the ramp again.</p>
+<p><strong>The turnover tax.</strong> The person who pitched you isn't the person doing your work. When that person leaves — and they will leave, agency staff turn over often — you lose institutional knowledge and restart the ramp. Many brands switch agencies every couple of years. Each switch costs you the ramp again.</p>
 
 <p><strong>The tool stack.</strong> Many agencies bill their software costs through to you — Klaviyo, SEO tools, analytics platforms — often at markup. Or they use their own logins and you have no access to your own data when you leave.</p>
 
 <h2>What you're getting for it</h2>
 
-<p>Most agencies serving DTC brands at the $1M–$10M ARR range are running 15–25 clients per senior strategist. Your account gets a portion of their attention. Maybe 5–8 hours per week across all deliverables.</p>
+<p>Most agencies serving DTC brands at the $1M–$10M ARR range have a senior strategist juggling many clients. Your account gets a portion of their attention.</p>
 
 <p>The work is done by a team where the senior person sets strategy and a junior person executes. The junior person is also on 8 other accounts. They're good. They're trying. They're also stretched thin and working from templates.</p>
 
-<p>This isn't a criticism of agencies. It's the economics of the model. At $10,000/month, with agency overhead and margin, you can afford about 15–20 hours of actual work per month. That's the math.</p>
+<p>This isn't a criticism of agencies. It's the economics of the model. A retainer has to cover the agency's overhead and margin before it pays for the hours spent on your account. That's the math.</p>
 
 <h2>What AI employees actually cost</h2>
 
 <p>An AI email agent runs your email operation — flows, campaigns, segmentation, reporting — 24 hours a day. It doesn't bill for hours. It doesn't go on vacation. It doesn't quit.</p>
 
-<p>The question isn't whether AI employees are as good as a great agency. The question is whether they're better than what you're actually getting — a stretched junior team working from templates, costing you $8,000–$25,000 a month, plus your time, plus the ramp, plus the turnover.</p>
+<p>The question isn't whether AI employees are as good as a great agency. The question is whether they're better than what you're actually getting — a stretched junior team working from templates, costing you a monthly retainer, plus your time, plus the ramp, plus the turnover.</p>
 
 <p>For most brands at $1M–$10M ARR, the answer is yes.</p>
 
@@ -185,7 +171,7 @@ export const posts: Post[] = [
 
 <h2>3. You're paying for execution you're not getting</h2>
 
-<p>The most common pattern we see: a brand is paying an agency or a marketing hire $3,000–$12,000/month for email and SEO, and the output is inconsistent, slow, and not strategic. They're paying for capability they're not fully receiving. That's the exact gap agents fill — consistent, systematic execution at a fraction of the cost.</p>
+<p>A common pattern: a brand is paying an agency or a marketing hire for email and SEO, and the output is inconsistent, slow, and not strategic. They're paying for capability they're not fully receiving. That's the exact gap agents fill — consistent, systematic execution.</p>
 
 <h2>4. You don't want to manage a marketing team</h2>
 
